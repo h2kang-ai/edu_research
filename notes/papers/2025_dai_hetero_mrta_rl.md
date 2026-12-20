@@ -16,7 +16,7 @@ task: ["coordination", "navigation"]
 keywords: ["MRTA", "ST-MR-TA", "RL", "MARL", "MHA", "CFM", "POMO", "MILP", "AWAR"]
 summary: "서로 다른 능력 벡터(Trait)를 지닌 이종 멀티로봇 팀이 긴밀한 협업(Tight Cooperation)이 요구되는 공간 분산 작업을 수행하는 ST-MR-TA 문제에서, 양방향 Cross-Attention 인코더-디코더와 학습 시 교착 회피 메커니즘(CFM), POMO 기반 REINFORCE로 실시간 분산 정책(HeteroMRTA)을 학습해 최대 150대 로봇·500개 작업까지 Zero-shot 일반화를 입증한 IEEE RA-L 2025 논문입니다."
 relations:
-  - target: "book-modern-robotics-ch10-motion-planning"
+  - target: "book-modern-robotics-ch10"
     type: "textbook_foundation"
     label: "단일 계획 → 이종 스케줄링"
   - target: "paper-2019-ames-cbf-theory"
@@ -482,6 +482,6 @@ $$\mathcal{T}_{\text{step}} = \mathcal{O}\!\left( k_n^2 + k_m^2 + k_m k_n \right
 ---
 
 ## 9. 연관 연구 및 발전 흐름에서의 위치
-- **교과서 기반 (단일 모션 계획 → 이종 멀티로봇 스케줄링)**: [[book-modern-robotics-ch10-motion-planning]]이 다루는 단일 로봇 형상 공간(C-space) 경로 계획에서 한 계층 올라가, 복수의 이종 에이전트가 시간 축 위에서 동적 연합을 구성·해체하며 임무 전체의 Makespan을 최적화하는 상위 작업 할당·스케줄링(MRTA/TAMP) 문제를 학습 기반으로 해결합니다.
+- **교과서 기반 (단일 모션 계획 → 이종 멀티로봇 스케줄링)**: [[book-modern-robotics-ch10]]이 다루는 단일 로봇 형상 공간(C-space) 경로 계획에서 한 계층 올라가, 복수의 이종 에이전트가 시간 축 위에서 동적 연합을 구성·해체하며 임무 전체의 Makespan을 최적화하는 상위 작업 할당·스케줄링(MRTA/TAMP) 문제를 학습 기반으로 해결합니다.
 - **하위 안전제어 계층과의 결합**: 본 논문의 HeteroMRTA는 추상화된 등속 이동 모델 위에서 실시간 작업·연합 스케줄을 생성합니다. 실제 물리 드론·지상로봇 군집에서 장애물 회피, 로봇 간 충돌 방지, 동역학·배터리 안전 제약을 수학적으로 보장하려면 [[paper-2019-ames-cbf-theory]]의 제어 배리어 함수(CBF) 기반 안전 필터(ASIF)를 하위 제어 계층에 결합하는 계층적 멀티로봇 아키텍처로 통합할 수 있습니다.
 - **후속 발전 방향**: 원문 Section VI에서 제시한 대로, 본 Attention-CFM 프레임워크에 시간창(Time Window), DAG 선후 의존성, 확률적 작업 시간 불확실성 및 간헐적 통신 환경에서의 부분 관측(POMDP) 대응을 통합하는 방향으로 연구가 확장되고 있습니다.

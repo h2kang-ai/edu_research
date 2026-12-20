@@ -1,12 +1,12 @@
 {
-  "built_at": "2026-12-21 00:38",
+  "built_at": "2026-12-21 06:03",
   "stats": {
-    "total_notes": 17,
+    "total_notes": 28,
     "papers": 6,
-    "book_chapters": 11,
+    "book_chapters": 22,
     "topics": 3,
-    "glossary_terms": 49,
-    "relations": 29
+    "glossary_terms": 126,
+    "relations": 43
   },
   "notes": [
     {
@@ -112,20 +112,122 @@
       "source_file": "notes/books/modern_robotics/ch02_configuration_space.md",
       "cited_by_local": [
         {
+          "id": "book-modern-robotics-ch03",
+          "title": "Ch. 3 강체 운동 (Rigid-Body Motions: SO(3) · SE(3) · Twist · Wrench)",
+          "year": 2017,
+          "type": "builds_on",
+          "label": "강체 형상공간 표현"
+        },
+        {
           "id": "book-modern-robotics-ch10",
           "title": "Ch. 10 모션 계획 (Motion Planning: C-Space 장애물 · A* · RRT · PRM · 포텐셜 필드)",
           "year": 2017,
           "type": "builds_on",
           "label": "형상 공간 정의"
+        },
+        {
+          "id": "book-modern-robotics-ch13",
+          "title": "Ch. 13 바퀴형 모바일 로봇 (Wheeled Mobile Robots: 비홀로노믹 구속 · 제어가능성 · 오도메트리 · 모바일 매니퓰레이션)",
+          "year": 2017,
+          "type": "builds_on",
+          "label": "Pfaffian 비홀로노믹 구속"
         }
       ]
     },
     {
-      "id": "book-modern-robotics-ch03-06-kinematics",
+      "id": "book-modern-robotics-ch03",
       "type": "book_chapter",
       "book_title": "Modern Robotics: Mechanics, Planning, and Control",
-      "chapter": "Ch. 3–6",
-      "title": "Ch. 3–6 강체 운동 · 순기구학(FK) · 속도 기구학 · 역기구학(IK)",
+      "chapter": "Ch. 3",
+      "title": "Ch. 3 강체 운동 (Rigid-Body Motions: SO(3) · SE(3) · Twist · Wrench)",
+      "authors": [
+        "Kevin M. Lynch",
+        "Frank C. Park"
+      ],
+      "year": 2017,
+      "venue": "Cambridge University Press",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/lynch_park_2017_modern_robotics.pdf",
+      "method": [
+        "control-wbc",
+        "estimation"
+      ],
+      "platform": [
+        "general",
+        "manipulator",
+        "uav",
+        "mobile"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation"
+      ],
+      "keywords": [
+        "SO(3)",
+        "SE(3)",
+        "Rodrigues Formula",
+        "Matrix Exponential",
+        "Matrix Logarithm",
+        "Twist",
+        "Screw Axis",
+        "Adjoint Map",
+        "Wrench"
+      ],
+      "summary": "3차원 강체의 자세·운동·속도·힘을 리 군 SO(3)·SE(3), 리 대수 so(3)·se(3), 로드리게스 행렬 지수/로그, 스크류 트위스트, 수반 사상(Adjoint Map), 렌치(Wrench)의 통일된 기하학적 체계로 완벽히 유도하는 교재의 핵심 기반 장.",
+      "relations": [
+        {
+          "target": "book-modern-robotics-ch02",
+          "type": "builds_on",
+          "label": "강체 형상공간 표현"
+        }
+      ],
+      "source_file": "notes/books/modern_robotics/ch03_rigid_body_motions.md",
+      "cited_by_local": [
+        {
+          "id": "book-modern-robotics-ch04",
+          "title": "Ch. 4 순기구학 (Forward Kinematics: PoE 공식 · URDF)",
+          "year": 2017,
+          "type": "builds_on",
+          "label": "지수좌표 → 순기구학"
+        },
+        {
+          "id": "book-modern-robotics-ch12",
+          "title": "Ch. 12 파지와 조작 (Grasping & Manipulation: 접촉 기구학 · Form/Force Closure · 마찰원뿔)",
+          "year": 2017,
+          "type": "builds_on",
+          "label": "Twist-Wrench 쌍대성"
+        },
+        {
+          "id": "book-state-estimation-ch07",
+          "title": "Ch. 7 3차원 기하학 기초 (Primer on 3D Geometry: 회전 · 자세 · 미소 섭동 · 카메라/LiDAR/IMU 센서 모델)",
+          "year": 2024,
+          "type": "compares_with",
+          "label": "좌표계·회전 표기 비교"
+        },
+        {
+          "id": "book-state-estimation-ch08",
+          "title": "Ch. 8 행렬 리 군 (Matrix Lie Groups: SO(3)/SE(3) · 지수사상 · BCH · 리만 최적화 · SE(3) 불확실성 전파 · 불변 EKF)",
+          "year": 2024,
+          "type": "extends",
+          "label": "리 군 미적분·확률 확장"
+        },
+        {
+          "id": "paper-2022-xu-fast-lio2",
+          "title": "FAST-LIO2: Fast Direct LiDAR-Inertial Odometry",
+          "year": 2022,
+          "type": "textbook_foundation",
+          "label": "강체 회전·변환 기초"
+        }
+      ]
+    },
+    {
+      "id": "book-modern-robotics-ch04",
+      "type": "book_chapter",
+      "book_title": "Modern Robotics: Mechanics, Planning, and Control",
+      "chapter": "Ch. 4",
+      "title": "Ch. 4 순기구학 (Forward Kinematics: PoE 공식 · URDF)",
       "authors": [
         "Kevin M. Lynch",
         "Frank C. Park"
@@ -152,17 +254,90 @@
       ],
       "keywords": [
         "FK",
-        "IK",
         "PoE",
-        "DoF",
+        "Screw Axis",
+        "Matrix Exponential",
+        "DH Parameters",
         "URDF",
-        "SE(3)",
-        "Jacobian"
+        "SE(3)"
       ],
-      "summary": "리 군(SE(3))과 스크류 이론(Screw Theory) 기반의 PoE 순기구학, 자코비안 속도·힘 쌍대성, Newton-Raphson 수치 역기구학을 통합 정리한 현대 로보틱스 기구학 핵심 챕터입니다.",
-      "relations": [],
-      "source_file": "notes/books/modern_robotics/ch03_06_kinematics.md",
-      "cited_by_local": []
+      "summary": "개방 연쇄 로봇의 순기구학을 스크류 축과 행렬 지수의 곱(PoE 공식)으로 공간형·바디형 양쪽에서 엄밀히 유도하고, 고전 DH 파라미터와의 비교 및 ROS 표준 URDF 트리 표현까지 정립한다.",
+      "relations": [
+        {
+          "target": "book-modern-robotics-ch03",
+          "type": "builds_on",
+          "label": "지수좌표 → 순기구학"
+        }
+      ],
+      "source_file": "notes/books/modern_robotics/ch04_forward_kinematics.md",
+      "cited_by_local": [
+        {
+          "id": "book-modern-robotics-ch05",
+          "title": "Ch. 5 속도 기구학과 정역학 (Velocity Kinematics & Statics: Jacobian · 특이점 · 조작성)",
+          "year": 2017,
+          "type": "builds_on",
+          "label": "순기구학 미분"
+        }
+      ]
+    },
+    {
+      "id": "book-modern-robotics-ch05",
+      "type": "book_chapter",
+      "book_title": "Modern Robotics: Mechanics, Planning, and Control",
+      "chapter": "Ch. 5",
+      "title": "Ch. 5 속도 기구학과 정역학 (Velocity Kinematics & Statics: Jacobian · 특이점 · 조작성)",
+      "authors": [
+        "Kevin M. Lynch",
+        "Frank C. Park"
+      ],
+      "year": 2017,
+      "venue": "Cambridge University Press",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/lynch_park_2017_modern_robotics.pdf",
+      "method": [
+        "control-wbc",
+        "control-nonlinear"
+      ],
+      "platform": [
+        "general",
+        "manipulator",
+        "humanoid"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation",
+        "manipulation"
+      ],
+      "keywords": [
+        "Jacobian",
+        "Space Jacobian",
+        "Body Jacobian",
+        "Statics",
+        "Singularity",
+        "Manipulability Ellipsoid",
+        "Force Ellipsoid",
+        "Adjoint"
+      ],
+      "summary": "PoE 순기구학을 미분하여 공간·바디 자코비안의 각 열이 현재 자세의 관절 스크류 축임을 유도하고, 가상 일률 보존에 의한 정역학 쌍대성, 6R 특이점 기하 조건, 속도·힘 조작성 타원체까지 통합 정립한다.",
+      "relations": [
+        {
+          "target": "book-modern-robotics-ch04",
+          "type": "builds_on",
+          "label": "순기구학 미분"
+        }
+      ],
+      "source_file": "notes/books/modern_robotics/ch05_velocity_kinematics_statics.md",
+      "cited_by_local": [
+        {
+          "id": "book-modern-robotics-ch08",
+          "title": "Ch. 8 개방 연쇄 동역학 (Dynamics of Open Chains: 라그랑주 · RNEA · 작업공간 동역학)",
+          "year": 2017,
+          "type": "builds_on",
+          "label": "자코비안 → 동역학"
+        }
+      ]
     },
     {
       "id": "book-modern-robotics-ch07",
@@ -267,6 +442,13 @@
       "source_file": "notes/books/modern_robotics/ch08_dynamics.md",
       "cited_by_local": [
         {
+          "id": "book-modern-robotics-ch09",
+          "title": "Ch. 9 궤적 생성 (Trajectory Generation: 다항식 · 스크류 보간 · 시간최적 시간할당)",
+          "year": 2017,
+          "type": "builds_on",
+          "label": "동역학 토크 제약 반영"
+        },
+        {
           "id": "book-modern-robotics-ch11",
           "title": "Ch. 11 로봇 제어 (Robot Control: 오차 동역학 · Computed Torque · 힘/하이브리드/임피던스 제어)",
           "year": 2017,
@@ -279,6 +461,81 @@
           "year": 2019,
           "type": "textbook_foundation",
           "label": "강체 동역학 한계 돌파"
+        }
+      ]
+    },
+    {
+      "id": "book-modern-robotics-ch09",
+      "type": "book_chapter",
+      "book_title": "Modern Robotics: Mechanics, Planning, and Control",
+      "chapter": "Ch. 9",
+      "title": "Ch. 9 궤적 생성 (Trajectory Generation: 다항식 · 스크류 보간 · 시간최적 시간할당)",
+      "authors": [
+        "Kevin M. Lynch",
+        "Frank C. Park"
+      ],
+      "year": 2017,
+      "venue": "Cambridge University Press",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/lynch_park_2017_modern_robotics.pdf",
+      "method": [
+        "planning",
+        "control-optimal"
+      ],
+      "platform": [
+        "general",
+        "manipulator",
+        "mobile"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation",
+        "manipulation",
+        "navigation"
+      ],
+      "keywords": [
+        "Trajectory Generation",
+        "Time Scaling",
+        "Screw Interpolation",
+        "Quintic Polynomial",
+        "Trapezoidal Profile",
+        "S-Curve",
+        "TOPP",
+        "Phase Plane",
+        "Bang-Bang Control"
+      ],
+      "summary": "궤적 θ(t)를 기하학적 경로 θ(s)와 시간 할당 s(t)로 분리하는 원리, SE(3) 스크류·분리 보간, 3차·5차 다항식 및 사다리꼴·S-커브 속도 프로파일, 그리고 로봇 동역학 토크 제약을 (s, ṡ) 위상평면의 1차원 경로 동역학으로 환원해 최단 시간 궤적을 구하는 시간최적 시간할당(TOPP) 알고리즘을 전개합니다.",
+      "relations": [
+        {
+          "target": "book-modern-robotics-ch08",
+          "type": "builds_on",
+          "label": "동역학 토크 제약 반영"
+        }
+      ],
+      "source_file": "notes/books/modern_robotics/ch09_trajectory_generation.md",
+      "cited_by_local": [
+        {
+          "id": "book-modern-robotics-ch10",
+          "title": "Ch. 10 모션 계획 (Motion Planning: C-Space 장애물 · A* · RRT · PRM · 포텐셜 필드)",
+          "year": 2017,
+          "type": "builds_on",
+          "label": "경로 + 시간할당 결합"
+        },
+        {
+          "id": "book-modern-robotics-ch11",
+          "title": "Ch. 11 로봇 제어 (Robot Control: 오차 동역학 · Computed Torque · 힘/하이브리드/임피던스 제어)",
+          "year": 2017,
+          "type": "builds_on",
+          "label": "목표 궤적 추종"
+        },
+        {
+          "id": "paper-2024-chi-diffusion-policy",
+          "title": "Diffusion Policy: Visuomotor Policy Learning via Action Diffusion",
+          "year": 2024,
+          "type": "textbook_foundation",
+          "label": "궤적 생성 → 액션 청크 생성"
         }
       ]
     },
@@ -348,62 +605,15 @@
           "year": 2019,
           "type": "compares_with",
           "label": "실시간 안전 보완"
-        }
-      ]
-    },
-    {
-      "id": "book-modern-robotics-ch11-13-control-mobile",
-      "type": "book_chapter",
-      "book_title": "Modern Robotics: Mechanics, Planning, and Control",
-      "chapter": "Ch. 11 & 13",
-      "title": "Ch. 11 & 13 로봇 제어 (Computed Torque · 힘/임피던스 제어) & 모바일 로봇",
-      "authors": [
-        "Kevin M. Lynch",
-        "Frank C. Park"
-      ],
-      "year": 2017,
-      "venue": "Cambridge University Press",
-      "venue_tier": "Book",
-      "pdf_path": "library/books/lynch_park_2017_modern_robotics.pdf",
-      "method": [
-        "control-nonlinear",
-        "control-wbc"
-      ],
-      "platform": [
-        "general",
-        "manipulator",
-        "mobile"
-      ],
-      "system_scale": [
-        "single-agent"
-      ],
-      "task": [
-        "foundation",
-        "manipulation",
-        "navigation"
-      ],
-      "keywords": [
-        "PID",
-        "Computed Torque",
-        "Impedance Control",
-        "Nonholonomic",
-        "UGV"
-      ],
-      "summary": "PID 피드백과 역동역학 기반 Computed Torque 제어, 접촉 환경을 위한 힘·하이브리드·임피던스 제어(Ch. 11), 그리고 비홀로노믹 바퀴형 모바일 로봇 기구학·제어(Ch. 13)를 정리한 챕터입니다.",
-      "relations": [
-        {
-          "target": "book-modern-robotics-ch08-dynamics",
-          "type": "builds_on",
-          "label": "동역학 기반 제어"
         },
         {
-          "target": "book-modern-robotics-ch10-motion-planning",
-          "type": "builds_on",
-          "label": "목표 궤적 추종"
+          "id": "paper-2025-dai-hetero-mrta",
+          "title": "Heterogeneous Multi-robot Task Allocation and Scheduling via Reinforcement Learning",
+          "year": 2025,
+          "type": "textbook_foundation",
+          "label": "단일 계획 → 이종 스케줄링"
         }
-      ],
-      "source_file": "notes/books/modern_robotics/ch11_13_control_mobile.md",
-      "cited_by_local": []
+      ]
     },
     {
       "id": "book-modern-robotics-ch11",
@@ -468,6 +678,13 @@
           "year": 2017,
           "type": "builds_on",
           "label": "접촉 힘 제어 연동"
+        },
+        {
+          "id": "book-modern-robotics-ch13",
+          "title": "Ch. 13 바퀴형 모바일 로봇 (Wheeled Mobile Robots: 비홀로노믹 구속 · 제어가능성 · 오도메트리 · 모바일 매니퓰레이션)",
+          "year": 2017,
+          "type": "builds_on",
+          "label": "모바일 피드백 제어"
         },
         {
           "id": "paper-2019-ames-cbf-theory",
@@ -557,6 +774,76 @@
       ]
     },
     {
+      "id": "book-modern-robotics-ch13",
+      "type": "book_chapter",
+      "book_title": "Modern Robotics: Mechanics, Planning, and Control",
+      "chapter": "Ch. 13",
+      "title": "Ch. 13 바퀴형 모바일 로봇 (Wheeled Mobile Robots: 비홀로노믹 구속 · 제어가능성 · 오도메트리 · 모바일 매니퓰레이션)",
+      "authors": [
+        "Kevin M. Lynch",
+        "Frank C. Park"
+      ],
+      "year": 2017,
+      "venue": "Cambridge University Press",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/lynch_park_2017_modern_robotics.pdf",
+      "method": [
+        "control-nonlinear",
+        "planning"
+      ],
+      "platform": [
+        "mobile",
+        "manipulator"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation",
+        "navigation",
+        "manipulation"
+      ],
+      "keywords": [
+        "Omnidirectional Robot",
+        "Mecanum Wheel",
+        "Nonholonomic Constraint",
+        "Pfaffian Constraint",
+        "Differential-Drive",
+        "Ackermann Steering",
+        "Lie Bracket",
+        "Chow Theorem",
+        "STLC",
+        "Brockett Theorem",
+        "Dubins Car",
+        "Reeds-Shepp Car",
+        "Odometry",
+        "Mobile Manipulation"
+      ],
+      "summary": "전방향 바퀴(옴니·메카넘) 기구학 H(0)와 허용 트위스트 다면체, 비홀로노믹(유니사이클·차동구동·애커만) 표준 모델, 리 괄호(Lie Bracket)·Chow 정리에 의한 비선형 제어가능성(STLC) 증명, Brockett 정리, Dubins/Reeds-Shepp 최단경로, 비선형 궤적추종 제어, SE(2) 지수사상 오도메트리, 모바일 매니퓰레이터 전신 자코비안을 수식 중심으로 심층 전개",
+      "relations": [
+        {
+          "target": "book-modern-robotics-ch02",
+          "type": "builds_on",
+          "label": "Pfaffian 비홀로노믹 구속"
+        },
+        {
+          "target": "book-modern-robotics-ch11",
+          "type": "builds_on",
+          "label": "모바일 피드백 제어"
+        }
+      ],
+      "source_file": "notes/books/modern_robotics/ch13_wheeled_mobile_robots.md",
+      "cited_by_local": [
+        {
+          "id": "paper-2019-ames-cbf-theory",
+          "title": "Control Barrier Functions: Theory and Applications",
+          "year": 2019,
+          "type": "textbook_foundation",
+          "label": "모바일 로봇 적용"
+        }
+      ]
+    },
+    {
       "id": "book-state-estimation-ch01",
       "type": "book_chapter",
       "book_title": "State Estimation for Robotics (2nd Edition)",
@@ -597,7 +884,472 @@
       "summary": "상태추정의 역사적 뿌리(가우스 최소자승법·칼만 필터·아폴로 11호), 내수용(Interoceptive)·외수용(Exteroceptive) 센서의 상보적 융합 원리, 상태추정 문제의 엄밀한 정식화, 교재의 3부 구성 및 Barfoot 핵심 표기법 규약을 정리합니다.",
       "relations": [],
       "source_file": "notes/books/state_estimation_for_robotics/ch01_introduction.md",
+      "cited_by_local": [
+        {
+          "id": "book-state-estimation-ch02",
+          "title": "Ch. 2 확률론 기초 (Primer on Probability Theory: 가우시안 · 정보행렬 · 슈어 보완 · SMW · Stein 보조정리 · GP)",
+          "year": 2024,
+          "type": "builds_on",
+          "label": "확률적 상태 표현"
+        }
+      ]
+    },
+    {
+      "id": "book-state-estimation-ch02",
+      "type": "book_chapter",
+      "book_title": "State Estimation for Robotics (2nd Edition)",
+      "chapter": "Ch. 2",
+      "title": "Ch. 2 확률론 기초 (Primer on Probability Theory: 가우시안 · 정보행렬 · 슈어 보완 · SMW · Stein 보조정리 · GP)",
+      "authors": [
+        "Timothy D. Barfoot"
+      ],
+      "year": 2024,
+      "venue": "Cambridge University Press",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/barfoot_2024_state_estimation_for_robotics_2ed.pdf",
+      "method": [
+        "estimation"
+      ],
+      "platform": [
+        "general"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation"
+      ],
+      "keywords": [
+        "Gaussian",
+        "Schur Complement",
+        "Information Matrix",
+        "SMW Identity",
+        "Stein's Lemma",
+        "KL Divergence",
+        "CRLB",
+        "FIM",
+        "Mahalanobis",
+        "Isserlis",
+        "Gaussian Process"
+      ],
+      "summary": "베이즈 상태추정의 수학적 도구 상자인 확률밀도·정보이론·CRLB, 슈어 보완을 통한 다변량 가우시안 조건부 추론과 정보 형식, 선형·비선형 변수 변환과 정규화 곱 융합, LDU/UDL 분해 기반 SMW 항등식, 2판 신설 Stein 보조정리·마할라노비스 거리·KL 발산, Isserlis 정리 및 연속시간 가우시안 프로세스(GP)를 단계별로 유도합니다.",
+      "relations": [
+        {
+          "target": "book-state-estimation-ch01",
+          "type": "builds_on",
+          "label": "확률적 상태 표현"
+        }
+      ],
+      "source_file": "notes/books/state_estimation_for_robotics/ch02_probability_primer.md",
+      "cited_by_local": [
+        {
+          "id": "book-state-estimation-ch03",
+          "title": "Ch. 3 선형-가우시안 상태추정 (Linear-Gaussian Estimation: 배치 MAP · RTS 스무더 · 칼만 필터 · 연속시간 GP)",
+          "year": 2024,
+          "type": "builds_on",
+          "label": "가우시안 추론 적용"
+        }
+      ]
+    },
+    {
+      "id": "book-state-estimation-ch03",
+      "type": "book_chapter",
+      "book_title": "State Estimation for Robotics (2nd Edition)",
+      "chapter": "Ch. 3",
+      "title": "Ch. 3 선형-가우시안 상태추정 (Linear-Gaussian Estimation: 배치 MAP · RTS 스무더 · 칼만 필터 · 연속시간 GP)",
+      "authors": [
+        "Timothy D. Barfoot"
+      ],
+      "year": 2024,
+      "venue": "Cambridge University Press",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/barfoot_2024_state_estimation_for_robotics_2ed.pdf",
+      "method": [
+        "estimation"
+      ],
+      "platform": [
+        "general",
+        "mobile",
+        "uav"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation",
+        "navigation"
+      ],
+      "keywords": [
+        "Linear-Gaussian",
+        "Batch MAP",
+        "Observability",
+        "Cholesky Smoother",
+        "RTS Smoother",
+        "Kalman Filter",
+        "Joseph Form",
+        "DARE",
+        "Gaussian Process",
+        "Kalman-Bucy Filter"
+      ],
+      "summary": "이산시간 선형-가우시안 배치 MAP와 완전 베이즈 추론의 동치성 및 가관측성 증명, 블록 삼중대각 희소성을 이용한 O(K) 촐레스키/RTS 스무더, 칼만 필터 5대 방정식(MAP·베이즈·Joseph 형식 3중 유도 및 오차 동역학), 그리고 LTV SDE 기반 정확히 희소한 연속시간 GP 추정 및 칼만-부시 필터를 하나로 통합 유도합니다.",
+      "relations": [
+        {
+          "target": "book-state-estimation-ch02",
+          "type": "builds_on",
+          "label": "가우시안 추론 적용"
+        }
+      ],
+      "source_file": "notes/books/state_estimation_for_robotics/ch03_linear_gaussian_estimation.md",
+      "cited_by_local": [
+        {
+          "id": "book-state-estimation-ch04",
+          "title": "Ch. 4 비선형 비가우시안 상태추정 (Nonlinear Non-Gaussian Estimation: EKF · IEKF · UKF · Particle Filter · Gauss-Newton · SWF)",
+          "year": 2024,
+          "type": "builds_on",
+          "label": "선형 → 비선형 추정 확장"
+        },
+        {
+          "id": "book-state-estimation-ch11",
+          "title": "Ch. 11 연속시간 상태추정 (Continuous-Time Estimation: SE(3) WNOA SDE 사전분포 · STEAM · 비동기 센서 보간)",
+          "year": 2024,
+          "type": "builds_on",
+          "label": "연속시간 GP 사전분포 확장"
+        }
+      ]
+    },
+    {
+      "id": "book-state-estimation-ch04",
+      "type": "book_chapter",
+      "book_title": "State Estimation for Robotics (2nd Edition)",
+      "chapter": "Ch. 4",
+      "title": "Ch. 4 비선형 비가우시안 상태추정 (Nonlinear Non-Gaussian Estimation: EKF · IEKF · UKF · Particle Filter · Gauss-Newton · SWF)",
+      "authors": [
+        "Timothy D. Barfoot"
+      ],
+      "year": 2024,
+      "venue": "Cambridge University Press",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/barfoot_2024_state_estimation_for_robotics_2ed.pdf",
+      "method": [
+        "estimation"
+      ],
+      "platform": [
+        "general",
+        "mobile",
+        "uav"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation",
+        "navigation"
+      ],
+      "keywords": [
+        "EKF",
+        "IEKF",
+        "UKF",
+        "SPKF",
+        "ISPKF",
+        "Particle Filter",
+        "Gauss-Newton",
+        "Levenberg-Marquardt",
+        "SWF",
+        "MAP",
+        "Bayes Filter"
+      ],
+      "summary": "비선형·비가우시안 환경에서 사후 평균(Full Bayesian)과 최빈값(MAP)의 괴리를 규명하고, Bayes Filter·EKF·IEKF(=1-스텝 Gauss-Newton MAP)·Particle Filter·Sigmapoint(UKF/ISPKF)·배치 비선형 최적화(Gauss-Newton/LM) 및 슬라이딩 윈도우 필터(SWF)를 수식으로 완전 유도한다.",
+      "relations": [
+        {
+          "target": "book-state-estimation-ch03",
+          "type": "builds_on",
+          "label": "선형 → 비선형 추정 확장"
+        }
+      ],
+      "source_file": "notes/books/state_estimation_for_robotics/ch04_nonlinear_non_gaussian_estimation.md",
+      "cited_by_local": [
+        {
+          "id": "book-state-estimation-ch05",
+          "title": "Ch. 5 비이상성 처리 (Handling Nonidealities: NEES/NIS 일관성 · 바이어스 추정 · 데이터 연관 · RANSAC · M-Estimation · 공분산 추정)",
+          "year": 2024,
+          "type": "builds_on",
+          "label": "실전 비이상성 강인화"
+        },
+        {
+          "id": "paper-2022-xu-fast-lio2",
+          "title": "FAST-LIO2: Fast Direct LiDAR-Inertial Odometry",
+          "year": 2022,
+          "type": "textbook_foundation",
+          "label": "IEKF · MAP 이론 기반"
+        }
+      ]
+    },
+    {
+      "id": "book-state-estimation-ch05",
+      "type": "book_chapter",
+      "book_title": "State Estimation for Robotics (2nd Edition)",
+      "chapter": "Ch. 5",
+      "title": "Ch. 5 비이상성 처리 (Handling Nonidealities: NEES/NIS 일관성 · 바이어스 추정 · 데이터 연관 · RANSAC · M-Estimation · 공분산 추정)",
+      "authors": [
+        "Timothy D. Barfoot"
+      ],
+      "year": 2024,
+      "venue": "Cambridge University Press",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/barfoot_2024_state_estimation_for_robotics_2ed.pdf",
+      "method": [
+        "estimation",
+        "slam-perception"
+      ],
+      "platform": [
+        "general",
+        "mobile",
+        "uav"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation",
+        "navigation"
+      ],
+      "keywords": [
+        "NEES",
+        "NIS",
+        "Consistency",
+        "Bias Estimation",
+        "Observability",
+        "Data Association",
+        "RANSAC",
+        "M-Estimation",
+        "IRLS",
+        "Huber",
+        "Cauchy",
+        "Covariance Estimation",
+        "Inverse-Wishart"
+      ],
+      "summary": "실제 로봇 시스템에서 가우시안·무편향·알려진 대응 가정이 깨질 때 발생하는 비이상성을 NEES/NIS 일관성 검정, 상태 증강 바이어스 추정 및 가관측성 분석, 마할라노비스 게이팅, RANSAC 반복 횟수 유도, IRLS 기반 M-Estimation, 그리고 역위샤트(Inverse-Wishart) MAP 공분산 추정(Cauchy 손실과의 동치성 포함)으로 정식화한다.",
+      "relations": [
+        {
+          "target": "book-state-estimation-ch04",
+          "type": "builds_on",
+          "label": "실전 비이상성 강인화"
+        }
+      ],
+      "source_file": "notes/books/state_estimation_for_robotics/ch05_handling_nonidealities.md",
       "cited_by_local": []
+    },
+    {
+      "id": "book-state-estimation-ch07",
+      "type": "book_chapter",
+      "book_title": "State Estimation for Robotics (2nd Edition)",
+      "chapter": "Ch. 7",
+      "title": "Ch. 7 3차원 기하학 기초 (Primer on 3D Geometry: 회전 · 자세 · 미소 섭동 · 카메라/LiDAR/IMU 센서 모델)",
+      "authors": [
+        "Timothy D. Barfoot"
+      ],
+      "year": 2024,
+      "venue": "Cambridge University Press",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/barfoot_2024_state_estimation_for_robotics_2ed.pdf",
+      "method": [
+        "estimation",
+        "slam-perception"
+      ],
+      "platform": [
+        "general",
+        "mobile",
+        "uav"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation",
+        "navigation"
+      ],
+      "keywords": [
+        "Vectrix",
+        "Rotation Matrix",
+        "Euler Angles",
+        "Gimbal Lock",
+        "Axis-Angle",
+        "Rodrigues Formula",
+        "Unit Quaternion",
+        "Poisson Kinematics",
+        "Perturbing Rotations",
+        "Transformation Matrix",
+        "Frenet-Serret Frame",
+        "Pinhole Camera",
+        "Stereo Camera",
+        "RAE LiDAR",
+        "IMU Specific Force"
+      ],
+      "summary": "3차원 강체 상태추정의 기하학적 출발점으로서 벡트릭스 기반 좌표계 표현, Barfoot 수동(Passive) 회전행렬과 Lynch & Park 능동(Active) 표기의 비교, 회전 매개변수화(오일러 각·축-각·단위 쿼터니언), 푸아송 회전 기구학 및 곱셈 미소 섭동, 4x4 자세 변환행렬·프레네-세레 프레임, 그리고 핀홀/스테레오 카메라·RAE LiDAR·IMU(2판 개정) 센서 모델과 야코비안을 수식 중심으로 단계별 유도",
+      "relations": [
+        {
+          "target": "book-modern-robotics-ch03",
+          "type": "compares_with",
+          "label": "좌표계·회전 표기 비교"
+        }
+      ],
+      "source_file": "notes/books/state_estimation_for_robotics/ch07_3d_geometry_primer.md",
+      "cited_by_local": [
+        {
+          "id": "book-state-estimation-ch08",
+          "title": "Ch. 8 행렬 리 군 (Matrix Lie Groups: SO(3)/SE(3) · 지수사상 · BCH · 리만 최적화 · SE(3) 불확실성 전파 · 불변 EKF)",
+          "year": 2024,
+          "type": "builds_on",
+          "label": "3D 기하 → 리 군 대수"
+        }
+      ]
+    },
+    {
+      "id": "book-state-estimation-ch08",
+      "type": "book_chapter",
+      "book_title": "State Estimation for Robotics (2nd Edition)",
+      "chapter": "Ch. 8",
+      "title": "Ch. 8 행렬 리 군 (Matrix Lie Groups: SO(3)/SE(3) · 지수사상 · BCH · 리만 최적화 · SE(3) 불확실성 전파 · 불변 EKF)",
+      "authors": [
+        "Timothy D. Barfoot"
+      ],
+      "year": 2024,
+      "venue": "Cambridge University Press",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/barfoot_2024_state_estimation_for_robotics_2ed.pdf",
+      "method": [
+        "estimation",
+        "slam-perception"
+      ],
+      "platform": [
+        "general",
+        "mobile",
+        "uav",
+        "manipulator"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation",
+        "navigation"
+      ],
+      "keywords": [
+        "Matrix Lie Groups",
+        "SO(3)",
+        "SE(3)",
+        "Lie Algebra",
+        "Exponential Map",
+        "Left Jacobian",
+        "Adjoint",
+        "BCH Formula",
+        "Riemannian Optimization",
+        "Concentrated Gaussian",
+        "Banana Distribution",
+        "Pose Compounding",
+        "Pose Fusion",
+        "Invariant EKF",
+        "Equivariance"
+      ],
+      "summary": "교재 전체의 수학적 심장부로서 SO(3)·SE(3) 리 군과 리 대수, 지수·로그 사상과 좌측 야코비안·6x6 수반 표현, BCH 공식과 1차 근사, 동차점 연산자와 리만 다양체 최적화(2판 신설), 리 군 기구학 선형화, Barfoot의 대표 기여인 SE(3) 집중 가우시안(바나나 분포)·4차 BCH 자세 합성·자세 융합·스테레오 카메라 불확실성 전파, 그리고 대칭성·불변성·등변성과 불변 EKF(IEKF, 2판 신설)를 단계별로 엄밀 유도",
+      "relations": [
+        {
+          "target": "book-state-estimation-ch07",
+          "type": "builds_on",
+          "label": "3D 기하 → 리 군 대수"
+        },
+        {
+          "target": "book-modern-robotics-ch03",
+          "type": "extends",
+          "label": "리 군 미적분·확률 확장"
+        }
+      ],
+      "source_file": "notes/books/state_estimation_for_robotics/ch08_matrix_lie_groups.md",
+      "cited_by_local": [
+        {
+          "id": "book-state-estimation-ch09",
+          "title": "Ch. 9 자세 추정 문제 (Pose Estimation: 포인트클라우드 정합 · 포즈 그래프 · SE_2(3) 관성항법 & IMU 사전적분)",
+          "year": 2024,
+          "type": "builds_on",
+          "label": "리 군 응용: 자세 추정"
+        },
+        {
+          "id": "paper-2022-xu-fast-lio2",
+          "title": "FAST-LIO2: Fast Direct LiDAR-Inertial Odometry",
+          "year": 2022,
+          "type": "textbook_foundation",
+          "label": "SO(3)/SE(3) 매니폴드 연산"
+        }
+      ]
+    },
+    {
+      "id": "book-state-estimation-ch09",
+      "type": "book_chapter",
+      "book_title": "State Estimation for Robotics (2nd Edition)",
+      "chapter": "Ch. 9",
+      "title": "Ch. 9 자세 추정 문제 (Pose Estimation: 포인트클라우드 정합 · 포즈 그래프 · SE_2(3) 관성항법 & IMU 사전적분)",
+      "authors": [
+        "Timothy D. Barfoot"
+      ],
+      "year": 2024,
+      "venue": "Cambridge University Press",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/barfoot_2024_state_estimation_for_robotics_2ed.pdf",
+      "method": [
+        "estimation",
+        "slam-perception"
+      ],
+      "platform": [
+        "general",
+        "mobile",
+        "uav"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation",
+        "navigation"
+      ],
+      "keywords": [
+        "Point-Cloud Alignment",
+        "Wahba Problem",
+        "SVD",
+        "Unit Quaternion",
+        "ICP",
+        "SE(3) EKF",
+        "Invariant EKF",
+        "Pose-Graph Relaxation",
+        "SE_2(3)",
+        "Extended Pose",
+        "Time Machines",
+        "IMU Pre-Integration"
+      ],
+      "summary": "기지 환경에서의 3D 자세 추정 핵심 문제 4가지—포인트클라우드 정합(단위 사원수·SVD 행렬식 부호 보정·SE(3) 가우스-뉴턴), 포인트클라우드 추적(SE(3) EKF 및 배치 MAP), 포즈 그래프 완화(희소 그래프 라플라시안과 좌측 자코비안), 그리고 2판 핵심 신설인 확장 포즈 군 SE_2(3) 기반 관성항법·타임머신·IMU 사전적분—을 단계별로 완전 유도",
+      "relations": [
+        {
+          "target": "book-state-estimation-ch08",
+          "type": "builds_on",
+          "label": "리 군 응용: 자세 추정"
+        }
+      ],
+      "source_file": "notes/books/state_estimation_for_robotics/ch09_pose_estimation.md",
+      "cited_by_local": [
+        {
+          "id": "book-state-estimation-ch10",
+          "title": "Ch. 10 자세-랜드마크 동시 추정 (Pose-and-Point Estimation: 번들 조정 BA · 슈어 보완 희소성 · 배치 SLAM)",
+          "year": 2024,
+          "type": "builds_on",
+          "label": "자세 추정 → 자세+지도 동시 추정"
+        },
+        {
+          "id": "paper-2022-xu-fast-lio2",
+          "title": "FAST-LIO2: Fast Direct LiDAR-Inertial Odometry",
+          "year": 2022,
+          "type": "textbook_foundation",
+          "label": "관성 항법 · 포인트클라우드 정합"
+        }
+      ]
     },
     {
       "id": "book-state-estimation-ch10",
@@ -650,6 +1402,71 @@
         }
       ],
       "source_file": "notes/books/state_estimation_for_robotics/ch10_pose_and_point_estimation.md",
+      "cited_by_local": [
+        {
+          "id": "book-state-estimation-ch11",
+          "title": "Ch. 11 연속시간 상태추정 (Continuous-Time Estimation: SE(3) WNOA SDE 사전분포 · STEAM · 비동기 센서 보간)",
+          "year": 2024,
+          "type": "extends",
+          "label": "이산 SLAM → 연속시간 STEAM"
+        }
+      ]
+    },
+    {
+      "id": "book-state-estimation-ch11",
+      "type": "book_chapter",
+      "book_title": "State Estimation for Robotics (2nd Edition)",
+      "chapter": "Ch. 11",
+      "title": "Ch. 11 연속시간 상태추정 (Continuous-Time Estimation: SE(3) WNOA SDE 사전분포 · STEAM · 비동기 센서 보간)",
+      "authors": [
+        "Timothy D. Barfoot"
+      ],
+      "year": 2024,
+      "venue": "Cambridge University Press",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/barfoot_2024_state_estimation_for_robotics_2ed.pdf",
+      "method": [
+        "estimation",
+        "slam-perception"
+      ],
+      "platform": [
+        "general",
+        "mobile",
+        "uav"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation",
+        "navigation"
+      ],
+      "keywords": [
+        "Continuous-Time Estimation",
+        "STEAM",
+        "WNOA",
+        "Gaussian Process",
+        "Local SDE",
+        "SE(3) Interpolation",
+        "Asynchronous Sensors",
+        "Rolling Shutter",
+        "LiDAR Motion Distortion",
+        "Block-Tridiagonal Sparsity"
+      ],
+      "summary": "회전식 LiDAR·롤링 셔터 카메라 같은 비동기·고주파 센서를 이산 포즈 폭발 없이 다루기 위해, SE(3) 상의 가속도 백색잡음(WNOA) 비선형 SDE를 국소 리 대수 GP로 근사해 희소 모션 사전분포를 유도하고, STEAM 배치 MAP 최적화와 O(1) 연속시간 평균·공분산 보간/외삽을 완전 전개",
+      "relations": [
+        {
+          "target": "book-state-estimation-ch03",
+          "type": "builds_on",
+          "label": "연속시간 GP 사전분포 확장"
+        },
+        {
+          "target": "book-state-estimation-ch10",
+          "type": "extends",
+          "label": "이산 SLAM → 연속시간 STEAM"
+        }
+      ],
+      "source_file": "notes/books/state_estimation_for_robotics/ch11_continuous_time_estimation.md",
       "cited_by_local": []
     },
     {
@@ -1056,7 +1873,7 @@
       "summary": "서로 다른 능력 벡터(Trait)를 지닌 이종 멀티로봇 팀이 긴밀한 협업(Tight Cooperation)이 요구되는 공간 분산 작업을 수행하는 ST-MR-TA 문제에서, 양방향 Cross-Attention 인코더-디코더와 학습 시 교착 회피 메커니즘(CFM), POMO 기반 REINFORCE로 실시간 분산 정책(HeteroMRTA)을 학습해 최대 150대 로봇·500개 작업까지 Zero-shot 일반화를 입증한 IEEE RA-L 2025 논문입니다.",
       "relations": [
         {
-          "target": "book-modern-robotics-ch10-motion-planning",
+          "target": "book-modern-robotics-ch10",
           "type": "textbook_foundation",
           "label": "단일 계획 → 이종 스케줄링"
         },
@@ -1149,6 +1966,24 @@
       "label": "메커니즘 수학화"
     },
     {
+      "source": "book-modern-robotics-ch02",
+      "target": "book-modern-robotics-ch03",
+      "type": "builds_on",
+      "label": "강체 형상공간 표현"
+    },
+    {
+      "source": "book-modern-robotics-ch03",
+      "target": "book-modern-robotics-ch04",
+      "type": "builds_on",
+      "label": "지수좌표 → 순기구학"
+    },
+    {
+      "source": "book-modern-robotics-ch04",
+      "target": "book-modern-robotics-ch05",
+      "type": "builds_on",
+      "label": "순기구학 미분"
+    },
+    {
       "source": "book-modern-robotics-ch06",
       "target": "book-modern-robotics-ch07",
       "type": "builds_on",
@@ -1161,6 +1996,12 @@
       "label": "자코비안 → 동역학"
     },
     {
+      "source": "book-modern-robotics-ch08",
+      "target": "book-modern-robotics-ch09",
+      "type": "builds_on",
+      "label": "동역학 토크 제약 반영"
+    },
+    {
       "source": "book-modern-robotics-ch02",
       "target": "book-modern-robotics-ch10",
       "type": "builds_on",
@@ -1171,18 +2012,6 @@
       "target": "book-modern-robotics-ch10",
       "type": "builds_on",
       "label": "경로 + 시간할당 결합"
-    },
-    {
-      "source": "book-modern-robotics-ch08-dynamics",
-      "target": "book-modern-robotics-ch11-13-control-mobile",
-      "type": "builds_on",
-      "label": "동역학 기반 제어"
-    },
-    {
-      "source": "book-modern-robotics-ch10-motion-planning",
-      "target": "book-modern-robotics-ch11-13-control-mobile",
-      "type": "builds_on",
-      "label": "목표 궤적 추종"
     },
     {
       "source": "book-modern-robotics-ch08",
@@ -1209,10 +2038,82 @@
       "label": "접촉 힘 제어 연동"
     },
     {
+      "source": "book-modern-robotics-ch02",
+      "target": "book-modern-robotics-ch13",
+      "type": "builds_on",
+      "label": "Pfaffian 비홀로노믹 구속"
+    },
+    {
+      "source": "book-modern-robotics-ch11",
+      "target": "book-modern-robotics-ch13",
+      "type": "builds_on",
+      "label": "모바일 피드백 제어"
+    },
+    {
+      "source": "book-state-estimation-ch01",
+      "target": "book-state-estimation-ch02",
+      "type": "builds_on",
+      "label": "확률적 상태 표현"
+    },
+    {
+      "source": "book-state-estimation-ch02",
+      "target": "book-state-estimation-ch03",
+      "type": "builds_on",
+      "label": "가우시안 추론 적용"
+    },
+    {
+      "source": "book-state-estimation-ch03",
+      "target": "book-state-estimation-ch04",
+      "type": "builds_on",
+      "label": "선형 → 비선형 추정 확장"
+    },
+    {
+      "source": "book-state-estimation-ch04",
+      "target": "book-state-estimation-ch05",
+      "type": "builds_on",
+      "label": "실전 비이상성 강인화"
+    },
+    {
+      "source": "book-modern-robotics-ch03",
+      "target": "book-state-estimation-ch07",
+      "type": "compares_with",
+      "label": "좌표계·회전 표기 비교"
+    },
+    {
+      "source": "book-state-estimation-ch07",
+      "target": "book-state-estimation-ch08",
+      "type": "builds_on",
+      "label": "3D 기하 → 리 군 대수"
+    },
+    {
+      "source": "book-modern-robotics-ch03",
+      "target": "book-state-estimation-ch08",
+      "type": "extends",
+      "label": "리 군 미적분·확률 확장"
+    },
+    {
+      "source": "book-state-estimation-ch08",
+      "target": "book-state-estimation-ch09",
+      "type": "builds_on",
+      "label": "리 군 응용: 자세 추정"
+    },
+    {
       "source": "book-state-estimation-ch09",
       "target": "book-state-estimation-ch10",
       "type": "builds_on",
       "label": "자세 추정 → 자세+지도 동시 추정"
+    },
+    {
+      "source": "book-state-estimation-ch03",
+      "target": "book-state-estimation-ch11",
+      "type": "builds_on",
+      "label": "연속시간 GP 사전분포 확장"
+    },
+    {
+      "source": "book-state-estimation-ch10",
+      "target": "book-state-estimation-ch11",
+      "type": "extends",
+      "label": "이산 SLAM → 연속시간 STEAM"
     },
     {
       "source": "book-modern-robotics-ch11",
@@ -1305,7 +2206,7 @@
       "label": "강화학습 vs 확산 모방학습"
     },
     {
-      "source": "book-modern-robotics-ch10-motion-planning",
+      "source": "book-modern-robotics-ch10",
       "target": "paper-2025-dai-hetero-mrta",
       "type": "textbook_foundation",
       "label": "단일 계획 → 이종 스케줄링"

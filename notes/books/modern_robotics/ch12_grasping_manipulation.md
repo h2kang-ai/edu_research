@@ -329,8 +329,8 @@ $$\mathcal{F}_{\text{ext}} + \sum_i k_i \mathcal{F}_i = \mathcal{G}\dot{\mathcal
 
 ## 6. 논문 및 후속 챕터와의 연결 포인트
 - **전신 제어(WBC) 및 4족/휴머노이드 보행 제어**: 본 챕터의 3D 내접 마찰 피라미드와 합성 렌치 콘(Contact Wrench Cone, CWC)은 현대 휴머노이드·4족 로봇의 **MPC / WBC-QP**에서 미끄러짐 방지 및 다중 접촉 균형 조건(ZMP의 3D 일반화)으로 그대로 삽입된다.
-- **접촉 풍부 조작(Contact-Rich Manipulation)과 강화학습/모방학습**: 접촉 모드($3^n$ 조합 폭발)와 비미분성(Non-smoothness) 때문에 고전 계획이 어려운 영역에서 Diffusion Policy(`paper-2024-chi-diffusion-policy`)나 RL 기반 정책(`paper-2019-hwangbo-legged-rl`)이 강력한 대안으로 부상했으며, 시뮬레이터(MuJoCo, Isaac Gym 등) 내부의 접촉 솔버는 Ch. 12 말미에 언급된 **LCP/NCP 및 볼록 접촉 최적화**에 기반한다.
-- **Ch. 11과의 직접 연동**: Ch. 11의 하이브리드 모션-힘 제어와 임피던스 제어는 Ch. 12의 접촉 모드(R/S/B)와 쌍대성(운동 구속 수 = 힘 자유도 수) 위에서 비로소 물리적으로 일관된 제어 목표를 설정할 수 있다.
+- **접촉 풍부 조작(Contact-Rich Manipulation)과 강화학습/모방학습**: 접촉 모드($3^n$ 조합 폭발)와 비미분성(Non-smoothness) 때문에 고전 계획이 어려운 영역에서 Diffusion Policy([[paper-2024-chi-diffusion-policy|Chi et al., 2024]])나 RL 기반 정책([[paper-2019-hwangbo-legged-rl|Hwangbo et al., 2019]])이 강력한 대안으로 부상했으며, 시뮬레이터(MuJoCo, Isaac Gym 등) 내부의 접촉 솔버는 Ch. 12 말미에 언급된 **LCP/NCP 및 볼록 접촉 최적화**에 기반한다.
+- **[[book-modern-robotics-ch11|Ch. 11 로봇 제어]]와의 직접 연동**: Ch. 11의 하이브리드 모션-힘 제어와 임피던스 제어는 Ch. 12의 접촉 모드(R/S/B)와 쌍대성(운동 구속 수 = 힘 자유도 수) 위에서 비로소 물리적으로 일관된 제어 목표를 설정할 수 있다.
 
 ## 7. 핵심 정리 체크리스트
 - [ ] 접촉 법선 비관통 조건 $\hat{n}^\top(\dot{p}_A - \dot{p}_B) \ge 0$에서 공간 트위스트-렌치 부등식 $\mathcal{F}^\top(\mathcal{V}_A - \mathcal{V}_B) \ge 0$을 직접 유도할 수 있다.

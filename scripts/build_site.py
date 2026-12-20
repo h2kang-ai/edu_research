@@ -457,6 +457,7 @@ def build() -> None:
     data_js = "window.EDU_WS_DATA = " + json.dumps(payload, ensure_ascii=False) + ";\n"
     (SITE_DIR / "data.js").write_text(data_js, encoding="utf-8")
     (SITE_DIR / "index.html").write_text(HTML_TEMPLATE, encoding="utf-8")
+    (SITE_DIR / ".nojekyll").write_text("", encoding="utf-8")
 
     print(
         f"[OK] Built site ({built_at}): "

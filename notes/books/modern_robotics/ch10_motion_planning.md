@@ -330,11 +330,11 @@ $$\text{subject to} \quad \dot{x}(t) = f(x(t), u(t)),\quad u(t) \in \mathcal{U},
 ---
 
 ## 6. 논문 및 후속 챕터와의 연결 포인트
-- **Ch. 9 & Ch. 11과의 직렬 결합**: Ch. 10의 기하학적 경로 $q(s)$ → Ch. 9의 동역학 제약 시간 할당 $s(t)$ → Ch. 11의 피드백 제어기(Computed Torque / 임피던스)로 이어지는 고전 로보틱스 계획-제어 아키텍처를 완성한다.
-- **Ch. 13 바퀴형 모바일 로봇 계획**: 본 챕터의 RRT 국소 계획기와 격자 이산 제어 계획은 Ch. 13의 **Dubins / Reeds–Shepp 최단 곡선**과 결합해 비홀로노믹 자율주행 경로 계획의 핵심 엔진이 된다.
+- **Ch. 9 & Ch. 11과의 직렬 결합**: Ch. 10의 기하학적 경로 $q(s)$ → [[book-modern-robotics-ch09|Ch. 9 시간 할당]] $s(t)$ → [[book-modern-robotics-ch11|Ch. 11 피드백 제어]](Computed Torque / 임피던스)로 이어지는 고전 로보틱스 계획-제어 아키텍처를 완성한다.
+- **[[book-modern-robotics-ch13|Ch. 13 바퀴형 모바일 로봇]] 계획**: 본 챕터의 RRT 국소 계획기와 격자 이산 제어 계획은 Ch. 13의 **Dubins / Reeds–Shepp 최단 곡선**과 결합해 비홀로노믹 자율주행 경로 계획의 핵심 엔진이 된다.
 - **최신 안전 제어(CBF) 및 다중 로봇 계획(MRTA/TAMP)과의 연결**:
-  - 인공 포텐셜 필드의 실시간 장애물 회피 철학은 현대 제어에서 **제어 배리어 함수(CBF-QP, `paper-2019-ames-cbf-theory`)**로 수학적 엄밀성(전방 불변성)을 갖추며 진화했다.
-  - 다중 에이전트 환경에서는 단일 로봇 C-space 계획이 작업 할당(**MRTA**, `paper-2025-dai-hetero-mrta`) 및 다중 에이전트 경로 탐색(MAPF/CBS)으로 확장된다.
+  - 인공 포텐셜 필드의 실시간 장애물 회피 철학은 현대 제어에서 **제어 배리어 함수(CBF-QP, [[paper-2019-ames-cbf-theory|Ames et al., 2019]])**로 수학적 엄밀성(전방 불변성)을 갖추며 진화했다.
+  - 다중 에이전트 환경에서는 단일 로봇 C-space 계획이 작업 할당(**MRTA**, [[paper-2025-dai-hetero-mrta|Dai et al., 2025]]) 및 다중 에이전트 경로 탐색(MAPF/CBS)으로 확장된다.
 
 ## 7. 핵심 정리 체크리스트
 - [ ] 병진 로봇의 C-space 장애물을 민코프스키 합 $\mathcal{B} \oplus (-\mathcal{A}_0)$으로 유도하고, 구체 근사 부호 거리 하한이 왜 보수적인지 설명할 수 있다.

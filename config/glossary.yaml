@@ -248,3 +248,389 @@ terms:
     ko: "그래프 신경망"
     desc: "노드와 엣지로 구성된 그래프 구조(로봇-작업 관계, 멀티에이전트 통신망)를 직접 인코딩하는 신경망 아키텍처."
     category: "learning"
+
+  MAP:
+    full: "Maximum A Posteriori Estimation"
+    ko: "최대 사후 확률 추정"
+    desc: "사전 확률과 관측 우도를 결합한 사후 확률 분포 p(x|z)의 최빈값(Mode)을 최적화로 찾는 추정 기법."
+    category: "estimation"
+  MLE:
+    full: "Maximum Likelihood Estimation"
+    ko: "최대 우도 추정"
+    desc: "사전 분포 없이 관측 데이터 우도 p(z|x)를 최대화하는 상태 또는 파라미터를 찾는 추정 기법."
+    category: "estimation"
+  KF:
+    full: "Kalman Filter"
+    ko: "칼만 필터"
+    desc: "선형-가우시안 시스템에서 예측과 보정을 재귀적으로 반복해 최적 상태 평균과 공분산을 계산하는 필터."
+    category: "estimation"
+  IEKF:
+    full: "Iterated Extended Kalman Filter / Invariant EKF"
+    ko: "반복/불변 확장 칼만 필터"
+    desc: "보정 단계를 반복 재선형화해 Gauss-Newton MAP과 동치를 이루는 EKF(또는 리 군 대칭성을 보존하는 불변 EKF)."
+    category: "estimation"
+  IESKF:
+    full: "Iterated Error-State Kalman Filter"
+    ko: "반복 오차상태 칼만 필터"
+    desc: "명목 상태와 접공간 오차 상태를 분리해 매니폴드 위에서 반복 보정을 수행하는 고정밀 상태추정 필터."
+    category: "estimation"
+  SPKF:
+    full: "Sigmapoint Kalman Filter"
+    ko: "시그마포인트 칼만 필터"
+    desc: "자코비안 미분 없이 결정론적 시그마포인트 집합을 비선형 함수에 통과시켜 평균과 공분산을 근사하는 필터(UKF 포함)."
+    category: "estimation"
+  ISPKF:
+    full: "Iterated Sigmapoint Kalman Filter"
+    ko: "반복 시그마포인트 칼만 필터"
+    desc: "시그마포인트 보정 단계를 반복 수행해 사후 평균에 근접하도록 비선형 추정 정확도를 높인 필터."
+    category: "estimation"
+  RTS:
+    full: "Rauch-Tung-Striebel Smoother"
+    ko: "라우흐-퉁-스트리벨 스무더"
+    desc: "전방 칼만 필터링 후 후방 재귀 패스를 수행해 전체 구간 데이터를 반영한 배치 사후 추정을 O(K)에 구하는 스무더."
+    category: "estimation"
+  KBF:
+    full: "Kalman-Bucy Filter"
+    ko: "칼만-부시 필터"
+    desc: "연속시간 선형 확률미분방정식 시스템에 대한 연속시간 칼만 필터로, 공분산은 리카티 미분방정식을 따름."
+    category: "estimation"
+  SWF:
+    full: "Sliding-Window Filter"
+    ko: "슬라이딩 윈도우 필터"
+    desc: "최근 일정 구간의 상태만 배치 최적화로 유지하고 오래된 상태는 슈어 보완으로 주변화하는 실시간 추정기."
+    category: "estimation"
+  FEJ:
+    full: "First-Estimates Jacobian"
+    ko: "최초 추정치 야코비안"
+    desc: "슬라이딩 윈도우/EKF SLAM에서 선형화점을 최초 추정치에 고정해 비가관측 방향의 가짜 정보 유입을 막는 기법."
+    category: "estimation"
+  BCH:
+    full: "Baker-Campbell-Hausdorff Formula"
+    ko: "베이커-캠벨-하우스도르프 공식"
+    desc: "비교환 행렬 리 군 원소의 곱 ln(exp(A)exp(B))을 리 대수 교환자 급수로 전개하는 핵심 항등식."
+    category: "estimation"
+  CRLB:
+    full: "Cramér-Rao Lower Bound"
+    ko: "크라메르-라오 하한"
+    desc: "불편 추정기가 달성할 수 있는 추정 오차 공분산의 이론적 최솟값으로, 피셔 정보 행렬의 역행렬로 주어짐."
+    category: "estimation"
+  FIM:
+    full: "Fisher Information Matrix"
+    ko: "피셔 정보 행렬"
+    desc: "관측 확률분포가 미지 파라미터 변화에 얼마나 민감한지 측정하는 행렬로, CRLB 및 자연 경사 하강의 계량에 쓰임."
+    category: "estimation"
+  SMW:
+    full: "Sherman-Morrison-Woodbury Identity"
+    ko: "셔먼-모리슨-우드버리 역행렬 항등식"
+    desc: "저랭크 보정이 더해진 행렬의 역행렬을 이중 형태로 변환하는 항등식. 칼만 게인 및 FAST-LIO2 고속 연산의 핵심."
+    category: "estimation"
+  NEES:
+    full: "Normalized Estimation Error Squared"
+    ko: "정규화 추정 오차 제곱"
+    desc: "추정 오차와 공분산의 마할라노비스 거리를 카이제곱 분포와 비교해 추정기 일관성(과신 여부)을 검증하는 지표."
+    category: "estimation"
+  NIS:
+    full: "Normalized Innovation Squared"
+    ko: "정규화 혁신 오차 제곱"
+    desc: "관측 잔차(Innovation)와 혁신 공분산으로 필터의 모델 적합도와 일관성을 온라인 검증하는 카이제곱 통계량."
+    category: "estimation"
+  GVI:
+    full: "Gaussian Variational Inference"
+    ko: "가우시안 변분 추론"
+    desc: "실제 사후 분포와의 KL 발산을 최소화하는 최적의 가우시안 근사 분포를 자연 경사 하강으로 찾는 변분 추정 기법."
+    category: "estimation"
+  ESGVI:
+    full: "Exactly Sparse Gaussian Variational Inference"
+    ko: "정확 희소 가우시안 변분 추론"
+    desc: "팩터 그래프의 희소성을 그대로 보존하며 Takahashi 재귀로 주변 공분산만 계산해 대규모 비선형 추정으로 확장한 GVI."
+    category: "estimation"
+  ELBO:
+    full: "Evidence Lower Bound"
+    ko: "증거 하한"
+    desc: "변분 추론에서 로그 주변 우도 ln p(z)의 하한으로, ELBO 최대화는 사후 분포와의 KL 발산 최소화와 동치임."
+    category: "estimation"
+  NGD:
+    full: "Natural Gradient Descent"
+    ko: "자연 경사 하강법"
+    desc: "유클리드 거리가 아닌 확률분포 다양체의 피셔 정보 계량(KL 거리)을 따라 파라미터를 갱신하는 최적화 방법."
+    category: "estimation"
+  IRLS:
+    full: "Iteratively Reweighted Least Squares"
+    ko: "반복 재가중 최소제곱법"
+    desc: "Huber·Cauchy 같은 비이차 강인 손실(M-Estimation)을 잔차 기반 가중치 갱신을 통해 가중 최소제곱 반복으로 푸는 기법."
+    category: "estimation"
+  RANSAC:
+    full: "Random Sample Consensus"
+    ko: "랜덤 샘플 합의"
+    desc: "이상치(Outlier)가 섞인 데이터에서 최소 표본을 무작위 추출·검증해 정상치(Inlier) 집합과 모델을 강인하게 추정하는 알고리즘."
+    category: "perception"
+  GP:
+    full: "Gaussian Process"
+    ko: "가우시안 프로세스"
+    desc: "유한 개 시점의 함수값이 모두 결합 가우시안 분포를 따르는 함수 공간 위의 확률 분포. 연속시간 궤적 사전분포에 활용됨."
+    category: "estimation"
+  SDE:
+    full: "Stochastic Differential Equation"
+    ko: "확률 미분 방정식"
+    desc: "백색 잡음 같은 확률 과정 항이 포함된 연속시간 미분방정식으로, 연속시간 모션 모델과 확산 모델의 수학적 기반."
+    category: "estimation"
+  WNOA:
+    full: "White-Noise-on-Acceleration Motion Prior"
+    ko: "가속도 백색잡음 모션 사전분포"
+    desc: "가속도를 백색 잡음으로 모델링해 정확히 블록 삼중대각 희소성을 갖는 연속시간 GP 궤적 사전분포."
+    category: "estimation"
+  STEAM:
+    full: "Simultaneous Trajectory Estimation and Mapping"
+    ko: "연속시간 동시 궤적 추정 및 지도 작성"
+    desc: "SE(3) 상의 희소 GP 모션 사전분포를 이용해 비동기 센서 데이터로부터 연속시간 궤적과 지도를 동시에 최적화하는 프레임워크."
+    category: "perception"
+  BA:
+    full: "Bundle Adjustment"
+    ko: "번들 조정"
+    desc: "다중 시점 카메라 자세와 3D 랜드마크 좌표를 재투영 오차 최소화 및 슈어 보완 희소 최적화로 동시 정밀 보정하는 기법."
+    category: "perception"
+  ICP:
+    full: "Iterative Closest Point"
+    ko: "반복 최근접점 정합"
+    desc: "두 포인트 클라우드 간 최근접 대응점 탐색과 강체 변환(SVD/Gauss-Newton) 추정을 번갈아 반복해 정합하는 알고리즘."
+    category: "perception"
+  LIO:
+    full: "LiDAR-Inertial Odometry"
+    ko: "라이다-관성 주행거리 측정"
+    desc: "3D LiDAR 포인트 클라우드와 고주파 IMU 관성 데이터를 융합해 실시간으로 로봇 자세와 지도를 추정하는 기법."
+    category: "perception"
+  LOAM:
+    full: "LiDAR Odometry and Mapping"
+    ko: "라이다 오도메트리 및 매핑"
+    desc: "에지·평면 특징점을 추출해 고주파 오도메트리와 저주파 매핑을 병렬 수행하는 고전 LiDAR SLAM 아키텍처."
+    category: "perception"
+  ikd-Tree:
+    full: "Incremental k-d Tree"
+    ko: "증분형 k-d 트리"
+    desc: "FAST-LIO2에서 제안된 동적 k-d 트리로, 점 단위 증분 삽입·지연 삭제·비동기 재균형을 통해 O(log n) 맵 갱신을 달성."
+    category: "perception"
+  SVD:
+    full: "Singular Value Decomposition"
+    ko: "특이값 분해"
+    desc: "임의 행렬을 직교행렬과 특이값 대각행렬의 곱 UΣVᵀ로 분해하는 기법. 의사역행렬, 포인트클라우드 정합, 특이점 분석에 필수."
+    category: "estimation"
+  KL:
+    full: "Kullback-Leibler Divergence"
+    ko: "쿨백-라이블러 발산"
+    desc: "두 확률 분포 q와 p 사이의 비대칭적 정보 차이를 측정하는 측도. 변분 추론(GVI)과 RL(TRPO)의 핵심 목적·제약 항."
+    category: "estimation"
+  PDF:
+    full: "Probability Density Function"
+    ko: "확률 밀도 함수"
+    desc: "연속 확률 변수가 특정 구간에 놓일 확률을 적분으로 정의하는 비음수 정규화 함수."
+    category: "estimation"
+  MMSE:
+    full: "Minimum Mean-Squared Error Estimator"
+    ko: "최소 평균제곱오차 추정기"
+    desc: "추정 오차 제곱의 기댓값을 최소화하는 추정기로, 조건부 사후 평균 E[x|z]과 일치함."
+    category: "estimation"
+  BLUE:
+    full: "Best Linear Unbiased Estimator"
+    ko: "최선 선형 불편 추정기"
+    desc: "선형 불편 추정기 가운데 분산(공분산 행렬)이 최소인 추정기. 가우시안 가정 없이도 칼만 필터의 최적성을 보장함."
+    category: "estimation"
+  ZOH:
+    full: "Zero-Order Hold"
+    ko: "영차 홀드"
+    desc: "샘플링 구간 동안 입력 신호를 상수로 유지해 연속시간 동역학을 이산시간 모델로 변환하는 이산화 방식."
+    category: "control"
+  RMSE:
+    full: "Root Mean Square Error"
+    ko: "평균 제곱근 오차"
+    desc: "추정값과 참값 차이의 제곱 평균에 제곱근을 취한 대표적 정량 정확도 지표."
+    category: "meta"
+  ECBF:
+    full: "Exponential Control Barrier Function"
+    ko: "지수 제어 배리어 함수"
+    desc: "상대 차수가 2 이상인 고차 안전 제약에 대해 선형 극배치 조건을 통해 전방 불변성을 보장하는 CBF 확장 기법."
+    category: "control"
+  ZCBF:
+    full: "Zeroing Control Barrier Function"
+    ko: "영점 제어 배리어 함수"
+    desc: "안전 집합 경계에서 0, 외부에서 음수 값을 가져 경계 발산 없이 강인한 전방 불변성을 제공하는 현대 표준 CBF."
+    category: "control"
+  RCBF:
+    full: "Reciprocal Control Barrier Function"
+    ko: "역수 제어 배리어 함수"
+    desc: "안전 집합 경계에 가까워질수록 값이 무한대로 발산하는 초기 CBF 형태로, 경계 외부 상태 복구가 어려움."
+    category: "control"
+  KKT:
+    full: "Karush-Kuhn-Tucker Conditions"
+    ko: "카루시-쿤-터커 조건"
+    desc: "부등식·등식 제약이 있는 비선형/볼록 최적화 문제의 1차 최적성 필요(볼록 시 충분) 조건."
+    category: "control"
+  SOS:
+    full: "Sum-of-Squares Programming"
+    ko: "제곱합 계획법"
+    desc: "다항식의 비음수 조건을 제곱합 분해와 반정부호 계획법(SDP)으로 변환해 CLF/CBF를 수치 합성하는 기법."
+    category: "control"
+  SDP:
+    full: "Semidefinite Programming"
+    ko: "반정부호 계획법"
+    desc: "행렬 변수의 양반정치(PSD) 제약 하에서 선형 목적함수를 최적화하는 볼록 최적화 문제."
+    category: "control"
+  HJI:
+    full: "Hamilton-Jacobi-Isaacs Reachability"
+    ko: "해밀턴-야코비 도달가능성 해석"
+    desc: "최악의 외란 하에서도 안전을 유지할 수 있는 최대 제어 불변 집합을 편미분방정식으로 계산하는 방법."
+    category: "control"
+  PE:
+    full: "Persistence of Excitation"
+    ko: "지속적 여기 조건"
+    desc: "입력 시퀀스의 행켈 행렬이 완전 행 계수(Full Row Rank)를 가져 시스템의 모든 모드를 충분히 자극함을 보장하는 조건."
+    category: "control"
+  LTI:
+    full: "Linear Time-Invariant System"
+    ko: "선형 시불변 시스템"
+    desc: "시스템 행렬이 시간에 따라 변하지 않고 중첩의 원리가 성립하는 선형 동적 시스템."
+    category: "control"
+  LTV:
+    full: "Linear Time-Varying System"
+    ko: "선형 시변 시스템"
+    desc: "선형 구조는 유지하되 시스템 행렬 A(t), B(t)가 시간에 따라 변하는 동적 시스템."
+    category: "control"
+  IOSS:
+    full: "Input-Output-to-State Stability"
+    ko: "입출력-상태 안정성"
+    desc: "시스템의 입출력 이력이 유계이거나 0으로 수렴할 때 내부 상태 역시 유계·수렴함을 보장하는 비선형 가관측성 개념."
+    category: "control"
+  DeePC:
+    full: "Data-Enabled Predictive Control"
+    ko: "데이터 기반 예측 제어"
+    desc: "Willems 기본 보조정리를 이용해 행켈 행렬로 직접 미래 궤적을 예측하고 정규화 최적 제어를 수행하는 무모델 MPC."
+    category: "control"
+  TEC:
+    full: "Terminal Equality Constraint"
+    ko: "종단 등식 제약"
+    desc: "MPC 예측 구간 끝단의 상태 또는 입출력 시퀀스를 목표 평형점에 고정해 재귀적 실행가능성과 안정성을 보장하는 제약."
+    category: "control"
+  ROA:
+    full: "Region of Attraction"
+    ko: "흡인 영역"
+    desc: "초기 상태가 이 집합 안에 있으면 폐루프 궤적이 목표 평형점(또는 안전 근방)으로 수렴함이 보장되는 영역."
+    category: "control"
+  DLS:
+    full: "Damped Least Squares"
+    ko: "감쇠 최소자승법"
+    desc: "특이점 근방에서 자코비안 의사역행렬의 발산을 막기 위해 감쇠항 λ²I를 추가하는 수치 역기구학 기법."
+    category: "robotics"
+  LP:
+    full: "Linear Programming"
+    ko: "선형 계획법"
+    desc: "선형 목적함수와 선형 부등식/등식 제약으로 이루어진 볼록 최적화. Form Closure 판정 등에 활용됨."
+    category: "control"
+  LCP:
+    full: "Linear Complementarity Problem"
+    ko: "선형 상보성 문제"
+    desc: "강체 접촉·마찰 동역학에서 비관통 조건과 수직항력의 상보 조건(d ≥ 0, f ≥ 0, df = 0)을 정식화하는 문제."
+    category: "robotics"
+  SQP:
+    full: "Sequential Quadratic Programming"
+    ko: "순차 이차 계획법"
+    desc: "비선형 최적화 문제를 매 반복마다 국소 이차 계획법(QP) 부분 문제로 근사해 푸는 대표적 수치 최적화 알고리즘."
+    category: "control"
+  STLC:
+    full: "Small-Time Locally Controllable"
+    ko: "소시간 국소 제어가능성"
+    desc: "임의로 짧은 시간 내에 현재 상태의 열린 근방 내 모든 점으로 이동할 수 있는 비선형 시스템의 제어가능성 성질."
+    category: "control"
+  TOPP:
+    full: "Time-Optimal Path Parameterization"
+    ko: "시간 최적 경로 시간할당"
+    desc: "주어진 기하학적 경로 위에서 구동기 토크·속도 제약을 지키며 이동 시간을 최소화하는 s(t)를 구하는 문제."
+    category: "planning"
+  QDD:
+    full: "Quasi-Direct Drive Actuator"
+    ko: "준직접구동 액추에이터"
+    desc: "낮은 기어비와 고토크 모터를 결합해 반사 관성과 마찰을 줄이고 높은 역구동성(Backdrivability)을 확보한 구동기."
+    category: "robotics"
+  CoT:
+    full: "Cost of Transport"
+    ko: "이동 에너지 효율 지표"
+    desc: "단위 무게의 로봇을 단위 거리 이동시키는 데 드는 무차원 에너지 비용 P/(mgv)."
+    category: "robotics"
+  DDPM:
+    full: "Denoising Diffusion Probabilistic Model"
+    ko: "잡음 제거 확산 확률 모델"
+    desc: "데이터에 점진적으로 가우시안 잡음을 더하는 전방 과정의 역과정을 신경망으로 학습해 복잡한 다봉 분포를 생성하는 모델."
+    category: "learning"
+  DDIM:
+    full: "Denoising Diffusion Implicit Model"
+    ko: "비마르코프 고속 확산 샘플링 모델"
+    desc: "동일한 학습된 DDPM 잡음 예측기를 결정론적 비마르코프 역과정으로 샘플링해 추론 스텝을 대폭 단축하는 기법."
+    category: "learning"
+  BC:
+    full: "Behavioral Cloning"
+    ko: "행동 복제"
+    desc: "전문가 시연 데이터(관측→행동 쌍)에 지도학습을 직접 적용해 정책을 학습하는 가장 기본적인 모방학습 기법."
+    category: "learning"
+  EBM:
+    full: "Energy-Based Model"
+    ko: "에너지 기반 모델"
+    desc: "확률 밀도를 비정규화 에너지 함수 exp(-E(x))/Z로 표현해 다봉 분포를 나타낼 수 있는 암묵적 생성 모델."
+    category: "learning"
+  IBC:
+    full: "Implicit Behavioral Cloning"
+    ko: "암묵적 행동 복제"
+    desc: "에너지 기반 모델(EBM)로 다봉 행동 분포를 표현하고 추론 시 에너지 최소화 최적화를 수행하는 모방학습 기법."
+    category: "learning"
+  FiLM:
+    full: "Feature-wise Linear Modulation"
+    ko: "특징별 선형 변조"
+    desc: "조건 벡터(시각 관측·확산 스텝 등)로부터 스케일과 시프트 파라미터를 생성해 중간 특징 맵을 조건화하는 기법."
+    category: "learning"
+  EMA:
+    full: "Exponential Moving Average"
+    ko: "지수 이동 평균"
+    desc: "학습 중 모델 가중치의 지수 가중 평균을 유지해 확산 모델 등의 추론 안정성과 일반화 성능을 높이는 기법."
+    category: "learning"
+  MHA:
+    full: "Multi-Head Attention"
+    ko: "멀티헤드 어텐션"
+    desc: "여러 개의 독립적인 어텐션 헤드로 서로 다른 표현 부분공간에서 토큰·노드 간 관계를 병렬 포착하는 Transformer 핵심 연산."
+    category: "learning"
+  POMO:
+    full: "Policy Optimization with Multiple Optima"
+    ko: "다중 최적해 기반 정책 최적화"
+    desc: "동일 인스턴스에서 다수의 대칭 롤아웃을 샘플링하고 평균 수익을 베이스라인으로 삼아 분산이 낮은 정책 경사를 얻는 RL 기법."
+    category: "learning"
+  CFM:
+    full: "Constrained Flashforward Mechanism"
+    ko: "제약 전방 시뮬레이션 메커니즘"
+    desc: "HeteroMRTA에서 비동기 의사결정 시 다른 로봇의 미래 도착·연합 완료 시점을 선반영해 교착을 완화하는 스케줄링 기법."
+    category: "multi-agent"
+  ST-MR-TA:
+    full: "Single-Task Robots, Multi-Robot Tasks, Time-Extended Assignment"
+    ko: "단일작업 로봇 · 다중로봇 협업 · 시간확장 할당"
+    desc: "각 로봇은 한 번에 한 작업을 수행하되 하나의 작업에 여러 이종 로봇의 협업이 필요하고 전체 일정을 계획하는 MRTA 분류."
+    category: "multi-agent"
+  AWAR:
+    full: "Average Wasted Ability Ratio"
+    ko: "평균 낭비 능력 비율"
+    desc: "이종 멀티로봇 작업 할당에서 작업 요구 능력을 초과해 과잉 투입된 로봇 능력의 비율을 측정하는 효율성 지표."
+    category: "multi-agent"
+  CRBA:
+    full: "Composite Rigid-Body Algorithm"
+    ko: "합성 강체 알고리즘"
+    desc: "로봇의 관절 공간 질량 행렬 M(q)을 O(n²) 복잡도로 효율 계산하는 대표적인 순동역학 알고리즘."
+    category: "robotics"
+  RMA:
+    full: "Rapid Motor Adaptation"
+    ko: "신속 모터 적응"
+    desc: "특권 정보로 학습한 Teacher 정책과 이력 인코더 Student를 결합해 실세계 환경 변화에 실시간 적응하는 보행 RL 기법."
+    category: "learning"
+  MLP:
+    full: "Multi-Layer Perceptron"
+    ko: "다층 퍼셉트론"
+    desc: "선형 변환과 비선형 활성화 함수를 여러 층 쌓은 기본 완전연결 피드포워드 신경망."
+    category: "learning"
+  GAE:
+    full: "Generalized Advantage Estimation"
+    ko: "일반화 이점 추정"
+    desc: "TD 오차의 지수 가중 합으로 정책 경사 학습(PPO/TRPO)의 편향과 분산을 균형 있게 조절하는 이점 추정기."
+    category: "learning"

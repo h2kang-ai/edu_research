@@ -411,10 +411,10 @@ $$M_d \ddot{x} + B_d \dot{x} + K_d x = f_{\text{ext}}$$
 
 ## 6. 논문 및 후속 챕터와의 연결 포인트
 - **전신 제어(WBC) 및 최적화 기반 제어(QP / MPC)**: 본 챕터의 작업 공간 역동역학(Operational Space Control)과 동역학 정합 투영 $P(\theta)$는 휴머노이드·4족 로봇의 **계층적 전신 제어(WBC-QP)**에서 우선순위 태스크 투영 및 접촉력 최적화로 직접 일반화된다.
-- **Ch. 12 파지·조작과의 연동**: Ch. 11의 하이브리드 모션-힘 제어와 임피던스 제어는 Ch. 12의 접촉 모드(R/S/B), 마찰원뿔 제약, 페그 삽입(Jamming/Wedging 회피)을 실제로 물리 로봇에서 구현하는 실행 엔진이다.
+- **[[book-modern-robotics-ch12|Ch. 12 파지·조작]]과의 연동**: Ch. 11의 하이브리드 모션-힘 제어와 임피던스 제어는 Ch. 12의 접촉 모드(R/S/B), 마찰원뿔 제약, 페그 삽입(Jamming/Wedging 회피)을 실제로 물리 로봇에서 구현하는 실행 엔진이다.
 - **최신 안전·학습 제어 논문과의 연결**:
-  - **안전 필터(CBF-QP, `paper-2019-ames-cbf-theory`)**: Computed Torque로 얻은 명목 토크 $\tau_{\text{nom}}$을 안전 집합 불변 조건으로 최소 보정하는 ASIF 구조의 기반이 된다.
-  - **강화학습 및 데이터 기반 제어 (`paper-2019-hwangbo-legged-rl`, `paper-2021-berberich-data-driven-mpc`)**: 현대 보행 RL 정책은 관절 토크를 직접 출력하기보다 하위 PD/임피던스 제어기의 목표 관절각을 출력해 안정적 상호작용(순응성)을 확보한다.
+  - **안전 필터(CBF-QP, [[paper-2019-ames-cbf-theory|Ames et al., 2019]])**: Computed Torque로 얻은 명목 토크 $\tau_{\text{nom}}$을 안전 집합 불변 조건으로 최소 보정하는 ASIF 구조의 기반이 된다.
+  - **강화학습 및 데이터 기반 제어 ([[paper-2019-hwangbo-legged-rl|Hwangbo et al., 2019]], [[paper-2021-berberich-data-driven-mpc|Berberich et al., 2021]])**: 현대 보행 RL 정책은 관절 토크를 직접 출력하기보다 하위 PD/임피던스 제어기의 목표 관절각을 출력해 안정적 상호작용(순응성)을 확보한다.
 
 ## 7. 핵심 정리 체크리스트
 - [ ] 2차 표준 오차 동역학 $\ddot\theta_e + 2\zeta\omega_n\dot\theta_e + \omega_n^2\theta_e = 0$에서 오버슈트 $M_p$와 2% 정착시간 $t_s$를 유도하고, 3차 PID 안정성 상한 $K_i < (b+K_d)K_p/M$을 증명할 수 있다.
