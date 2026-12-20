@@ -1,0 +1,102 @@
+# 4축 다차원 분류 체계 (Multi-Axis Faceted Taxonomy)
+# 물리적 폴더는 books/ 와 papers/ 로만 분리하고, 실제 분류·필터링·동향 묶음은 아래 4개 축으로 관리합니다.
+
+axes:
+  method:
+    label_ko: "이론 · 방법론"
+    label_en: "Method & Theory"
+    description: "동향 및 발전 계보도의 중심이 되는 핵심 이론·알고리즘 축"
+    values:
+      control-optimal:
+        label_ko: "최적제어 · MPC"
+        label_en: "Optimal Control & MPC"
+      control-nonlinear:
+        label_ko: "비선형 · 강인 · 적응제어"
+        label_en: "Nonlinear, Robust & Adaptive Control"
+      control-safety:
+        label_ko: "안전제어 (CBF · Reachability)"
+        label_en: "Safety-Critical Control"
+      control-wbc:
+        label_ko: "전신제어 (WBC · Dynamics)"
+        label_en: "Whole-Body Control & Dynamics"
+      estimation:
+        label_ko: "상태추정 · 필터링"
+        label_en: "State Estimation & Filtering"
+      slam-perception:
+        label_ko: "SLAM · 로컬라이제이션 · 인지"
+        label_en: "SLAM, Localization & Perception"
+      planning:
+        label_ko: "경로계획 · 궤적최적화 · TAMP"
+        label_en: "Motion Planning & Trajectory Optimization"
+      rl:
+        label_ko: "강화학습 (RL · Sim-to-Real)"
+        label_en: "Reinforcement Learning & Sim-to-Real"
+      imitation-vla:
+        label_ko: "모방학습 · Diffusion · VLA"
+        label_en: "Imitation Learning & Foundation Models"
+      multi-agent-theory:
+        label_ko: "분산제어 · 합의 · MARL"
+        label_en: "Distributed Control, Consensus & MARL"
+
+  platform:
+    label_ko: "로봇 플랫폼"
+    label_en: "Platform"
+    description: "이론 또는 알고리즘이 적용되는 대상 시스템"
+    values:
+      general:
+        label_ko: "범용 · 순수이론"
+        label_en: "General / Platform-Agnostic"
+      uav:
+        label_ko: "드론 (UAV)"
+        label_en: "UAV / Multirotor"
+      mobile:
+        label_ko: "모바일 로봇 (UGV)"
+        label_en: "Mobile Robot / UGV"
+      manipulator:
+        label_ko: "매니퓰레이터"
+        label_en: "Manipulator / Robot Arm"
+      quadruped:
+        label_ko: "4족 보행 로봇"
+        label_en: "Quadruped"
+      humanoid:
+        label_ko: "휴머노이드"
+        label_en: "Humanoid"
+
+  system_scale:
+    label_ko: "시스템 구성"
+    label_en: "System Scale"
+    description: "단일 에이전트 여부 및 멀티에이전트 동질성 구분"
+    values:
+      single-agent:
+        label_ko: "단일 시스템 (Single)"
+        label_en: "Single-Agent"
+      multi-homogeneous:
+        label_ko: "동종 멀티에이전트 (Homogeneous)"
+        label_en: "Multi-Agent (Homogeneous)"
+      multi-heterogeneous:
+        label_ko: "이종 멀티에이전트 (Heterogeneous)"
+        label_en: "Multi-Agent (Heterogeneous)"
+
+  task:
+    label_ko: "태스크 · 응용"
+    label_en: "Task"
+    description: "해결하려는 물리적/기능적 문제"
+    values:
+      locomotion:
+        label_ko: "보행 · 비행"
+        label_en: "Locomotion / Flight"
+      manipulation:
+        label_ko: "조작 · 파지"
+        label_en: "Manipulation & Grasping"
+      navigation:
+        label_ko: "항법 · 장애물 회피"
+        label_en: "Navigation & Obstacle Avoidance"
+      coordination:
+        label_ko: "편대 · 협업 · 할당"
+        label_en: "Formation & Multi-Robot Coordination"
+      safety:
+        label_ko: "안전성 보장"
+        label_en: "Safety & Constraint Satisfaction"
+      foundation:
+        label_ko: "기초 이론 · 교과서"
+        label_en: "Foundational Theory"

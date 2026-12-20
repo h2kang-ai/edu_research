@@ -1,0 +1,20 @@
+# 저작권 보호: 원본 책/논문 PDF 및 로컬 대용량 바이너리는 절대 Git에 올리지 않습니다.
+*.pdf
+*.PDF
+inbox/*
+!inbox/.gitkeep
+library/**/*.pdf
+library/**/*.PDF
+library/books/*
+!library/books/.gitkeep
+library/papers/*
+!library/papers/.gitkeep
+
+# Python / OS / Editor
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+*.swp

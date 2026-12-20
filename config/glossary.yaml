@@ -1,0 +1,250 @@
+# 중앙 용어 사전 (Glossary)
+# HTML 빌드 시 본문 속 약어에 마우스를 올리거나 클릭하면 full(영어 원어), ko(한국어 표현), desc(간단 설명)가 자동 팝업됩니다.
+# 새 논문/교재를 정리할 때 새로운 약어가 등장하면 이곳에 추가하세요.
+
+terms:
+  PID:
+    full: "Proportional-Integral-Derivative Control"
+    ko: "비례-적분-미분 제어"
+    desc: "현재 오차(P), 누적 오차(I), 오차 변화율(D)을 조합해 제어 입력을 계산하는 고전 피드백 제어기."
+    category: "control"
+  LQR:
+    full: "Linear Quadratic Regulator"
+    ko: "선형 이차 조절기"
+    desc: "선형 동역학 모델과 이차 비용함수를 이용해 무한/유한 구간 최적 상태 피드백 게인을 구하는 최적 제어 기법."
+    category: "control"
+  LQG:
+    full: "Linear Quadratic Gaussian"
+    ko: "선형 이차 가우시안 제어"
+    desc: "LQR 최적 제어기와 칼만 필터(상태 추정기)를 결합해 잡음이 있는 선형 시스템을 제어하는 기법."
+    category: "control"
+  MPC:
+    full: "Model Predictive Control"
+    ko: "모델 예측 제어"
+    desc: "동역학 모델로 미래 유한 구간(Horizon)의 상태를 예측하고 제약조건 하에서 최적 제어 시퀀스를 매 스텝 재계산하는 기법."
+    category: "control"
+  NMPC:
+    full: "Nonlinear Model Predictive Control"
+    ko: "비선형 모델 예측 제어"
+    desc: "비선형 동역학 모델과 비선형 제약조건을 직접 최적화 문제에 포함하는 MPC 확장 기법."
+    category: "control"
+  DMPC:
+    full: "Distributed Model Predictive Control"
+    ko: "분산 모델 예측 제어"
+    desc: "멀티에이전트 시스템에서 각 에이전트가 이웃과 정보를 교환하며 국소 MPC 문제를 병렬로 푸는 분산 제어 기법."
+    category: "multi-agent"
+  CBF:
+    full: "Control Barrier Function"
+    ko: "제어 배리어 함수"
+    desc: "시스템 상태가 안전 집합(Safe Set)을 벗어나지 않도록 전방 불변성(Forward Invariance)을 수학적으로 보장하는 안전 제어 기법."
+    category: "control"
+  CLF:
+    full: "Control Lyapunov Function"
+    ko: "제어 리아푸노프 함수"
+    desc: "비선형 시스템의 안정화(Stabilization)를 보장하는 제어 입력의 존재성과 설계 조건을 제공하는 에너지형 함수."
+    category: "control"
+  QP:
+    full: "Quadratic Programming"
+    ko: "이차 계획법"
+    desc: "이차 목적함수와 선형 제약조건을 갖는 볼록 최적화 문제. 실시간 MPC, WBC, CBF-QP에 핵심적으로 사용됨."
+    category: "control"
+  WBC:
+    full: "Whole-Body Control"
+    ko: "전신 제어"
+    desc: "다자유도 로봇(4족, 휴머노이드 등)의 접촉력, 균형, 말단 추종 같은 다중 태스크를 동역학 제약 하에 동시 제어하는 프레임워크."
+    category: "robotics"
+  ZMP:
+    full: "Zero Moment Point"
+    ko: "제로 모멘트 포인트"
+    desc: "지면 반력의 수평 모멘트가 0이 되는 지점으로, 이족·휴머노이드 보행의 동적 균형 안정성 판별 기준으로 쓰임."
+    category: "robotics"
+  FK:
+    full: "Forward Kinematics"
+    ko: "순기구학"
+    desc: "로봇의 각 관절 각도/위치로부터 말단 장치(End-Effector)의 위치와 자세를 계산하는 기구학 문제."
+    category: "robotics"
+  IK:
+    full: "Inverse Kinematics"
+    ko: "역기구학"
+    desc: "원하는 말단 장치의 위치·자세를 달성하기 위한 각 관절 각도/위치를 역으로 계산하는 문제."
+    category: "robotics"
+  DoF:
+    full: "Degrees of Freedom"
+    ko: "자유도"
+    desc: "로봇 또는 강체 시스템이 독립적으로 움직일 수 있는 운동 변수의 수."
+    category: "robotics"
+  EKF:
+    full: "Extended Kalman Filter"
+    ko: "확장 칼만 필터"
+    desc: "비선형 시스템을 현재 추정 상태 주변에서 자코비안으로 선형화해 상태를 재귀적으로 추정하는 필터."
+    category: "estimation"
+  UKF:
+    full: "Unscented Kalman Filter"
+    ko: "언센티드 칼만 필터"
+    desc: "자코비안 선형화 대신 시그마 포인트(Sigma Points)를 비선형 함수에 통과시켜 평균과 공분산을 추정하는 필터."
+    category: "estimation"
+  SLAM:
+    full: "Simultaneous Localization and Mapping"
+    ko: "동시적 위치 추정 및 지도 작성"
+    desc: "미지의 환경에서 로봇이 센서 데이터를 이용해 자신의 위치(Pose)를 추정함과 동시에 환경 지도를 구축하는 문제."
+    category: "perception"
+  VIO:
+    full: "Visual-Inertial Odometry"
+    ko: "시각-관성 주행거리 측정"
+    desc: "카메라 영상과 IMU 관성 센서 데이터를 융합해 로봇의 3차원 위치와 자세 변화를 추정하는 기법."
+    category: "perception"
+  IMU:
+    full: "Inertial Measurement Unit"
+    ko: "관성 측정 장치"
+    desc: "가속도계와 자이로스코프로 로봇의 선가속도와 각속도를 고주파로 측정하는 센서."
+    category: "robotics"
+  RRT:
+    full: "Rapidly-exploring Random Tree"
+    ko: "급속 확장 무작위 트리"
+    desc: "고차원 형상 공간에서 무작위 샘플링으로 충돌 없는 경로를 빠르게 탐색하는 샘플링 기반 경로계획 알고리즘."
+    category: "planning"
+  TAMP:
+    full: "Task and Motion Planning"
+    ko: "태스크 및 모션 계획"
+    desc: "이산적인 작업 순서 결정(Task Planning)과 연속적인 로봇 궤적 생성(Motion Planning)을 통합해 푸는 계획 문제."
+    category: "planning"
+  RL:
+    full: "Reinforcement Learning"
+    ko: "강화학습"
+    desc: "에이전트가 환경과 상호작용하며 누적 보상(Return)을 최대화하는 정책(Policy)을 학습하는 기계학습 패러다임."
+    category: "learning"
+  MARL:
+    full: "Multi-Agent Reinforcement Learning"
+    ko: "멀티에이전트 강화학습"
+    desc: "여러 에이전트가 공유 환경에서 협력 또는 경쟁하며 각자의 정책을 학습하는 강화학습 분야."
+    category: "multi-agent"
+  MDP:
+    full: "Markov Decision Process"
+    ko: "마르코프 결정 과정"
+    desc: "상태, 행동, 전이 확률, 보상으로 순차적 의사결정 문제를 정식화하는 수학적 모델."
+    category: "learning"
+  POMDP:
+    full: "Partially Observable Markov Decision Process"
+    ko: "부분 관측 마르코프 결정 과정"
+    desc: "에이전트가 환경의 전체 상태를 직접 보지 못하고 잡음이 있는 관측(Observation)만 얻는 의사결정 모델."
+    category: "learning"
+  PPO:
+    full: "Proximal Policy Optimization"
+    ko: "근접 정책 최적화"
+    desc: "정책 업데이트 폭을 클리핑(Clipping)으로 제한해 학습 안정성과 구현 편의성을 높인 대표 On-policy 강화학습 알고리즘."
+    category: "learning"
+  SAC:
+    full: "Soft Actor-Critic"
+    ko: "소프트 액터-크리틱"
+    desc: "보상과 정책 엔트로피를 동시에 최대화해 탐색 효율과 샘플 효율을 높인 대표 Off-policy 연속제어 RL 알고리즘."
+    category: "learning"
+  IL:
+    full: "Imitation Learning"
+    ko: "모방학습"
+    desc: "보상 함수를 직접 설계하는 대신 전문가 시연(Demonstration) 데이터로부터 정책을 학습하는 기법."
+    category: "learning"
+  VLA:
+    full: "Vision-Language-Action Model"
+    ko: "비전-언어-행동 모델"
+    desc: "시각 입력과 자연어 지시를 함께 이해하고 로봇 제어 행동(Action)을 직접 출력하는 멀티모달 로봇 파운데이션 모델."
+    category: "learning"
+  Sim-to-Real:
+    full: "Simulation-to-Reality Transfer"
+    ko: "시뮬레이션-실세계 전이"
+    desc: "시뮬레이터에서 학습한 정책이나 제어기를 도메인 랜덤화 등을 거쳐 실제 물리 로봇에 적용하는 기술."
+    category: "learning"
+  UAV:
+    full: "Unmanned Aerial Vehicle"
+    ko: "무인 항공기 (드론)"
+    desc: "멀티로터·고정익 등 공중에서 자율 또는 원격 비행하는 무인 비행 로봇 플랫폼."
+    category: "platform"
+  UGV:
+    full: "Unmanned Ground Vehicle"
+    ko: "무인 지상 이동체 (모바일 로봇)"
+    desc: "바퀴·궤도 등을 이용해 지상에서 자율 주행하는 이동 로봇 플랫폼."
+    category: "platform"
+  MAS:
+    full: "Multi-Agent System"
+    ko: "멀티에이전트 시스템"
+    desc: "다수의 자율 에이전트가 통신·협업·분산 의사결정을 통해 공동 목표를 수행하는 시스템."
+    category: "multi-agent"
+  CTDE:
+    full: "Centralized Training with Decentralized Execution"
+    ko: "중앙집중 학습 · 분산 실행"
+    desc: "학습 시에는 전역 상태 정보를 활용하고, 실제 배포 시에는 각 에이전트가 국소 관측만으로 행동하는 MARL 패러다임."
+    category: "multi-agent"
+  SCIE:
+    full: "Science Citation Index Expanded"
+    ko: "과학기술논문 추가 인용 색인"
+    desc: "Clarivate가 선정하는 국제 우수 과학기술 학술지 색인으로, IEEE T-RO, RA-L, T-AC, IJRR 등이 포함됨."
+    category: "meta"
+  DOI:
+    full: "Digital Object Identifier"
+    ko: "디지털 객체 식별자"
+    desc: "학술 논문이나 도서에 부여되는 영구 고유 식별 코드."
+    category: "meta"
+  SOTA:
+    full: "State of the Art"
+    ko: "최신 최고 성능 기법"
+    desc: "특정 연구 문제나 벤치마크에서 현재까지 보고된 가장 뛰어난 성능의 방법론."
+    category: "meta"
+  PoE:
+    full: "Product of Exponentials"
+    ko: "지수곱 순기구학 공식"
+    desc: "스크류 축과 행렬 지수의 곱으로 개방 연쇄 로봇의 순기구학을 표현하는 현대 기구학 공식."
+    category: "robotics"
+  RNEA:
+    full: "Recursive Newton-Euler Algorithm"
+    ko: "재귀 뉴턴-오일러 알고리즘"
+    desc: "관절 수 n에 선형인 O(n) 복잡도로 로봇의 역동역학(관절 토크)을 계산하는 핵심 동역학 알고리즘."
+    category: "robotics"
+  URDF:
+    full: "Unified Robot Description Format"
+    ko: "통합 로봇 기술 포맷"
+    desc: "ROS 등에서 로봇의 링크 관성, 조인트 구조, 충돌 형상을 XML로 기술하는 표준 파일 포맷."
+    category: "robotics"
+  C-space:
+    full: "Configuration Space"
+    ko: "형상 공간"
+    desc: "로봇의 모든 자유도(관절 각도·위치·자세)를 하나의 점으로 표현하는 공간으로, 모션 계획의 기본 무대."
+    category: "planning"
+  PRM:
+    full: "Probabilistic Roadmap"
+    ko: "확률적 로드맵"
+    desc: "자유 형상 공간(C_free)을 무작위 샘플링해 그래프를 미리 구축해 두고 다중 경로 질의에 답하는 계획 알고리즘."
+    category: "planning"
+  ASIF:
+    full: "Active Set Invariance Filter"
+    ko: "능동 집합 불변 안전 필터"
+    desc: "기존 명목 제어기의 출력을 CBF-QP로 최소 수정해 안전 집합 불변성을 실시간 보장하는 안전 필터 구조."
+    category: "control"
+  SEA:
+    full: "Series Elastic Actuator"
+    ko: "직렬 탄성 액추에이터"
+    desc: "모터/감속기와 부하 사이에 스프링(탄성 요소)을 직렬 배치해 충격 흡수 및 힘 제어 정밀도를 높인 구동기."
+    category: "robotics"
+  TRPO:
+    full: "Trust Region Policy Optimization"
+    ko: "신뢰 영역 정책 최적화"
+    desc: "KL 발산 제약(신뢰 영역) 내에서 정책을 단조 개선하도록 업데이트해 안정적 학습을 보장하는 On-policy RL 알고리즘."
+    category: "learning"
+  MRTA:
+    full: "Multi-Robot Task Allocation"
+    ko: "다중 로봇 작업 할당"
+    desc: "여러 로봇의 능력·위치·제약조건을 고려해 복수 작업을 최적으로 배분·스케줄링하는 멀티에이전트 의사결정 문제."
+    category: "multi-agent"
+  DAG:
+    full: "Directed Acyclic Graph"
+    ko: "방향성 비순환 그래프"
+    desc: "사이클 없이 방향 간선만 존재하는 그래프로, 작업 간 선후 의존성(Precedence Constraints) 표현에 핵심적으로 쓰임."
+    category: "planning"
+  MILP:
+    full: "Mixed-Integer Linear Programming"
+    ko: "혼합 정수 선형 계획법"
+    desc: "연속 변수와 정수(이진) 결정 변수가 섞인 선형 최적화 문제. 정확한 스케줄링 해를 구하지만 규모가 커지면 NP-hard로 느려짐."
+    category: "planning"
+  GNN:
+    full: "Graph Neural Network"
+    ko: "그래프 신경망"
+    desc: "노드와 엣지로 구성된 그래프 구조(로봇-작업 관계, 멀티에이전트 통신망)를 직접 인코딩하는 신경망 아키텍처."
+    category: "learning"

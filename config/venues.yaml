@@ -1,0 +1,132 @@
+# 타겟 SCIE 저널 및 Top-tier 학회 기준 목록 (로보틱스 / 제어 / AI / 학습)
+# scripts/fetch_metadata.py 및 build_site.py에서 논문 등급 태깅 기준으로 사용합니다.
+
+venues:
+  scie_journals:
+    - short: "IEEE T-RO"
+      full: "IEEE Transactions on Robotics"
+      tier: "SCIE-Top"
+      domain: ["robotics", "control"]
+      aliases: ["Transactions on Robotics", "IEEE Trans. Robot.", "T-RO"]
+    - short: "IEEE RA-L"
+      full: "IEEE Robotics and Automation Letters"
+      tier: "SCIE"
+      domain: ["robotics", "control", "learning"]
+      aliases: ["Robotics and Automation Letters", "RA-L", "IEEE Robot. Autom. Lett."]
+    - short: "IJRR"
+      full: "The International Journal of Robotics Research"
+      tier: "SCIE-Top"
+      domain: ["robotics", "control", "learning"]
+      aliases: ["International Journal of Robotics Research"]
+    - short: "Science Robotics"
+      full: "Science Robotics"
+      tier: "SCIE-Top"
+      domain: ["robotics", "ai"]
+      aliases: ["Sci. Robot."]
+    - short: "IEEE T-AC"
+      full: "IEEE Transactions on Automatic Control"
+      tier: "SCIE-Top"
+      domain: ["control"]
+      aliases: ["Transactions on Automatic Control", "IEEE Trans. Autom. Control", "TAC"]
+    - short: "Automatica"
+      full: "Automatica"
+      tier: "SCIE-Top"
+      domain: ["control"]
+      aliases: ["Automatica (Journal of IFAC)"]
+    - short: "IEEE T-CST"
+      full: "IEEE Transactions on Control Systems Technology"
+      tier: "SCIE"
+      domain: ["control", "robotics"]
+      aliases: ["Transactions on Control Systems Technology", "TCST"]
+    - short: "IEEE T-MECH"
+      full: "IEEE/ASME Transactions on Mechatronics"
+      tier: "SCIE"
+      domain: ["robotics", "control"]
+      aliases: ["Transactions on Mechatronics", "TMECH"]
+    - short: "IEEE T-ASE"
+      full: "IEEE Transactions on Automation Science and Engineering"
+      tier: "SCIE"
+      domain: ["robotics", "control"]
+      aliases: ["Transactions on Automation Science and Engineering", "T-ASE"]
+    - short: "IEEE T-PAMI"
+      full: "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+      tier: "SCIE-Top"
+      domain: ["ai", "perception"]
+      aliases: ["TPAMI", "Transactions on Pattern Analysis and Machine Intelligence"]
+    - short: "IEEE T-NNLS"
+      full: "IEEE Transactions on Neural Networks and Learning Systems"
+      tier: "SCIE"
+      domain: ["ai", "learning", "control"]
+      aliases: ["TNNLS"]
+    - short: "JMLR"
+      full: "Journal of Machine Learning Research"
+      tier: "SCIE-Top"
+      domain: ["ai", "learning"]
+      aliases: ["Journal of Machine Learning Research"]
+    - short: "IEEE RAM"
+      full: "IEEE Robotics & Automation Magazine"
+      tier: "SCIE"
+      domain: ["robotics"]
+      aliases: ["Robotics & Automation Magazine"]
+
+  top_conferences:
+    - short: "ICRA"
+      full: "IEEE International Conference on Robotics and Automation"
+      tier: "Top-Conf"
+      domain: ["robotics", "control", "learning"]
+      aliases: ["International Conference on Robotics and Automation"]
+    - short: "IROS"
+      full: "IEEE/RSJ International Conference on Intelligent Robots and Systems"
+      tier: "Top-Conf"
+      domain: ["robotics", "control", "learning"]
+      aliases: ["International Conference on Intelligent Robots and Systems"]
+    - short: "RSS"
+      full: "Robotics: Science and Systems"
+      tier: "Top-Conf"
+      domain: ["robotics", "control", "learning"]
+      aliases: ["Robotics: Science and Systems"]
+    - short: "CoRL"
+      full: "Conference on Robot Learning"
+      tier: "Top-Conf"
+      domain: ["robotics", "learning", "ai"]
+      aliases: ["Conference on Robot Learning"]
+    - short: "CDC"
+      full: "IEEE Conference on Decision and Control"
+      tier: "Top-Conf"
+      domain: ["control"]
+      aliases: ["Conference on Decision and Control"]
+    - short: "ACC"
+      full: "American Control Conference"
+      tier: "Top-Conf"
+      domain: ["control"]
+      aliases: ["American Control Conference"]
+    - short: "Humanoids"
+      full: "IEEE-RAS International Conference on Humanoid Robots"
+      tier: "Top-Conf"
+      domain: ["robotics", "humanoid"]
+      aliases: ["International Conference on Humanoid Robots"]
+    - short: "NeurIPS"
+      full: "Conference on Neural Information Processing Systems"
+      tier: "Top-Conf"
+      domain: ["ai", "learning"]
+      aliases: ["Advances in Neural Information Processing Systems", "NIPS"]
+    - short: "ICML"
+      full: "International Conference on Machine Learning"
+      tier: "Top-Conf"
+      domain: ["ai", "learning"]
+      aliases: ["International Conference on Machine Learning"]
+    - short: "ICLR"
+      full: "International Conference on Learning Representations"
+      tier: "Top-Conf"
+      domain: ["ai", "learning"]
+      aliases: ["International Conference on Learning Representations"]
+    - short: "CVPR"
+      full: "IEEE/CVF Conference on Computer Vision and Pattern Recognition"
+      tier: "Top-Conf"
+      domain: ["ai", "perception"]
+      aliases: ["Computer Vision and Pattern Recognition"]
+    - short: "AAAI"
+      full: "AAAI Conference on Artificial Intelligence"
+      tier: "Top-Conf"
+      domain: ["ai", "learning"]
+      aliases: ["AAAI Conference on Artificial Intelligence"]

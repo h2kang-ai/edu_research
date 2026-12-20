@@ -1,0 +1,1320 @@
+{
+  "built_at": "2026-12-21 00:38",
+  "stats": {
+    "total_notes": 17,
+    "papers": 6,
+    "book_chapters": 11,
+    "topics": 3,
+    "glossary_terms": 49,
+    "relations": 29
+  },
+  "notes": [
+    {
+      "id": "book-modern-robotics-ch01",
+      "type": "book_chapter",
+      "book_title": "Modern Robotics: Mechanics, Planning, and Control",
+      "chapter": "Ch. 1",
+      "title": "Ch. 1 로보틱스 개관 (Preview: 메커니즘 · 구동기 · 센서 · 시스템 구조)",
+      "authors": [
+        "Kevin M. Lynch",
+        "Frank C. Park"
+      ],
+      "year": 2017,
+      "venue": "Cambridge University Press",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/lynch_park_2017_modern_robotics.pdf",
+      "method": [
+        "control-wbc"
+      ],
+      "platform": [
+        "general",
+        "manipulator",
+        "mobile"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation"
+      ],
+      "keywords": [
+        "Mechanism",
+        "Actuator",
+        "Transmission",
+        "Gear Ratio",
+        "Backlash",
+        "Sensors",
+        "Open-Chain",
+        "Closed-Chain",
+        "Reflected Inertia"
+      ],
+      "summary": "로봇을 구성하는 물리적 3요소(메커니즘·구동기/감속기·센서)의 공학적 원리와 감속비·반사관성·백래시의 수학적 직관을 정리하고, Modern Robotics 전 권(Ch. 2–13)의 역학·계획·제어 통합 로드맵을 조망하는 입문 장.",
+      "relations": [],
+      "source_file": "notes/books/modern_robotics/ch01_preview.md",
+      "cited_by_local": [
+        {
+          "id": "book-modern-robotics-ch02",
+          "title": "Ch. 2 형상 공간 (Configuration Space: 자유도 · 위상 · 구속 조건)",
+          "year": 2017,
+          "type": "builds_on",
+          "label": "메커니즘 수학화"
+        }
+      ]
+    },
+    {
+      "id": "book-modern-robotics-ch02",
+      "type": "book_chapter",
+      "book_title": "Modern Robotics: Mechanics, Planning, and Control",
+      "chapter": "Ch. 2",
+      "title": "Ch. 2 형상 공간 (Configuration Space: 자유도 · 위상 · 구속 조건)",
+      "authors": [
+        "Kevin M. Lynch",
+        "Frank C. Park"
+      ],
+      "year": 2017,
+      "venue": "Cambridge University Press",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/lynch_park_2017_modern_robotics.pdf",
+      "method": [
+        "planning",
+        "control-wbc"
+      ],
+      "platform": [
+        "general",
+        "manipulator",
+        "mobile"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation"
+      ],
+      "keywords": [
+        "C-space",
+        "DoF",
+        "Grübler Formula",
+        "Topology",
+        "Holonomic",
+        "Nonholonomic",
+        "Pfaffian Constraints",
+        "Task Space",
+        "Workspace"
+      ],
+      "summary": "강체와 다관절 로봇의 자유도(DoF)를 거리 보존 구속과 Grübler 공식으로 유도하고, 형상 공간(C-space)의 위상·표현법 및 홀로노믹·논홀로노믹 속도 구속 조건을 정식화하는 핵심 기초 장.",
+      "relations": [
+        {
+          "target": "book-modern-robotics-ch01",
+          "type": "builds_on",
+          "label": "메커니즘 수학화"
+        }
+      ],
+      "source_file": "notes/books/modern_robotics/ch02_configuration_space.md",
+      "cited_by_local": [
+        {
+          "id": "book-modern-robotics-ch10",
+          "title": "Ch. 10 모션 계획 (Motion Planning: C-Space 장애물 · A* · RRT · PRM · 포텐셜 필드)",
+          "year": 2017,
+          "type": "builds_on",
+          "label": "형상 공간 정의"
+        }
+      ]
+    },
+    {
+      "id": "book-modern-robotics-ch03-06-kinematics",
+      "type": "book_chapter",
+      "book_title": "Modern Robotics: Mechanics, Planning, and Control",
+      "chapter": "Ch. 3–6",
+      "title": "Ch. 3–6 강체 운동 · 순기구학(FK) · 속도 기구학 · 역기구학(IK)",
+      "authors": [
+        "Kevin M. Lynch",
+        "Frank C. Park"
+      ],
+      "year": 2017,
+      "venue": "Cambridge University Press",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/lynch_park_2017_modern_robotics.pdf",
+      "method": [
+        "control-wbc",
+        "planning"
+      ],
+      "platform": [
+        "general",
+        "manipulator",
+        "humanoid"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation",
+        "manipulation"
+      ],
+      "keywords": [
+        "FK",
+        "IK",
+        "PoE",
+        "DoF",
+        "URDF",
+        "SE(3)",
+        "Jacobian"
+      ],
+      "summary": "리 군(SE(3))과 스크류 이론(Screw Theory) 기반의 PoE 순기구학, 자코비안 속도·힘 쌍대성, Newton-Raphson 수치 역기구학을 통합 정리한 현대 로보틱스 기구학 핵심 챕터입니다.",
+      "relations": [],
+      "source_file": "notes/books/modern_robotics/ch03_06_kinematics.md",
+      "cited_by_local": []
+    },
+    {
+      "id": "book-modern-robotics-ch07",
+      "type": "book_chapter",
+      "book_title": "Modern Robotics: Mechanics, Planning, and Control",
+      "chapter": "Ch. 7",
+      "title": "Ch. 7 폐쇄 연쇄 기구학 (Kinematics of Closed Chains: 병렬 메커니즘 · Stewart-Gough · 특이점)",
+      "authors": [
+        "Kevin M. Lynch",
+        "Frank C. Park"
+      ],
+      "year": 2017,
+      "venue": "Cambridge University Press",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/lynch_park_2017_modern_robotics.pdf",
+      "method": [
+        "control-wbc"
+      ],
+      "platform": [
+        "general",
+        "manipulator"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation",
+        "manipulation"
+      ],
+      "keywords": [
+        "Closed Chain",
+        "Parallel Mechanism",
+        "Stewart-Gough",
+        "FK",
+        "IK",
+        "Constraint Jacobian",
+        "Singularity",
+        "DoF"
+      ],
+      "summary": "폐쇄 루프 제약과 수동 관절을 포함하는 병렬 메커니즘의 기구학을 다루며, 3×RPR 및 6자유도 Stewart-Gough 플랫폼의 역·순기구학, 정역학 기반 자코비안 유도, 일반 병렬 메커니즘의 제약 자코비안, 그리고 3가지 폐쇄 연쇄 특이점을 단계별로 전개합니다.",
+      "relations": [
+        {
+          "target": "book-modern-robotics-ch06",
+          "type": "builds_on",
+          "label": "개방 → 폐쇄 연쇄 기구학"
+        }
+      ],
+      "source_file": "notes/books/modern_robotics/ch07_closed_chains.md",
+      "cited_by_local": []
+    },
+    {
+      "id": "book-modern-robotics-ch08",
+      "type": "book_chapter",
+      "book_title": "Modern Robotics: Mechanics, Planning, and Control",
+      "chapter": "Ch. 8",
+      "title": "Ch. 8 개방 연쇄 동역학 (Dynamics of Open Chains: 라그랑주 · RNEA · 작업공간 동역학)",
+      "authors": [
+        "Kevin M. Lynch",
+        "Frank C. Park"
+      ],
+      "year": 2017,
+      "venue": "Cambridge University Press",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/lynch_park_2017_modern_robotics.pdf",
+      "method": [
+        "control-wbc",
+        "control-nonlinear"
+      ],
+      "platform": [
+        "general",
+        "manipulator",
+        "quadruped",
+        "humanoid"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation",
+        "locomotion",
+        "manipulation"
+      ],
+      "keywords": [
+        "Lagrangian Dynamics",
+        "Christoffel Symbols",
+        "Passivity",
+        "RNEA",
+        "Spatial Inertia",
+        "Task-Space Dynamics",
+        "Constrained Dynamics",
+        "Reflected Inertia",
+        "WBC"
+      ],
+      "summary": "라그랑주(Lagrangian) 정식화와 Christoffel 기호·수동성 증명, 트위스트-렌치 기반 단일 강체 동역학, O(n) 재귀 뉴턴-오일러 알고리즘(RNEA) 및 블록 행렬 닫힌 해, 작업공간·구속 동역학, 그리고 감속기 반사 관성(G²I_rotor)까지 개방 연쇄 로봇 동역학의 전 체계를 유도합니다.",
+      "relations": [
+        {
+          "target": "book-modern-robotics-ch05",
+          "type": "builds_on",
+          "label": "자코비안 → 동역학"
+        }
+      ],
+      "source_file": "notes/books/modern_robotics/ch08_dynamics.md",
+      "cited_by_local": [
+        {
+          "id": "book-modern-robotics-ch11",
+          "title": "Ch. 11 로봇 제어 (Robot Control: 오차 동역학 · Computed Torque · 힘/하이브리드/임피던스 제어)",
+          "year": 2017,
+          "type": "builds_on",
+          "label": "역동역학 피드백 선형화"
+        },
+        {
+          "id": "paper-2019-hwangbo-legged-rl",
+          "title": "Learning Agile and Dynamic Motor Skills for Legged Robots",
+          "year": 2019,
+          "type": "textbook_foundation",
+          "label": "강체 동역학 한계 돌파"
+        }
+      ]
+    },
+    {
+      "id": "book-modern-robotics-ch10",
+      "type": "book_chapter",
+      "book_title": "Modern Robotics: Mechanics, Planning, and Control",
+      "chapter": "Ch. 10",
+      "title": "Ch. 10 모션 계획 (Motion Planning: C-Space 장애물 · A* · RRT · PRM · 포텐셜 필드)",
+      "authors": [
+        "Kevin M. Lynch",
+        "Frank C. Park"
+      ],
+      "year": 2017,
+      "venue": "Cambridge University Press",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/lynch_park_2017_modern_robotics.pdf",
+      "method": [
+        "planning"
+      ],
+      "platform": [
+        "general",
+        "manipulator",
+        "mobile",
+        "uav"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation",
+        "navigation",
+        "manipulation"
+      ],
+      "keywords": [
+        "Motion Planning",
+        "C-space Obstacle",
+        "Minkowski Sum",
+        "A* Search",
+        "Admissible Heuristic",
+        "RRT",
+        "RRT*",
+        "PRM",
+        "Voronoi Bias",
+        "Artificial Potential Field",
+        "Navigation Function",
+        "Trajectory Optimization"
+      ],
+      "summary": "형상 공간 장애물(C_obs)과 민코프스키 합·구체 거리 하한, A* 최적성 증명(허용 휴리스틱), 샘플링 기반 RRT/RRT*(보로노이 편향·리와이어링) 및 PRM, 인공 포텐셜 필드와 Rimon-Koditschek 내비게이션 함수, 비선형 궤적 최적화와 평활화를 수식 중심으로 심층 전개",
+      "relations": [
+        {
+          "target": "book-modern-robotics-ch02",
+          "type": "builds_on",
+          "label": "형상 공간 정의"
+        },
+        {
+          "target": "book-modern-robotics-ch09",
+          "type": "builds_on",
+          "label": "경로 + 시간할당 결합"
+        }
+      ],
+      "source_file": "notes/books/modern_robotics/ch10_motion_planning.md",
+      "cited_by_local": [
+        {
+          "id": "paper-2019-ames-cbf-theory",
+          "title": "Control Barrier Functions: Theory and Applications",
+          "year": 2019,
+          "type": "compares_with",
+          "label": "실시간 안전 보완"
+        }
+      ]
+    },
+    {
+      "id": "book-modern-robotics-ch11-13-control-mobile",
+      "type": "book_chapter",
+      "book_title": "Modern Robotics: Mechanics, Planning, and Control",
+      "chapter": "Ch. 11 & 13",
+      "title": "Ch. 11 & 13 로봇 제어 (Computed Torque · 힘/임피던스 제어) & 모바일 로봇",
+      "authors": [
+        "Kevin M. Lynch",
+        "Frank C. Park"
+      ],
+      "year": 2017,
+      "venue": "Cambridge University Press",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/lynch_park_2017_modern_robotics.pdf",
+      "method": [
+        "control-nonlinear",
+        "control-wbc"
+      ],
+      "platform": [
+        "general",
+        "manipulator",
+        "mobile"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation",
+        "manipulation",
+        "navigation"
+      ],
+      "keywords": [
+        "PID",
+        "Computed Torque",
+        "Impedance Control",
+        "Nonholonomic",
+        "UGV"
+      ],
+      "summary": "PID 피드백과 역동역학 기반 Computed Torque 제어, 접촉 환경을 위한 힘·하이브리드·임피던스 제어(Ch. 11), 그리고 비홀로노믹 바퀴형 모바일 로봇 기구학·제어(Ch. 13)를 정리한 챕터입니다.",
+      "relations": [
+        {
+          "target": "book-modern-robotics-ch08-dynamics",
+          "type": "builds_on",
+          "label": "동역학 기반 제어"
+        },
+        {
+          "target": "book-modern-robotics-ch10-motion-planning",
+          "type": "builds_on",
+          "label": "목표 궤적 추종"
+        }
+      ],
+      "source_file": "notes/books/modern_robotics/ch11_13_control_mobile.md",
+      "cited_by_local": []
+    },
+    {
+      "id": "book-modern-robotics-ch11",
+      "type": "book_chapter",
+      "book_title": "Modern Robotics: Mechanics, Planning, and Control",
+      "chapter": "Ch. 11",
+      "title": "Ch. 11 로봇 제어 (Robot Control: 오차 동역학 · Computed Torque · 힘/하이브리드/임피던스 제어)",
+      "authors": [
+        "Kevin M. Lynch",
+        "Frank C. Park"
+      ],
+      "year": 2017,
+      "venue": "Cambridge University Press",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/lynch_park_2017_modern_robotics.pdf",
+      "method": [
+        "control-nonlinear",
+        "control-wbc"
+      ],
+      "platform": [
+        "general",
+        "manipulator"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation",
+        "manipulation"
+      ],
+      "keywords": [
+        "Error Dynamics",
+        "PID Control",
+        "Routh-Hurwitz",
+        "SE(3) Task-Space Control",
+        "PD Plus Gravity Compensation",
+        "LaSalle Invariance Principle",
+        "Computed Torque Control",
+        "Feedback Linearization",
+        "Hybrid Motion-Force Control",
+        "Impedance Control",
+        "Admittance Control"
+      ],
+      "summary": "선형 오차 동역학(2차 과도응답·3차 PID 안정성 조건), 관절/SE(3) 작업공간 속도제어, PD+중력보상의 리아푸노프-라살 전역 안정성 증명, 계산 토크(역동역학 피드백 선형화) 제어, 동역학 정합 투영행렬 P(θ) 기반 하이브리드 모션-힘 제어, 임피던스 대 어드미턴스 제어를 수식 중심으로 심층 전개",
+      "relations": [
+        {
+          "target": "book-modern-robotics-ch08",
+          "type": "builds_on",
+          "label": "역동역학 피드백 선형화"
+        },
+        {
+          "target": "book-modern-robotics-ch09",
+          "type": "builds_on",
+          "label": "목표 궤적 추종"
+        }
+      ],
+      "source_file": "notes/books/modern_robotics/ch11_robot_control.md",
+      "cited_by_local": [
+        {
+          "id": "book-modern-robotics-ch12",
+          "title": "Ch. 12 파지와 조작 (Grasping & Manipulation: 접촉 기구학 · Form/Force Closure · 마찰원뿔)",
+          "year": 2017,
+          "type": "builds_on",
+          "label": "접촉 힘 제어 연동"
+        },
+        {
+          "id": "paper-2019-ames-cbf-theory",
+          "title": "Control Barrier Functions: Theory and Applications",
+          "year": 2019,
+          "type": "textbook_foundation",
+          "label": "피드백 제어 확장"
+        },
+        {
+          "id": "paper-2019-hwangbo-legged-rl",
+          "title": "Learning Agile and Dynamic Motor Skills for Legged Robots",
+          "year": 2019,
+          "type": "compares_with",
+          "label": "모델 기반 제어 대비 RL"
+        },
+        {
+          "id": "paper-2021-berberich-data-driven-mpc",
+          "title": "Data-Driven Model Predictive Control With Stability and Robustness Guarantees",
+          "year": 2021,
+          "type": "textbook_foundation",
+          "label": "모델기반 제어 → 데이터기반 MPC"
+        }
+      ]
+    },
+    {
+      "id": "book-modern-robotics-ch12",
+      "type": "book_chapter",
+      "book_title": "Modern Robotics: Mechanics, Planning, and Control",
+      "chapter": "Ch. 12",
+      "title": "Ch. 12 파지와 조작 (Grasping & Manipulation: 접촉 기구학 · Form/Force Closure · 마찰원뿔)",
+      "authors": [
+        "Kevin M. Lynch",
+        "Frank C. Park"
+      ],
+      "year": 2017,
+      "venue": "Cambridge University Press",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/lynch_park_2017_modern_robotics.pdf",
+      "method": [
+        "control-wbc",
+        "planning"
+      ],
+      "platform": [
+        "manipulator"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation",
+        "manipulation"
+      ],
+      "keywords": [
+        "Contact Kinematics",
+        "Form Closure",
+        "Force Closure",
+        "Coulomb Friction Cone",
+        "Wrench Cone",
+        "Moment Labeling",
+        "Reuleaux Method",
+        "Linear Programming",
+        "Dynamic Grasp",
+        "Jamming and Wedging"
+      ],
+      "summary": "강체 접촉의 1차 기구학(비관통 부등식과 회전중심 도해), 폼 클로저(Form Closure)의 선형계획법(LP) 판정, 쿨롱 마찰원뿔과 포스 클로저(Force Closure), 힘-운동 쌍대성 및 동적/준정적 조작(밀기·페그 삽입)을 수식 중심으로 심층 전개",
+      "relations": [
+        {
+          "target": "book-modern-robotics-ch03",
+          "type": "builds_on",
+          "label": "Twist-Wrench 쌍대성"
+        },
+        {
+          "target": "book-modern-robotics-ch11",
+          "type": "builds_on",
+          "label": "접촉 힘 제어 연동"
+        }
+      ],
+      "source_file": "notes/books/modern_robotics/ch12_grasping_manipulation.md",
+      "cited_by_local": [
+        {
+          "id": "paper-2024-chi-diffusion-policy",
+          "title": "Diffusion Policy: Visuomotor Policy Learning via Action Diffusion",
+          "year": 2024,
+          "type": "textbook_foundation",
+          "label": "접촉·조작 물리 기반"
+        }
+      ]
+    },
+    {
+      "id": "book-state-estimation-ch01",
+      "type": "book_chapter",
+      "book_title": "State Estimation for Robotics (2nd Edition)",
+      "chapter": "Ch. 1",
+      "title": "Ch. 1 상태추정 개관 (Introduction: 센서 · 측정 · 상태추정 문제 정의)",
+      "authors": [
+        "Timothy D. Barfoot"
+      ],
+      "year": 2024,
+      "venue": "Cambridge University Press",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/barfoot_2024_state_estimation_for_robotics_2ed.pdf",
+      "method": [
+        "estimation"
+      ],
+      "platform": [
+        "general",
+        "mobile",
+        "uav"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation",
+        "navigation"
+      ],
+      "keywords": [
+        "State Estimation",
+        "Least Squares",
+        "Kalman Filter",
+        "Observability",
+        "Interoceptive",
+        "Exteroceptive",
+        "MAP",
+        "Matrix Lie Group"
+      ],
+      "summary": "상태추정의 역사적 뿌리(가우스 최소자승법·칼만 필터·아폴로 11호), 내수용(Interoceptive)·외수용(Exteroceptive) 센서의 상보적 융합 원리, 상태추정 문제의 엄밀한 정식화, 교재의 3부 구성 및 Barfoot 핵심 표기법 규약을 정리합니다.",
+      "relations": [],
+      "source_file": "notes/books/state_estimation_for_robotics/ch01_introduction.md",
+      "cited_by_local": []
+    },
+    {
+      "id": "book-state-estimation-ch10",
+      "type": "book_chapter",
+      "book_title": "State Estimation for Robotics (2nd Edition)",
+      "chapter": "Ch. 10",
+      "title": "Ch. 10 자세-랜드마크 동시 추정 (Pose-and-Point Estimation: 번들 조정 BA · 슈어 보완 희소성 · 배치 SLAM)",
+      "authors": [
+        "Timothy D. Barfoot"
+      ],
+      "year": 2024,
+      "venue": "Cambridge University Press",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/barfoot_2024_state_estimation_for_robotics_2ed.pdf",
+      "method": [
+        "estimation",
+        "slam-perception"
+      ],
+      "platform": [
+        "general",
+        "mobile",
+        "uav"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation",
+        "navigation"
+      ],
+      "keywords": [
+        "Bundle Adjustment",
+        "BA",
+        "SLAM",
+        "Schur Complement",
+        "Arrowhead Matrix",
+        "Cholesky Decomposition",
+        "Co-visibility Graph",
+        "Gauge Freedom",
+        "Batch MAP",
+        "Factor Graph",
+        "Pose Interpolation"
+      ],
+      "summary": "로봇 궤적(SE(3) 포즈)과 3차원 랜드마크 지도를 동시 추정하는 번들 조정(BA)과 배치 SLAM을 $SE(3)$ 리 군 섭동과 2차 테일러 전개로 엄밀히 유도하고, 화살촉(Arrowhead) 헤시안 희소성을 슈어 보완(Schur Complement)과 촐레스키 분해로 $O(K^3 + K^2 M)$에 해결하는 핵심 구조를 심층 전개",
+      "relations": [
+        {
+          "target": "book-state-estimation-ch09",
+          "type": "builds_on",
+          "label": "자세 추정 → 자세+지도 동시 추정"
+        }
+      ],
+      "source_file": "notes/books/state_estimation_for_robotics/ch10_pose_and_point_estimation.md",
+      "cited_by_local": []
+    },
+    {
+      "id": "paper-2019-ames-cbf-theory",
+      "type": "paper",
+      "title": "Control Barrier Functions: Theory and Applications",
+      "authors": [
+        "Aaron D. Ames",
+        "Samuel Coogan",
+        "Magnus Egerstedt",
+        "Gennaro Notomista",
+        "Koushil Sreenath",
+        "Paulo Tabuada"
+      ],
+      "year": 2019,
+      "venue": "IEEE ECC",
+      "venue_tier": "Top-Conf",
+      "doi": "10.23919/ECC.2019.8796030",
+      "url": "https://arxiv.org/abs/1903.11199",
+      "pdf_path": "library/papers/2019_ames_control_barrier_functions_theory_and_applications.pdf",
+      "method": [
+        "control-safety",
+        "control-optimal",
+        "multi-agent-theory"
+      ],
+      "platform": [
+        "general",
+        "mobile"
+      ],
+      "system_scale": [
+        "single-agent",
+        "multi-homogeneous"
+      ],
+      "task": [
+        "safety",
+        "navigation",
+        "coordination"
+      ],
+      "keywords": [
+        "CBF",
+        "CLF",
+        "ECBF",
+        "QP",
+        "ASIF",
+        "KKT",
+        "SOS",
+        "HJI",
+        "Safety",
+        "MAS"
+      ],
+      "summary": "제어 배리어 함수(CBF)의 전방 불변성 및 점근 안정성(강인성) 이론을 Nagumo 정리로부터 엄밀히 정립하고, ASIF/CLF-CBF-QP, 액추에이터 제약 하의 SOS·HJI 합성, 고차 상대 차수용 지수 CBF(ECBF), 비매끄러운 다중 제약 합성과 이족 보행·자율주행·세그웨이·멀티로봇 실증까지 총망라한 튜토리얼 논문입니다.",
+      "relations": [
+        {
+          "target": "book-modern-robotics-ch11",
+          "type": "textbook_foundation",
+          "label": "피드백 제어 확장"
+        },
+        {
+          "target": "book-modern-robotics-ch10",
+          "type": "compares_with",
+          "label": "실시간 안전 보완"
+        },
+        {
+          "target": "book-modern-robotics-ch13",
+          "type": "textbook_foundation",
+          "label": "모바일 로봇 적용"
+        }
+      ],
+      "source_file": "notes/papers/2019_ames_cbf_theory_and_applications.md",
+      "cited_by_local": [
+        {
+          "id": "paper-2021-berberich-data-driven-mpc",
+          "title": "Data-Driven Model Predictive Control With Stability and Robustness Guarantees",
+          "year": 2021,
+          "type": "compares_with",
+          "label": "안전/제약 보장 제어 비교"
+        },
+        {
+          "id": "paper-2025-dai-hetero-mrta",
+          "title": "Heterogeneous Multi-robot Task Allocation and Scheduling via Reinforcement Learning",
+          "year": 2025,
+          "type": "compares_with",
+          "label": "상위 할당 vs 하위 안전제어"
+        }
+      ]
+    },
+    {
+      "id": "paper-2019-hwangbo-legged-rl",
+      "type": "paper",
+      "title": "Learning Agile and Dynamic Motor Skills for Legged Robots",
+      "authors": [
+        "Jemin Hwangbo",
+        "Joonho Lee",
+        "Alexey Dosovitskiy",
+        "Dario Bellicoso",
+        "Vassilios Tsounis",
+        "Vladlen Koltun",
+        "Marco Hutter"
+      ],
+      "year": 2019,
+      "venue": "Science Robotics",
+      "venue_tier": "SCIE-Top",
+      "doi": "10.1126/scirobotics.aau5872",
+      "url": "https://doi.org/10.1126/scirobotics.aau5872",
+      "pdf_path": "library/papers/2019_hwangbo_learning_agile_dynamic_motor_skills_legged_robots.pdf",
+      "method": [
+        "rl",
+        "control-wbc"
+      ],
+      "platform": [
+        "quadruped"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "locomotion"
+      ],
+      "keywords": [
+        "RL",
+        "Sim-to-Real",
+        "SEA",
+        "TRPO",
+        "WBC",
+        "MLP",
+        "CoT",
+        "LCP",
+        "CRBA",
+        "RNEA",
+        "FOC",
+        "IMU",
+        "DoF"
+      ],
+      "summary": "부유 기저 강체 동역학(RaiSim)과 실물 데이터로 학습한 비선형 SEA 액추에이터 신경망(Actuator Network)을 결합한 하이브리드 시뮬레이터와 커리큘럼 기반 TRPO 학습으로, 4족 로봇 ANYmal의 Zero-shot 고속 보행(1.5 m/s)과 전복 자가 기립(9/9, 100%)을 실물 검증한 분기점 논문입니다.",
+      "relations": [
+        {
+          "target": "book-modern-robotics-ch08",
+          "type": "textbook_foundation",
+          "label": "강체 동역학 한계 돌파"
+        },
+        {
+          "target": "book-modern-robotics-ch11",
+          "type": "compares_with",
+          "label": "모델 기반 제어 대비 RL"
+        }
+      ],
+      "source_file": "notes/papers/2019_hwangbo_legged_motor_skills_rl.md",
+      "cited_by_local": [
+        {
+          "id": "paper-2021-berberich-data-driven-mpc",
+          "title": "Data-Driven Model Predictive Control With Stability and Robustness Guarantees",
+          "year": 2021,
+          "type": "compares_with",
+          "label": "이론보장 데이터제어 vs RL"
+        },
+        {
+          "id": "paper-2024-chi-diffusion-policy",
+          "title": "Diffusion Policy: Visuomotor Policy Learning via Action Diffusion",
+          "year": 2024,
+          "type": "compares_with",
+          "label": "강화학습 vs 확산 모방학습"
+        }
+      ]
+    },
+    {
+      "id": "paper-2021-berberich-data-driven-mpc",
+      "type": "paper",
+      "title": "Data-Driven Model Predictive Control With Stability and Robustness Guarantees",
+      "authors": [
+        "Julian Berberich",
+        "Johannes Köhler",
+        "Matthias A. Müller",
+        "Frank Allgöwer"
+      ],
+      "year": 2021,
+      "venue": "IEEE T-AC",
+      "venue_tier": "SCIE-Top",
+      "doi": "10.1109/TAC.2020.3000182",
+      "url": "https://arxiv.org/abs/1906.04679",
+      "pdf_path": "library/papers/2021_berberich_data_driven_mpc_stability_robustness.pdf",
+      "method": [
+        "control-optimal",
+        "control-nonlinear"
+      ],
+      "platform": [
+        "general"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation",
+        "safety"
+      ],
+      "keywords": [
+        "Data-Driven MPC",
+        "Willems' Fundamental Lemma",
+        "Hankel Matrix",
+        "Persistence of Excitation",
+        "IOSS",
+        "Robust MPC",
+        "Terminal Equality Constraints",
+        "DeePC"
+      ],
+      "summary": "Willems' Fundamental Lemma 기반 행켈(Hankel) 행렬 표현에 종단 등식 제약(TEC), 슬랙 변수 및 릿지(Ridge) 정규화, n-스텝 실행을 결합해 순수 데이터기반 출력피드백 MPC 최초로 재귀적 실행가능성과 지수·실용적 지수 안정성을 증명한 논문.",
+      "relations": [
+        {
+          "target": "book-modern-robotics-ch11",
+          "type": "textbook_foundation",
+          "label": "모델기반 제어 → 데이터기반 MPC"
+        },
+        {
+          "target": "paper-2019-ames-cbf-theory",
+          "type": "compares_with",
+          "label": "안전/제약 보장 제어 비교"
+        },
+        {
+          "target": "paper-2019-hwangbo-legged-rl",
+          "type": "compares_with",
+          "label": "이론보장 데이터제어 vs RL"
+        }
+      ],
+      "source_file": "notes/papers/2021_berberich_data_driven_mpc.md",
+      "cited_by_local": []
+    },
+    {
+      "id": "paper-2022-xu-fast-lio2",
+      "type": "paper",
+      "title": "FAST-LIO2: Fast Direct LiDAR-Inertial Odometry",
+      "authors": [
+        "Wei Xu",
+        "Yixi Cai",
+        "Dongjiao He",
+        "Jiarong Lin",
+        "Fu Zhang"
+      ],
+      "year": 2022,
+      "venue": "IEEE T-RO",
+      "venue_tier": "SCIE-Top",
+      "doi": "10.1109/TRO.2022.3141876",
+      "url": "https://arxiv.org/abs/2107.06829",
+      "pdf_path": "library/papers/2022_xu_fast_lio2_direct_lidar_inertial_odometry.pdf",
+      "method": [
+        "estimation",
+        "slam-perception"
+      ],
+      "platform": [
+        "uav",
+        "mobile"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "navigation"
+      ],
+      "keywords": [
+        "LIO",
+        "IESKF",
+        "ikd-Tree",
+        "Manifold",
+        "SMW",
+        "Direct Registration",
+        "SLAM",
+        "IMU",
+        "FoV"
+      ],
+      "summary": "특징점 추출 없이 원시 LiDAR 포인트를 맵에 직접 정합하는 고속 밀결합 LiDAR-관성 오도메트리(LIO)로, 매니폴드 위 반복 오차상태 칼만 필터(IESKF)의 SMW 기반 새 칼만 이득 공식과 증분형 k-d 트리(ikd-Tree)를 결합해 온보드 ARM 환경에서도 최대 100 Hz 실시간 정밀 추정을 달성한 IEEE T-RO 대표 논문입니다.",
+      "relations": [
+        {
+          "target": "book-state-estimation-ch04",
+          "type": "textbook_foundation",
+          "label": "IEKF · MAP 이론 기반"
+        },
+        {
+          "target": "book-state-estimation-ch08",
+          "type": "textbook_foundation",
+          "label": "SO(3)/SE(3) 매니폴드 연산"
+        },
+        {
+          "target": "book-state-estimation-ch09",
+          "type": "textbook_foundation",
+          "label": "관성 항법 · 포인트클라우드 정합"
+        },
+        {
+          "target": "book-modern-robotics-ch03",
+          "type": "textbook_foundation",
+          "label": "강체 회전·변환 기초"
+        }
+      ],
+      "source_file": "notes/papers/2022_xu_fast_lio2.md",
+      "cited_by_local": []
+    },
+    {
+      "id": "paper-2024-chi-diffusion-policy",
+      "type": "paper",
+      "title": "Diffusion Policy: Visuomotor Policy Learning via Action Diffusion",
+      "authors": [
+        "Cheng Chi",
+        "Zhenjia Xu",
+        "Siyuan Feng",
+        "Eric A. Cousineau",
+        "Yilun Du",
+        "Benjamin Burchfiel",
+        "Russ Tedrake",
+        "Shuran Song"
+      ],
+      "year": 2024,
+      "venue": "IJRR",
+      "venue_tier": "SCIE-Top",
+      "doi": "10.1177/02783649241273668",
+      "url": "https://arxiv.org/abs/2303.04137",
+      "pdf_path": "library/papers/2024_chi_diffusion_policy_visuomotor_action_diffusion.pdf",
+      "method": [
+        "imitation-vla"
+      ],
+      "platform": [
+        "manipulator"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "manipulation"
+      ],
+      "keywords": [
+        "DDPM",
+        "DDIM",
+        "BC",
+        "EBM",
+        "IBC",
+        "BET",
+        "FiLM",
+        "EMA",
+        "Score Matching",
+        "Receding Horizon"
+      ],
+      "summary": "로봇의 시각-운동 정책을 관측 조건부 확산 생성 과정(Conditional DDPM)으로 정식화하여 다봉 행동 분포, 고차원 액션 시퀀스 예측(후퇴 지평선 제어), 안정적 학습을 동시에 달성하고, 4개 벤치마크 15개 태스크에서 기존 SOTA 대비 평균 +46.9% 성능 향상과 고난도 실물 단팔·양팔 조작을 입증한 모방학습 분기점 논문입니다.",
+      "relations": [
+        {
+          "target": "book-modern-robotics-ch12",
+          "type": "textbook_foundation",
+          "label": "접촉·조작 물리 기반"
+        },
+        {
+          "target": "book-modern-robotics-ch09",
+          "type": "textbook_foundation",
+          "label": "궤적 생성 → 액션 청크 생성"
+        },
+        {
+          "target": "paper-2019-hwangbo-legged-rl",
+          "type": "compares_with",
+          "label": "강화학습 vs 확산 모방학습"
+        }
+      ],
+      "source_file": "notes/papers/2024_chi_diffusion_policy.md",
+      "cited_by_local": []
+    },
+    {
+      "id": "paper-2025-dai-hetero-mrta",
+      "type": "paper",
+      "title": "Heterogeneous Multi-robot Task Allocation and Scheduling via Reinforcement Learning",
+      "authors": [
+        "Weiheng Dai",
+        "Utkarsh Rai",
+        "Jimmy Chiun",
+        "Yuhong Cao",
+        "Guillaume Adrien Sartoretti"
+      ],
+      "year": 2025,
+      "venue": "IEEE RA-L",
+      "venue_tier": "SCIE",
+      "doi": "10.1109/LRA.2025.3534682",
+      "url": "https://doi.org/10.1109/LRA.2025.3534682",
+      "pdf_path": "library/papers/2025_dai_heterogeneous_multi_robot_task_allocation_scheduling_rl.pdf",
+      "method": [
+        "multi-agent-theory",
+        "rl",
+        "planning"
+      ],
+      "platform": [
+        "mobile",
+        "uav",
+        "general"
+      ],
+      "system_scale": [
+        "multi-heterogeneous"
+      ],
+      "task": [
+        "coordination",
+        "navigation"
+      ],
+      "keywords": [
+        "MRTA",
+        "ST-MR-TA",
+        "RL",
+        "MARL",
+        "MHA",
+        "CFM",
+        "POMO",
+        "MILP",
+        "AWAR"
+      ],
+      "summary": "서로 다른 능력 벡터(Trait)를 지닌 이종 멀티로봇 팀이 긴밀한 협업(Tight Cooperation)이 요구되는 공간 분산 작업을 수행하는 ST-MR-TA 문제에서, 양방향 Cross-Attention 인코더-디코더와 학습 시 교착 회피 메커니즘(CFM), POMO 기반 REINFORCE로 실시간 분산 정책(HeteroMRTA)을 학습해 최대 150대 로봇·500개 작업까지 Zero-shot 일반화를 입증한 IEEE RA-L 2025 논문입니다.",
+      "relations": [
+        {
+          "target": "book-modern-robotics-ch10-motion-planning",
+          "type": "textbook_foundation",
+          "label": "단일 계획 → 이종 스케줄링"
+        },
+        {
+          "target": "paper-2019-ames-cbf-theory",
+          "type": "compares_with",
+          "label": "상위 할당 vs 하위 안전제어"
+        }
+      ],
+      "source_file": "notes/papers/2025_dai_hetero_mrta_rl.md",
+      "cited_by_local": []
+    }
+  ],
+  "topics": [
+    {
+      "id": "topic-multi-robot-coordination",
+      "type": "topic",
+      "title": "단일 로봇 모션 계획에서 이종 멀티에이전트 협업·안전제어로의 확장",
+      "updated": "2026-12-21",
+      "method": [
+        "planning",
+        "multi-agent-theory",
+        "control-safety",
+        "rl"
+      ],
+      "platform": [
+        "general",
+        "mobile",
+        "uav"
+      ],
+      "system_scale": [
+        "single-agent",
+        "multi-homogeneous",
+        "multi-heterogeneous"
+      ],
+      "summary": "단일 로봇의 C-space 모션 계획(Modern Robotics Ch. 10)과 모바일 기구학(Ch. 13)이 동종 멀티로봇의 연속 안전·생존성 제어(Ames 2019)와 이종 멀티에이전트의 그래프 주의집중 기반 실시간 작업 스케줄링(Dai 2025)으로 계층화·확장되는 흐름을 정리합니다.",
+      "source_file": "topics/multi-robot-coordination-trend.md"
+    },
+    {
+      "id": "topic-control-to-learning-lineage",
+      "type": "topic",
+      "title": "고전 로봇 동역학·제어에서 안전제어(CBF), 데이터 기반 MPC, Sim-to-Real RL 및 Diffusion Policy로의 흐름",
+      "updated": "2026-12-21",
+      "method": [
+        "control-nonlinear",
+        "control-optimal",
+        "control-safety",
+        "control-wbc",
+        "rl",
+        "imitation-vla"
+      ],
+      "platform": [
+        "general",
+        "manipulator",
+        "mobile",
+        "quadruped"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "summary": "Modern Robotics의 스크류 기구학·강체 동역학·Computed Torque 제어 기반 위에서, 수학적 안전성 보장(CBF-QP, Ames 2019), 무모델 안정성 보장(Data-Driven MPC, Berberich 2021), 물리·학습 하이브리드 보행(Hwangbo 2019), 다봉 행동 생성 모방학습(Diffusion Policy, Chi 2024)으로 확장·융합되는 전체 계보를 정리합니다.",
+      "source_file": "topics/robotics-control-to-learning-lineage.md"
+    },
+    {
+      "id": "topic-state-estimation-and-slam-lineage",
+      "type": "topic",
+      "title": "행렬 리 군 상태추정 이론에서 실시간 직접 LiDAR-관성 오도메트리(FAST-LIO2) 및 연속시간 STEAM으로의 흐름",
+      "updated": "2026-12-21",
+      "method": [
+        "estimation",
+        "slam-perception"
+      ],
+      "platform": [
+        "general",
+        "mobile",
+        "uav"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "summary": "확률론·선형 칼만 필터(Barfoot Ch. 2–3)와 비선형 IEKF·변분추론(Ch. 4–6), 행렬 리 군 SO(3)/SE(3)/SE_2(3) 불확실성 기하학(Ch. 7–11, Modern Robotics Ch. 3)이 실제 고속 드론·모바일 로봇 항법 시스템인 FAST-LIO2(Xu 2022)로 구현되는 이론-시스템 직결 계보를 정리합니다.",
+      "source_file": "topics/state-estimation-and-slam-lineage.md"
+    }
+  ],
+  "edges": [
+    {
+      "source": "book-modern-robotics-ch01",
+      "target": "book-modern-robotics-ch02",
+      "type": "builds_on",
+      "label": "메커니즘 수학화"
+    },
+    {
+      "source": "book-modern-robotics-ch06",
+      "target": "book-modern-robotics-ch07",
+      "type": "builds_on",
+      "label": "개방 → 폐쇄 연쇄 기구학"
+    },
+    {
+      "source": "book-modern-robotics-ch05",
+      "target": "book-modern-robotics-ch08",
+      "type": "builds_on",
+      "label": "자코비안 → 동역학"
+    },
+    {
+      "source": "book-modern-robotics-ch02",
+      "target": "book-modern-robotics-ch10",
+      "type": "builds_on",
+      "label": "형상 공간 정의"
+    },
+    {
+      "source": "book-modern-robotics-ch09",
+      "target": "book-modern-robotics-ch10",
+      "type": "builds_on",
+      "label": "경로 + 시간할당 결합"
+    },
+    {
+      "source": "book-modern-robotics-ch08-dynamics",
+      "target": "book-modern-robotics-ch11-13-control-mobile",
+      "type": "builds_on",
+      "label": "동역학 기반 제어"
+    },
+    {
+      "source": "book-modern-robotics-ch10-motion-planning",
+      "target": "book-modern-robotics-ch11-13-control-mobile",
+      "type": "builds_on",
+      "label": "목표 궤적 추종"
+    },
+    {
+      "source": "book-modern-robotics-ch08",
+      "target": "book-modern-robotics-ch11",
+      "type": "builds_on",
+      "label": "역동역학 피드백 선형화"
+    },
+    {
+      "source": "book-modern-robotics-ch09",
+      "target": "book-modern-robotics-ch11",
+      "type": "builds_on",
+      "label": "목표 궤적 추종"
+    },
+    {
+      "source": "book-modern-robotics-ch03",
+      "target": "book-modern-robotics-ch12",
+      "type": "builds_on",
+      "label": "Twist-Wrench 쌍대성"
+    },
+    {
+      "source": "book-modern-robotics-ch11",
+      "target": "book-modern-robotics-ch12",
+      "type": "builds_on",
+      "label": "접촉 힘 제어 연동"
+    },
+    {
+      "source": "book-state-estimation-ch09",
+      "target": "book-state-estimation-ch10",
+      "type": "builds_on",
+      "label": "자세 추정 → 자세+지도 동시 추정"
+    },
+    {
+      "source": "book-modern-robotics-ch11",
+      "target": "paper-2019-ames-cbf-theory",
+      "type": "textbook_foundation",
+      "label": "피드백 제어 확장"
+    },
+    {
+      "source": "book-modern-robotics-ch10",
+      "target": "paper-2019-ames-cbf-theory",
+      "type": "compares_with",
+      "label": "실시간 안전 보완"
+    },
+    {
+      "source": "book-modern-robotics-ch13",
+      "target": "paper-2019-ames-cbf-theory",
+      "type": "textbook_foundation",
+      "label": "모바일 로봇 적용"
+    },
+    {
+      "source": "book-modern-robotics-ch08",
+      "target": "paper-2019-hwangbo-legged-rl",
+      "type": "textbook_foundation",
+      "label": "강체 동역학 한계 돌파"
+    },
+    {
+      "source": "book-modern-robotics-ch11",
+      "target": "paper-2019-hwangbo-legged-rl",
+      "type": "compares_with",
+      "label": "모델 기반 제어 대비 RL"
+    },
+    {
+      "source": "book-modern-robotics-ch11",
+      "target": "paper-2021-berberich-data-driven-mpc",
+      "type": "textbook_foundation",
+      "label": "모델기반 제어 → 데이터기반 MPC"
+    },
+    {
+      "source": "paper-2019-ames-cbf-theory",
+      "target": "paper-2021-berberich-data-driven-mpc",
+      "type": "compares_with",
+      "label": "안전/제약 보장 제어 비교"
+    },
+    {
+      "source": "paper-2019-hwangbo-legged-rl",
+      "target": "paper-2021-berberich-data-driven-mpc",
+      "type": "compares_with",
+      "label": "이론보장 데이터제어 vs RL"
+    },
+    {
+      "source": "book-state-estimation-ch04",
+      "target": "paper-2022-xu-fast-lio2",
+      "type": "textbook_foundation",
+      "label": "IEKF · MAP 이론 기반"
+    },
+    {
+      "source": "book-state-estimation-ch08",
+      "target": "paper-2022-xu-fast-lio2",
+      "type": "textbook_foundation",
+      "label": "SO(3)/SE(3) 매니폴드 연산"
+    },
+    {
+      "source": "book-state-estimation-ch09",
+      "target": "paper-2022-xu-fast-lio2",
+      "type": "textbook_foundation",
+      "label": "관성 항법 · 포인트클라우드 정합"
+    },
+    {
+      "source": "book-modern-robotics-ch03",
+      "target": "paper-2022-xu-fast-lio2",
+      "type": "textbook_foundation",
+      "label": "강체 회전·변환 기초"
+    },
+    {
+      "source": "book-modern-robotics-ch12",
+      "target": "paper-2024-chi-diffusion-policy",
+      "type": "textbook_foundation",
+      "label": "접촉·조작 물리 기반"
+    },
+    {
+      "source": "book-modern-robotics-ch09",
+      "target": "paper-2024-chi-diffusion-policy",
+      "type": "textbook_foundation",
+      "label": "궤적 생성 → 액션 청크 생성"
+    },
+    {
+      "source": "paper-2019-hwangbo-legged-rl",
+      "target": "paper-2024-chi-diffusion-policy",
+      "type": "compares_with",
+      "label": "강화학습 vs 확산 모방학습"
+    },
+    {
+      "source": "book-modern-robotics-ch10-motion-planning",
+      "target": "paper-2025-dai-hetero-mrta",
+      "type": "textbook_foundation",
+      "label": "단일 계획 → 이종 스케줄링"
+    },
+    {
+      "source": "paper-2019-ames-cbf-theory",
+      "target": "paper-2025-dai-hetero-mrta",
+      "type": "compares_with",
+      "label": "상위 할당 vs 하위 안전제어"
+    }
+  ]
+}
