@@ -277,10 +277,10 @@ $$\left(\mathbf{H}^\top \mathbf{W}^{-1}\mathbf{Y}(\mathbf{x}_{\text{op}})\mathbf
 | 커널 (M-Estimator) | 손실 함수 $\rho(u)$ | 영향 함수 $\psi(u) = \rho'(u)$ | IRLS 가중치 $w(u) = \psi(u)/u$ | 볼록성 & Redescending 특성 |
 | :--- | :--- | :--- | :--- | :--- |
 | **Quadratic ($L_2$)** | $\frac{1}{2}u^2$ | $u$ (무한 발산) | $1$ | 볼록; 단일 아웃라이어에 붕괴 |
-| **Huber** ($k$: 경계) | $\frac{1}{2}u^2$ ($\|u\| \le k$)<br>$k(\|u\| - \frac{k}{2})$ ($\|u\| > k$) | $u$ ($\|u\| \le k$)<br>$k\operatorname{sgn}(u)$ ($\|u\| > k$) | $1$ ($\|u\| \le k$)<br>$\frac{k}{\|u\|}$ ($\|u\| > k$) | **볼록(전역 최적 보장)**; 영향이 상수 $k$로 유계이나 0이 되진 않음 |
+| **Huber** ($k$: 경계) | $\frac{1}{2}u^2$ ($\Vert u\Vert  \le k$)<br>$k(\Vert u\Vert  - \frac{k}{2})$ ($\Vert u\Vert  > k$) | $u$ ($\Vert u\Vert  \le k$)<br>$k\operatorname{sgn}(u)$ ($\Vert u\Vert  > k$) | $1$ ($\Vert u\Vert  \le k$)<br>$\frac{k}{\Vert u\Vert }$ ($\Vert u\Vert  > k$) | **볼록(전역 최적 보장)**; 영향이 상수 $k$로 유계이나 0이 되진 않음 |
 | **Cauchy (Lorentzian)** | $\frac{c^2}{2}\ln\!\left(1 + \frac{u^2}{c^2}\right)$ | $\frac{u}{1 + (u/c)^2}$ | $\frac{1}{1 + (u/c)^2}$ | 비볼록; **Redescending** ($u \to \infty$ 시 $\psi \to 0$) |
 | **Geman-McClure** | $\frac{u^2 / 2}{1 + u^2 / c^2}$ | $\frac{u}{(1 + u^2/c^2)^2}$ | $\frac{1}{(1 + u^2/c^2)^2}$ | 비볼록; 강한 Redescending (거대 아웃라이어 거의 무시) |
-| **Tukey's Biweight** | $\frac{c^2}{6}\left[1 - \left(1 - \frac{u^2}{c^2}\right)^3\right]$ ($\|u\| \le c$)<br>$\frac{c^2}{6}$ ($\|u\| > c$) | $u\left(1 - \frac{u^2}{c^2}\right)^2$ ($\|u\| \le c$)<br>$0$ ($\|u\| > c$) | $\left(1 - \frac{u^2}{c^2}\right)^2$ ($\|u\| \le c$)<br>$0$ ($\|u\| > c$) | 비볼록; Hard Redescending ($\|u\| > c$에서 완전 가중치 0) |
+| **Tukey's Biweight** | $\frac{c^2}{6}\left[1 - \left(1 - \frac{u^2}{c^2}\right)^3\right]$ ($\Vert u\Vert  \le c$)<br>$\frac{c^2}{6}$ ($\Vert u\Vert  > c$) | $u\left(1 - \frac{u^2}{c^2}\right)^2$ ($\Vert u\Vert  \le c$)<br>$0$ ($\Vert u\Vert  > c$) | $\left(1 - \frac{u^2}{c^2}\right)^2$ ($\Vert u\Vert  \le c$)<br>$0$ ($\Vert u\Vert  > c$) | 비볼록; Hard Redescending ($\Vert u\Vert  > c$에서 완전 가중치 0) |
 
 *(주의: 위 표의 $\|u\|$는 스칼라 절대값을 의미한다. Huber는 볼록해서 초기값에 덜 민감하지만 거대 아웃라이어가 상수 편향을 남기고, Cauchy/Geman-McClure/Tukey는 거대 아웃라이어를 완전히 무력화하는 대신 비볼록하여 **국소 최솟값(Local Minima)**에 빠질 수 있으므로 실무에서는 Huber나 Graduated Non-Convexity(GNC)로 초기화한 뒤 Geman-McClure/Cauchy로 전환한다.)*
 

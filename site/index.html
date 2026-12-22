@@ -504,6 +504,185 @@
       text-align: center;
       color: var(--text-muted);
     }
+
+    /* Home View (Book / Paper Structured Browser) */
+    .home-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .home-switcher {
+      display: inline-flex;
+      gap: 8px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 5px;
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+    }
+    .home-tab-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text-muted);
+      padding: 9px 18px;
+      border-radius: 9px;
+      font-size: 14.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .home-tab-btn:hover { background: var(--surface-alt); color: var(--text); }
+    .home-tab-btn.active-books {
+      background: var(--book-soft);
+      color: var(--book);
+      border-color: #a7f3d0;
+    }
+    .home-tab-btn.active-papers {
+      background: var(--primary-soft);
+      color: var(--primary);
+      border-color: #bfdbfe;
+    }
+    .home-tab-count {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.06);
+      color: inherit;
+    }
+    .home-search {
+      width: 280px;
+      max-width: 100%;
+      margin-bottom: 0;
+    }
+    .home-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .home-row {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 20px;
+      box-shadow: var(--shadow);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      transition: transform 0.13s ease, box-shadow 0.13s ease, border-color 0.13s ease;
+    }
+    .home-row:hover {
+      transform: translateY(-1px);
+      box-shadow: var(--shadow-lg);
+      border-color: #93c5fd;
+    }
+    .home-row.book-row:hover { border-color: #6ee7b7; }
+    .home-row-main { flex: 1; min-width: 0; }
+    .home-row-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text);
+      margin: 4px 0 4px;
+      line-height: 1.4;
+    }
+    .home-row-meta {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+    .home-row-summary {
+      font-size: 13.5px;
+      color: #334155;
+      margin: 4px 0 0;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .home-row-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+    .home-chevron {
+      font-size: 18px;
+      color: #94a3b8;
+      font-weight: 700;
+      transition: transform 0.15s ease, color 0.15s ease;
+    }
+    .home-row:hover .home-chevron { transform: translateX(3px); color: var(--primary); }
+    .home-row.book-row:hover .home-chevron { color: var(--book); }
+    .home-breadcrumb {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 14px;
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+    .home-breadcrumb button {
+      background: none;
+      border: none;
+      color: var(--primary);
+      font-weight: 600;
+      cursor: pointer;
+      padding: 0;
+      font-size: 13.5px;
+    }
+    .home-breadcrumb button:hover { text-decoration: underline; }
+    .book-banner {
+      background: linear-gradient(135deg, #ecfdf5 0%, #f0f9ff 100%);
+      border: 1px solid #a7f3d0;
+      border-radius: var(--radius);
+      padding: 18px 22px;
+      margin-bottom: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .book-banner h2 { margin: 0 0 4px; font-size: 20px; color: #065f46; }
+    .book-banner-meta { font-size: 13.5px; color: #334155; }
+    .chapter-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 64px;
+      padding: 6px 10px;
+      border-radius: 9px;
+      background: var(--book-soft);
+      color: var(--book);
+      border: 1px solid #a7f3d0;
+      font-size: 13px;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+    .chapter-nav-bar {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 24px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+    @media (max-width: 720px) {
+      .home-row { flex-direction: column; align-items: flex-start; gap: 10px; padding: 14px 16px; }
+      .home-row-right { width: 100%; justify-content: space-between; }
+      .home-search { width: 100%; }
+      .home-switcher { width: 100%; }
+      .home-tab-btn { flex: 1; justify-content: center; padding: 8px 12px; font-size: 13.5px; }
+    }
   </style>
 </head>
 <body>
@@ -513,7 +692,8 @@
       <span>Robotics · Control · AI 지식 베이스</span>
     </div>
     <nav>
-      <button class="nav-btn active" data-view="library">라이브러리</button>
+      <button class="nav-btn active" data-view="home">홈</button>
+      <button class="nav-btn" data-view="library">라이브러리</button>
       <button class="nav-btn" data-view="map">연구 흐름도 (Block Map)</button>
       <button class="nav-btn" data-view="topics">주제별 동향</button>
       <button class="nav-btn" data-view="glossary">용어 사전</button>
@@ -523,8 +703,14 @@
   </header>
 
   <main class="layout">
+    <!-- 0. Home View (Book / Paper List & Chapter Drilldown) -->
+    <section id="view-home" class="view active">
+      <div class="stats-bar" id="home-stats-bar"></div>
+      <div id="home-main"></div>
+    </section>
+
     <!-- 1. Library View -->
-    <section id="view-library" class="view active">
+    <section id="view-library" class="view">
       <div class="stats-bar" id="stats-bar"></div>
       <div class="library-grid">
         <aside class="filter-panel mobile-collapsed" id="filter-panel">
@@ -609,8 +795,12 @@
     }
 
     const state = {
-      view: "library",
-      selectedNoteId: null,
+      view: "home",
+      homeTab: "books",          // "books" | "papers"
+      homeSelectedBook: null,    // book_title string or null
+      homeSelectedNoteId: null,  // note id when reading inside Home
+      homeSearch: "",
+      selectedNoteId: null,      // note id when reading inside Library
       selectedTopicIdx: 0,
       selectedWishlistKey: "main",
       search: "",
@@ -622,6 +812,38 @@
 
     const noteById = Object.fromEntries(DATA.notes.map(n => [n.id, n]));
     document.getElementById("built-at").textContent = "최근 빌드: " + DATA.built_at;
+
+    function extractChapterNum(note) {
+      const ch = String(note.chapter || note.title || "");
+      const m = ch.match(/(\d+)/);
+      return m ? parseInt(m[1], 10) : 999;
+    }
+
+    function getGroupedBooks() {
+      const map = new Map();
+      DATA.notes.filter(n => n.type === "book_chapter").forEach(n => {
+        const key = n.book_title || "기타 교재";
+        if (!map.has(key)) {
+          map.set(key, {
+            book_title: key,
+            authors: n.authors || [],
+            year: n.year || "",
+            venue: n.venue || "",
+            chapters: [],
+            methods: new Set(),
+          });
+        }
+        const entry = map.get(key);
+        entry.chapters.push(n);
+        (n.method || []).forEach(m => entry.methods.add(m));
+      });
+      const books = Array.from(map.values());
+      books.forEach(b => {
+        b.chapters.sort((a, c) => extractChapterNum(a) - extractChapterNum(c));
+      });
+      books.sort((a, b) => (b.year || 0) - (a.year || 0) || a.book_title.localeCompare(b.book_title));
+      return books;
+    }
 
     function axisLabel(axis, key) {
       const vals = DATA.taxonomy[axis]?.values || {};
@@ -658,6 +880,7 @@
       state.view = viewName;
       document.querySelectorAll(".nav-btn").forEach(b => b.classList.toggle("active", b.dataset.view === viewName));
       document.querySelectorAll(".view").forEach(v => v.classList.toggle("active", v.id === "view-" + viewName));
+      if (viewName === "home") renderHome();
       if (viewName === "map") renderBlockMap();
       if (viewName === "topics") renderTopics();
       if (viewName === "glossary") renderGlossary();
@@ -667,23 +890,355 @@
 
     document.querySelectorAll(".nav-btn").forEach(btn => {
       btn.addEventListener("click", () => {
+        if (btn.dataset.view === "home") {
+          state.homeSelectedNoteId = null;
+          state.homeSelectedBook = null;
+        }
         if (btn.dataset.view === "library") state.selectedNoteId = null;
         switchView(btn.dataset.view);
       });
     });
 
-    // Stats bar
+    // Stats bar (shared for Home & Library)
     function renderStats() {
-      const books = DATA.notes.filter(n => n.type === "book_chapter").length;
+      const groupedBooks = getGroupedBooks();
+      const chapters = DATA.notes.filter(n => n.type === "book_chapter").length;
       const papers = DATA.notes.filter(n => n.type === "paper").length;
       const scieTop = DATA.notes.filter(n => (n.venue_tier || "").startsWith("SCIE") || n.venue_tier === "Top-Conf").length;
-      document.getElementById("stats-bar").innerHTML = `
+      const statsHtml = `
         <div class="stat-card"><div class="stat-label">전체 정리 노트</div><div class="stat-value">${DATA.notes.length}</div></div>
-        <div class="stat-card"><div class="stat-label">교재 챕터</div><div class="stat-value" style="color:var(--book)">${books}</div></div>
+        <div class="stat-card"><div class="stat-label">정리 교재</div><div class="stat-value" style="color:var(--book)">${groupedBooks.length}권 <span style="font-size:13px;color:var(--text-muted)">(${chapters} 챕터)</span></div></div>
         <div class="stat-card"><div class="stat-label">SCIE · Top-tier 논문</div><div class="stat-value" style="color:var(--primary)">${scieTop} <span style="font-size:13px;color:var(--text-muted)">/ ${papers}</span></div></div>
         <div class="stat-card"><div class="stat-label">주제별 동향</div><div class="stat-value" style="color:var(--conf)">${DATA.topics.length}</div></div>
         <div class="stat-card"><div class="stat-label">등록 약어 (툴팁)</div><div class="stat-value" style="color:var(--amber)">${Object.keys(DATA.glossary).length}</div></div>
       `;
+      const homeStats = document.getElementById("home-stats-bar");
+      const libStats = document.getElementById("stats-bar");
+      if (homeStats) homeStats.innerHTML = statsHtml;
+      if (libStats) libStats.innerHTML = statsHtml;
+    }
+
+    // Shared Note Detail Renderer (used by both Home & Library)
+    function renderNoteDetail(container, noteId, options) {
+      const n = noteById[noteId];
+      if (!n) return;
+      const backLabel = (options && options.backLabel) || "← 목록으로 돌아가기";
+      const onBack = (options && options.onBack) || (() => {});
+      const breadcrumbHtml = (options && options.breadcrumbHtml) || "";
+      const parents = (n.relations || []).filter(r => noteById[r.target]);
+      const children = n.cited_by_local || [];
+      const tags = [
+        ...(n.method || []).map(k => axisLabel("method", k)),
+        ...(n.platform || []).map(k => axisLabel("platform", k)),
+        ...(n.system_scale || []).map(k => axisLabel("system_scale", k)),
+        ...(n.task || []).map(k => axisLabel("task", k)),
+      ];
+
+      // Prev / Next chapter buttons when reading a book chapter
+      let chapterNavHtml = "";
+      if (n.type === "book_chapter" && n.book_title) {
+        const book = getGroupedBooks().find(b => b.book_title === n.book_title);
+        if (book) {
+          const idx = book.chapters.findIndex(c => c.id === n.id);
+          const prev = idx > 0 ? book.chapters[idx - 1] : null;
+          const next = idx >= 0 && idx < book.chapters.length - 1 ? book.chapters[idx + 1] : null;
+          if (prev || next) {
+            chapterNavHtml = `
+              <div class="chapter-nav-bar">
+                <div>${prev ? `<button class="back-btn" style="margin:0" data-open="${escapeHtml(prev.id)}">← ${escapeHtml(prev.chapter || "이전 챕터")}</button>` : ""}</div>
+                <div>${next ? `<button class="back-btn" style="margin:0" data-open="${escapeHtml(next.id)}">${escapeHtml(next.chapter || "다음 챕터")} →</button>` : ""}</div>
+              </div>
+            `;
+          }
+        }
+      }
+
+      container.innerHTML = `
+        ${breadcrumbHtml}
+        <div class="detail-container">
+          <button class="back-btn" id="detail-back-btn">${escapeHtml(backLabel)}</button>
+          <div class="detail-header">
+            <div class="badge-row">
+              ${tierBadge(n)}
+              ${n.year ? `<span class="badge badge-other">${n.year}</span>` : ""}
+              ${n.book_title ? `<span class="badge badge-book">${escapeHtml(n.book_title)}</span>` : ""}
+            </div>
+            <h1>${escapeHtml(n.title)}</h1>
+            <div class="note-meta">
+              ${(n.authors || []).join(", ")}
+              ${n.doi ? ` · DOI: <a href="https://doi.org/${escapeHtml(n.doi)}" target="_blank">${escapeHtml(n.doi)}</a>` : ""}
+              · 파일: <code>${escapeHtml(n.source_file)}</code>
+            </div>
+            <div class="tag-row" style="margin-top:10px;">
+              ${tags.map(t => `<span class="mini-tag">${escapeHtml(t)}</span>`).join("")}
+            </div>
+          </div>
+          <div class="article-body">${n.html}</div>
+          ${(parents.length || children.length) ? `
+            <div class="relations-box">
+              <h3>연관 이론 · 선행/후속 연구 연결</h3>
+              ${parents.length ? `<div style="margin-bottom:8px;font-size:12.5px;color:var(--text-muted);font-weight:600;">기반 · 선행 이론</div>
+                <div class="rel-list" style="margin-bottom:12px;">
+                  ${parents.map(r => `<button class="rel-pill" data-open="${escapeHtml(r.target)}">← [${escapeHtml(r.label || r.type)}] ${escapeHtml(noteById[r.target].title)}</button>`).join("")}
+                </div>` : ""}
+              ${children.length ? `<div style="margin-bottom:8px;font-size:12.5px;color:var(--text-muted);font-weight:600;">이 이론을 확장 · 적용한 후속 연구</div>
+                <div class="rel-list">
+                  ${children.map(c => `<button class="rel-pill" data-open="${escapeHtml(c.id)}">→ [${escapeHtml(c.label || c.type)}] ${escapeHtml(c.title)} (${c.year || ""})</button>`).join("")}
+                </div>` : ""}
+            </div>
+          ` : ""}
+          ${chapterNavHtml}
+        </div>
+      `;
+      const backBtn = container.querySelector("#detail-back-btn");
+      if (backBtn) backBtn.addEventListener("click", onBack);
+      container.querySelectorAll("[data-open]").forEach(el => {
+        el.addEventListener("click", () => openNote(el.dataset.open, state.view));
+      });
+      container.querySelectorAll(".wiki-link").forEach(el => {
+        el.addEventListener("click", (e) => {
+          e.preventDefault();
+          openNote(el.dataset.noteId, state.view);
+        });
+      });
+      renderMath(container);
+    }
+
+    // 0. Home View (Book / Paper Switcher & Chapter Drilldown)
+    function renderHome() {
+      const container = document.getElementById("home-main");
+      const books = getGroupedBooks();
+      const papers = DATA.notes
+        .filter(n => n.type === "paper")
+        .sort((a, b) => (b.year || 0) - (a.year || 0) || a.title.localeCompare(b.title));
+      const totalChapters = books.reduce((acc, b) => acc + b.chapters.length, 0);
+
+      // If a note is open inside Home
+      if (state.homeSelectedNoteId && noteById[state.homeSelectedNoteId]) {
+        const n = noteById[state.homeSelectedNoteId];
+        const isBook = n.type === "book_chapter";
+        const backLabel = isBook ? `← ${n.book_title || "교재"} 챕터 목록으로` : "← 논문 목록으로";
+        const breadcrumbHtml = isBook
+          ? `<div class="home-breadcrumb">
+               <button type="button" data-bc="books">홈 · 교재</button>
+               <span>›</span>
+               <button type="button" data-bc="book">${escapeHtml(n.book_title || "")}</button>
+               <span>›</span>
+               <span>${escapeHtml(n.chapter || n.title)}</span>
+             </div>`
+          : `<div class="home-breadcrumb">
+               <button type="button" data-bc="papers">홈 · 논문</button>
+               <span>›</span>
+               <span>${escapeHtml(n.title)}</span>
+             </div>`;
+        renderNoteDetail(container, state.homeSelectedNoteId, {
+          backLabel,
+          breadcrumbHtml,
+          onBack: () => {
+            state.homeSelectedNoteId = null;
+            if (isBook && n.book_title) {
+              state.homeTab = "books";
+              state.homeSelectedBook = n.book_title;
+            } else {
+              state.homeTab = "papers";
+            }
+            renderHome();
+          },
+        });
+        container.querySelectorAll("[data-bc]").forEach(btn => {
+          btn.addEventListener("click", () => {
+            state.homeSelectedNoteId = null;
+            if (btn.dataset.bc === "books") {
+              state.homeTab = "books";
+              state.homeSelectedBook = null;
+            } else if (btn.dataset.bc === "book") {
+              state.homeTab = "books";
+              state.homeSelectedBook = n.book_title || null;
+            } else if (btn.dataset.bc === "papers") {
+              state.homeTab = "papers";
+              state.homeSelectedBook = null;
+            }
+            renderHome();
+          });
+        });
+        return;
+      }
+
+      const toolbarHtml = `
+        <div class="home-toolbar">
+          <div class="home-switcher" role="tablist">
+            <button type="button" class="home-tab-btn ${state.homeTab === "books" ? "active-books" : ""}" data-home-tab="books">
+              📚 Book (교재) <span class="home-tab-count">${books.length}권 · ${totalChapters}챕터</span>
+            </button>
+            <button type="button" class="home-tab-btn ${state.homeTab === "papers" ? "active-papers" : ""}" data-home-tab="papers">
+              📄 Paper (논문) <span class="home-tab-count">${papers.length}편</span>
+            </button>
+          </div>
+          <input type="search" id="home-search-input" class="search-input home-search" value="${escapeHtml(state.homeSearch)}" placeholder="${state.homeTab === "books" ? (state.homeSelectedBook ? "챕터 제목·키워드 검색..." : "교재 제목·저자 검색...") : "논문 제목·저자·저널 검색..."}" />
+        </div>
+      `;
+
+      const q = state.homeSearch.trim().toLowerCase();
+      let bodyHtml = "";
+
+      if (state.homeTab === "books") {
+        if (state.homeSelectedBook) {
+          const book = books.find(b => b.book_title === state.homeSelectedBook);
+          if (!book) {
+            state.homeSelectedBook = null;
+            renderHome();
+            return;
+          }
+          const filteredChapters = book.chapters.filter(c => {
+            if (!q) return true;
+            return (c.title + " " + (c.chapter || "") + " " + (c.summary || "") + " " + (c.keywords || []).join(" ")).toLowerCase().includes(q);
+          });
+          bodyHtml = `
+            <div class="home-breadcrumb">
+              <button type="button" id="home-back-to-books">← 전체 교재 목록</button>
+              <span>›</span>
+              <strong>${escapeHtml(book.book_title)}</strong>
+            </div>
+            <div class="book-banner">
+              <div>
+                <h2>${escapeHtml(book.book_title)}</h2>
+                <div class="book-banner-meta">${escapeHtml(book.authors.join(", "))}${book.venue ? " · " + escapeHtml(book.venue) : ""}${book.year ? " (" + book.year + ")" : ""}</div>
+              </div>
+              <span class="badge badge-book" style="font-size:13px;padding:6px 12px;">총 ${book.chapters.length}개 챕터</span>
+            </div>
+            ${filteredChapters.length ? `<div class="home-list">` + filteredChapters.map(c => {
+              const tags = (c.method || []).map(k => axisLabel("method", k));
+              return `
+                <div class="home-row book-row" data-home-note="${escapeHtml(c.id)}">
+                  <span class="chapter-badge">${escapeHtml(c.chapter || "Ch.")}</span>
+                  <div class="home-row-main">
+                    <div class="home-row-title">${escapeHtml(c.title)}</div>
+                    <p class="home-row-summary">${escapeHtml(c.summary || "")}</p>
+                  </div>
+                  <div class="home-row-right">
+                    <div class="tag-row" style="margin:0;padding:0;">
+                      ${tags.slice(0, 2).map(t => `<span class="mini-tag">${escapeHtml(t)}</span>`).join("")}
+                    </div>
+                    <span class="home-chevron">→</span>
+                  </div>
+                </div>
+              `;
+            }).join("") + `</div>` : `<div class="empty-state">검색어와 일치하는 챕터가 없습니다.</div>`}
+          `;
+        } else {
+          const filteredBooks = books.filter(b => {
+            if (!q) return true;
+            return (b.book_title + " " + b.authors.join(" ") + " " + b.venue + " " + b.chapters.map(c => c.title).join(" ")).toLowerCase().includes(q);
+          });
+          bodyHtml = filteredBooks.length
+            ? `<div class="home-list">` + filteredBooks.map(b => {
+                const tags = Array.from(b.methods).map(k => axisLabel("method", k));
+                return `
+                  <div class="home-row book-row" data-home-book="${escapeHtml(b.book_title)}">
+                    <div class="home-row-main">
+                      <div class="badge-row">
+                        <span class="badge badge-book">교재 (Book)</span>
+                        ${b.year ? `<span class="badge badge-other">${b.year}</span>` : ""}
+                        ${b.venue ? `<span class="badge badge-other">${escapeHtml(b.venue)}</span>` : ""}
+                      </div>
+                      <div class="home-row-title">${escapeHtml(b.book_title)}</div>
+                      <div class="home-row-meta">${escapeHtml(b.authors.join(", "))}</div>
+                      <div class="tag-row" style="padding-top:4px;">
+                        ${tags.slice(0, 5).map(t => `<span class="mini-tag">${escapeHtml(t)}</span>`).join("")}
+                      </div>
+                    </div>
+                    <div class="home-row-right">
+                      <span class="badge badge-book" style="font-size:12.5px;padding:5px 11px;">${b.chapters.length} 챕터 보기</span>
+                      <span class="home-chevron">→</span>
+                    </div>
+                  </div>
+                `;
+              }).join("") + `</div>`
+            : `<div class="empty-state">검색어와 일치하는 교재가 없습니다.</div>`;
+        }
+      } else {
+        const filteredPapers = papers.filter(p => {
+          if (!q) return true;
+          return (p.title + " " + (p.authors || []).join(" ") + " " + (p.venue || "") + " " + (p.summary || "") + " " + (p.keywords || []).join(" ")).toLowerCase().includes(q);
+        });
+        bodyHtml = filteredPapers.length
+          ? `<div class="home-list">` + filteredPapers.map(p => {
+              const tags = [
+                ...(p.method || []).map(k => axisLabel("method", k)),
+                ...(p.platform || []).map(k => axisLabel("platform", k)),
+              ];
+              return `
+                <div class="home-row" data-home-note="${escapeHtml(p.id)}">
+                  <div class="home-row-main">
+                    <div class="badge-row">
+                      ${tierBadge(p)}
+                      ${p.year ? `<span class="badge badge-other">${p.year}</span>` : ""}
+                    </div>
+                    <div class="home-row-title">${escapeHtml(p.title)}</div>
+                    <div class="home-row-meta">${escapeHtml((p.authors || []).slice(0, 4).join(", "))}${(p.authors || []).length > 4 ? " 외" : ""}</div>
+                    <p class="home-row-summary">${escapeHtml(p.summary || "")}</p>
+                    <div class="tag-row" style="padding-top:6px;">
+                      ${tags.slice(0, 5).map(t => `<span class="mini-tag">${escapeHtml(t)}</span>`).join("")}
+                    </div>
+                  </div>
+                  <div class="home-row-right">
+                    <span class="home-chevron">→</span>
+                  </div>
+                </div>
+              `;
+            }).join("") + `</div>`
+          : `<div class="empty-state">검색어와 일치하는 논문이 없습니다.</div>`;
+      }
+
+      container.innerHTML = toolbarHtml + bodyHtml;
+
+      container.querySelectorAll("[data-home-tab]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.homeTab = btn.dataset.homeTab;
+          state.homeSelectedBook = null;
+          state.homeSelectedNoteId = null;
+          state.homeSearch = "";
+          renderHome();
+        });
+      });
+
+      const searchEl = container.querySelector("#home-search-input");
+      if (searchEl) {
+        searchEl.addEventListener("input", (e) => {
+          const pos = e.target.selectionStart;
+          state.homeSearch = e.target.value;
+          renderHome();
+          const nextInput = document.getElementById("home-search-input");
+          if (nextInput) {
+            nextInput.focus();
+            nextInput.setSelectionRange(pos, pos);
+          }
+        });
+      }
+
+      const backBooksBtn = container.querySelector("#home-back-to-books");
+      if (backBooksBtn) {
+        backBooksBtn.addEventListener("click", () => {
+          state.homeSelectedBook = null;
+          state.homeSearch = "";
+          renderHome();
+        });
+      }
+
+      container.querySelectorAll("[data-home-book]").forEach(row => {
+        row.addEventListener("click", () => {
+          state.homeSelectedBook = row.dataset.homeBook;
+          state.homeSearch = "";
+          renderHome();
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      });
+
+      container.querySelectorAll("[data-home-note]").forEach(row => {
+        row.addEventListener("click", () => {
+          openNote(row.dataset.homeNote, "home");
+        });
+      });
     }
 
     // Facets Sidebar
@@ -769,74 +1324,36 @@
       }).sort((a, b) => (b.year || 0) - (a.year || 0));
     }
 
-    function openNote(noteId) {
+    function openNote(noteId, targetView) {
       if (!noteById[noteId]) return;
-      state.selectedNoteId = noteId;
-      switchView("library");
+      const dest = targetView || (state.view === "home" ? "home" : "library");
+      if (dest === "home") {
+        const n = noteById[noteId];
+        state.homeSelectedNoteId = noteId;
+        if (n.type === "book_chapter" && n.book_title) {
+          state.homeTab = "books";
+          state.homeSelectedBook = n.book_title;
+        } else {
+          state.homeTab = "papers";
+        }
+        switchView("home");
+      } else {
+        state.selectedNoteId = noteId;
+        switchView("library");
+      }
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
     function renderLibraryMain() {
       const container = document.getElementById("library-main");
       if (state.selectedNoteId && noteById[state.selectedNoteId]) {
-        const n = noteById[state.selectedNoteId];
-        const parents = (n.relations || []).filter(r => noteById[r.target]);
-        const children = n.cited_by_local || [];
-        const tags = [
-          ...(n.method || []).map(k => axisLabel("method", k)),
-          ...(n.platform || []).map(k => axisLabel("platform", k)),
-          ...(n.system_scale || []).map(k => axisLabel("system_scale", k)),
-          ...(n.task || []).map(k => axisLabel("task", k)),
-        ];
-        container.innerHTML = `
-          <div class="detail-container">
-            <button class="back-btn" id="back-to-list">← 목록으로 돌아가기</button>
-            <div class="detail-header">
-              <div class="badge-row">
-                ${tierBadge(n)}
-                ${n.year ? `<span class="badge badge-other">${n.year}</span>` : ""}
-                ${n.book_title ? `<span class="badge badge-book">${escapeHtml(n.book_title)}</span>` : ""}
-              </div>
-              <h1>${escapeHtml(n.title)}</h1>
-              <div class="note-meta">
-                ${(n.authors || []).join(", ")}
-                ${n.doi ? ` · DOI: <a href="https://doi.org/${escapeHtml(n.doi)}" target="_blank">${escapeHtml(n.doi)}</a>` : ""}
-                · 파일: <code>${escapeHtml(n.source_file)}</code>
-              </div>
-              <div class="tag-row" style="margin-top:10px;">
-                ${tags.map(t => `<span class="mini-tag">${escapeHtml(t)}</span>`).join("")}
-              </div>
-            </div>
-            <div class="article-body">${n.html}</div>
-            ${(parents.length || children.length) ? `
-              <div class="relations-box">
-                <h3>연관 이론 · 선행/후속 연구 연결</h3>
-                ${parents.length ? `<div style="margin-bottom:8px;font-size:12.5px;color:var(--text-muted);font-weight:600;">기반 · 선행 이론</div>
-                  <div class="rel-list" style="margin-bottom:12px;">
-                    ${parents.map(r => `<button class="rel-pill" data-open="${escapeHtml(r.target)}">← [${escapeHtml(r.label || r.type)}] ${escapeHtml(noteById[r.target].title)}</button>`).join("")}
-                  </div>` : ""}
-                ${children.length ? `<div style="margin-bottom:8px;font-size:12.5px;color:var(--text-muted);font-weight:600;">이 이론을 확장 · 적용한 후속 연구</div>
-                  <div class="rel-list">
-                    ${children.map(c => `<button class="rel-pill" data-open="${escapeHtml(c.id)}">→ [${escapeHtml(c.label || c.type)}] ${escapeHtml(c.title)} (${c.year || ""})</button>`).join("")}
-                  </div>` : ""}
-              </div>
-            ` : ""}
-          </div>
-        `;
-        document.getElementById("back-to-list").addEventListener("click", () => {
-          state.selectedNoteId = null;
-          renderLibraryMain();
+        renderNoteDetail(container, state.selectedNoteId, {
+          backLabel: "← 목록으로 돌아가기",
+          onBack: () => {
+            state.selectedNoteId = null;
+            renderLibraryMain();
+          },
         });
-        container.querySelectorAll("[data-open]").forEach(el => {
-          el.addEventListener("click", () => openNote(el.dataset.open));
-        });
-        container.querySelectorAll(".wiki-link").forEach(el => {
-          el.addEventListener("click", (e) => {
-            e.preventDefault();
-            openNote(el.dataset.noteId);
-          });
-        });
-        renderMath(container);
         return;
       }
 
@@ -1198,6 +1715,7 @@
     renderStats();
     renderFacets();
     initMapSelectors();
+    renderHome();
     renderLibraryMain();
   })();
   </script>

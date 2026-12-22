@@ -1,12 +1,12 @@
 {
-  "built_at": "2026-12-21 06:03",
+  "built_at": "2026-12-22 23:50",
   "stats": {
-    "total_notes": 28,
-    "papers": 6,
-    "book_chapters": 22,
+    "total_notes": 56,
+    "papers": 12,
+    "book_chapters": 44,
     "topics": 3,
-    "glossary_terms": 126,
-    "relations": 43
+    "glossary_terms": 209,
+    "relations": 84
   },
   "notes": [
     {
@@ -331,11 +331,76 @@
       "source_file": "notes/books/modern_robotics/ch05_velocity_kinematics_statics.md",
       "cited_by_local": [
         {
+          "id": "book-modern-robotics-ch06",
+          "title": "Ch. 6 역기구학 (Inverse Kinematics: 해석해 · Newton-Raphson 수치해 · 여유 자유도)",
+          "year": 2017,
+          "type": "builds_on",
+          "label": "자코비안 역변환"
+        },
+        {
           "id": "book-modern-robotics-ch08",
           "title": "Ch. 8 개방 연쇄 동역학 (Dynamics of Open Chains: 라그랑주 · RNEA · 작업공간 동역학)",
           "year": 2017,
           "type": "builds_on",
           "label": "자코비안 → 동역학"
+        }
+      ]
+    },
+    {
+      "id": "book-modern-robotics-ch06",
+      "type": "book_chapter",
+      "book_title": "Modern Robotics: Mechanics, Planning, and Control",
+      "chapter": "Ch. 6",
+      "title": "Ch. 6 역기구학 (Inverse Kinematics: 해석해 · Newton-Raphson 수치해 · 여유 자유도)",
+      "authors": [
+        "Kevin M. Lynch",
+        "Frank C. Park"
+      ],
+      "year": 2017,
+      "venue": "Cambridge University Press",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/lynch_park_2017_modern_robotics.pdf",
+      "method": [
+        "control-wbc",
+        "planning"
+      ],
+      "platform": [
+        "general",
+        "manipulator",
+        "humanoid"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation",
+        "manipulation"
+      ],
+      "keywords": [
+        "IK",
+        "Jacobian",
+        "Newton-Raphson",
+        "Pseudoinverse",
+        "DLS",
+        "Null-Space",
+        "SE(3)"
+      ],
+      "summary": "평면 2R 및 구형 손목 6R PUMA 로봇의 해석적 역기구학(기구학적 분리, 최대 8해)부터, 리 군 SE(3) 위에서의 Newton-Raphson 수치 역기구학(Moore-Penrose 의사역행렬·SVD·DLS), 그리고 여유 자유도 로봇의 속도 역기구학과 영공간 사영·가중 의사역행렬까지 단계별로 유도하고 검증한다.",
+      "relations": [
+        {
+          "target": "book-modern-robotics-ch05",
+          "type": "builds_on",
+          "label": "자코비안 역변환"
+        }
+      ],
+      "source_file": "notes/books/modern_robotics/ch06_inverse_kinematics.md",
+      "cited_by_local": [
+        {
+          "id": "book-modern-robotics-ch07",
+          "title": "Ch. 7 폐쇄 연쇄 기구학 (Kinematics of Closed Chains: 병렬 메커니즘 · Stewart-Gough · 특이점)",
+          "year": 2017,
+          "type": "builds_on",
+          "label": "개방 → 폐쇄 연쇄 기구학"
         }
       ]
     },
@@ -531,6 +596,13 @@
           "label": "목표 궤적 추종"
         },
         {
+          "id": "paper-2022-wang-gcopter",
+          "title": "Geometrically Constrained Trajectory Optimization for Multicopters",
+          "year": 2022,
+          "type": "textbook_foundation",
+          "label": "다항식 궤적 생성 및 시간 스케일링 기반"
+        },
+        {
           "id": "paper-2024-chi-diffusion-policy",
           "title": "Diffusion Policy: Visuomotor Policy Learning via Action Diffusion",
           "year": 2024,
@@ -605,6 +677,13 @@
           "year": 2019,
           "type": "compares_with",
           "label": "실시간 안전 보완"
+        },
+        {
+          "id": "paper-2022-wang-gcopter",
+          "title": "Geometrically Constrained Trajectory Optimization for Multicopters",
+          "year": 2022,
+          "type": "textbook_foundation",
+          "label": "모션 플래닝·충돌 회피 공간 표현 기반"
         },
         {
           "id": "paper-2025-dai-hetero-mrta",
@@ -770,6 +849,13 @@
           "year": 2024,
           "type": "textbook_foundation",
           "label": "접촉·조작 물리 기반"
+        },
+        {
+          "id": "paper-2024-kim-openvla",
+          "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+          "year": 2024,
+          "type": "textbook_foundation",
+          "label": "로봇 조작·그리핑 및 말단 장치 델타 포즈 물리 기반"
         }
       ]
     },
@@ -842,6 +928,1185 @@
           "label": "모바일 로봇 적용"
         }
       ]
+    },
+    {
+      "id": "book-mpc-ch01",
+      "type": "book_chapter",
+      "book_title": "Model Predictive Control: Theory, Computation, and Design (2nd Edition)",
+      "chapter": "Ch. 1",
+      "title": "Ch. 1 모델 예측 제어 입문 (Getting Started with MPC: LQR · KF · MHE · Zero-Offset Tracking)",
+      "authors": [
+        "James B. Rawlings",
+        "David Q. Mayne",
+        "Moritz M. Diehl"
+      ],
+      "year": 2017,
+      "venue": "Nob Hill Publishing",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/rawlings_mayne_diehl_2017_mpc_2ed.pdf",
+      "method": [
+        "control-optimal",
+        "estimation"
+      ],
+      "platform": [
+        "general"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation"
+      ],
+      "keywords": [
+        "MPC",
+        "LQR",
+        "Dynamic Programming",
+        "DARE",
+        "Kalman Filter",
+        "MHE",
+        "Arrival Cost",
+        "Offset-Free Control"
+      ],
+      "summary": "선형 이산시간 모델 기반의 MPC 전체 아키텍처(LQR 후방 DP · KF/MHE 전방 DP · 적분 외란 모델 기반 무오차 추종)를 수식으로 통합 정립하는 입문 챕터.",
+      "relations": [],
+      "source_file": "notes/books/mpc_rawlings_mayne_diehl/ch01_getting_started_mpc.md",
+      "cited_by_local": [
+        {
+          "id": "book-mpc-ch02",
+          "title": "Ch. 2 MPC 레귤레이션과 안정성 이론 (Regulation: Recursive Feasibility · Lyapunov Stability · Suboptimal & Economic MPC)",
+          "year": 2017,
+          "type": "builds_on",
+          "label": "LQR → 비선형 제약 MPC"
+        },
+        {
+          "id": "book-mpc-ch04",
+          "title": "Ch. 4 상태추정과 이동 지평선 추정 (State Estimation: Full Information Estimation · MHE · EKF/UKF)",
+          "year": 2017,
+          "type": "extends",
+          "label": "KF → 제약 비선형 MHE"
+        }
+      ]
+    },
+    {
+      "id": "book-mpc-ch02",
+      "type": "book_chapter",
+      "book_title": "Model Predictive Control: Theory, Computation, and Design (2nd Edition)",
+      "chapter": "Ch. 2",
+      "title": "Ch. 2 MPC 레귤레이션과 안정성 이론 (Regulation: Recursive Feasibility · Lyapunov Stability · Suboptimal & Economic MPC)",
+      "authors": [
+        "James B. Rawlings",
+        "David Q. Mayne",
+        "Moritz M. Diehl"
+      ],
+      "year": 2017,
+      "venue": "Nob Hill Publishing",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/rawlings_mayne_diehl_2017_mpc_2ed.pdf",
+      "method": [
+        "control-optimal",
+        "control-nonlinear",
+        "control-safety"
+      ],
+      "platform": [
+        "general"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation",
+        "safety"
+      ],
+      "keywords": [
+        "Recursive Feasibility",
+        "Control Invariant Set",
+        "Lyapunov Stability",
+        "Terminal Ingredients",
+        "CLF",
+        "IOSS",
+        "Suboptimal MPC",
+        "Economic MPC",
+        "Dissipativity"
+      ],
+      "summary": "제약 비선형 MPC의 재귀적 실현성(Recursive Feasibility), 종단 비용·종단 영역 기반 Lyapunov 점근·지수 안정성 증명, 그리고 차선적(Suboptimal) 및 경제적(Economic) MPC의 이론적 토대를 정립하는 핵심 챕터.",
+      "relations": [
+        {
+          "target": "book-mpc-ch01",
+          "type": "builds_on",
+          "label": "LQR → 비선형 제약 MPC"
+        }
+      ],
+      "source_file": "notes/books/mpc_rawlings_mayne_diehl/ch02_mpc_regulation.md",
+      "cited_by_local": [
+        {
+          "id": "book-mpc-ch03",
+          "title": "Ch. 3 강인 및 확률적 MPC (Robust & Stochastic MPC: Nominal Robustness · Min-Max · Tube MPC)",
+          "year": 2017,
+          "type": "extends",
+          "label": "명목 안정성 → 강인·튜브 MPC"
+        },
+        {
+          "id": "book-mpc-ch06",
+          "title": "Ch. 6 분산 모델 예측 제어 (Distributed MPC: Noncooperative vs Cooperative Game · Nonlinear DMPC)",
+          "year": 2017,
+          "type": "extends",
+          "label": "단일 MPC → 다중 에이전트 분산 MPC"
+        },
+        {
+          "id": "book-mpc-ch07",
+          "title": "Ch. 7 명시적 MPC와 파라메트릭 프로그래밍 (Explicit Control Laws: mpQP · mpLP · Critical Regions)",
+          "year": 2017,
+          "type": "extends",
+          "label": "온라인 QP → 오프라인 다면체 제어법칙"
+        },
+        {
+          "id": "book-mpc-ch08",
+          "title": "Ch. 8 수치 최적제어 (Numerical Optimal Control: Direct Multiple Shooting · Collocation · SQP · RTI · DDP)",
+          "year": 2017,
+          "type": "builds_on",
+          "label": "비선형 MPC의 고속 수치 해법"
+        }
+      ]
+    },
+    {
+      "id": "book-mpc-ch03",
+      "type": "book_chapter",
+      "book_title": "Model Predictive Control: Theory, Computation, and Design (2nd Edition)",
+      "chapter": "Ch. 3",
+      "title": "Ch. 3 강인 및 확률적 MPC (Robust & Stochastic MPC: Nominal Robustness · Min-Max · Tube MPC)",
+      "authors": [
+        "James B. Rawlings",
+        "David Q. Mayne",
+        "Moritz M. Diehl"
+      ],
+      "year": 2017,
+      "venue": "Nob Hill Publishing",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/rawlings_mayne_diehl_2017_mpc_2ed.pdf",
+      "method": [
+        "control-optimal",
+        "control-nonlinear",
+        "control-safety"
+      ],
+      "platform": [
+        "general"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation",
+        "safety"
+      ],
+      "keywords": [
+        "Robust MPC",
+        "Inherent Robustness",
+        "RGAS",
+        "Min-Max MPC",
+        "Tube MPC",
+        "Pontryagin Difference",
+        "mRPI",
+        "Stochastic MPC",
+        "Chance Constraints",
+        "Scenario Optimization"
+      ],
+      "summary": "유계·확률 외란 하에서 명목 MPC의 고유 강인성 한계(불연속성)를 규명하고, Min-Max 피드백 정책에서 실용적 선형·비선형 Tube MPC 및 시나리오 기반 확률적 MPC로 발전하는 강인 제어 이론을 체계화한 챕터.",
+      "relations": [
+        {
+          "target": "book-mpc-ch02",
+          "type": "extends",
+          "label": "명목 안정성 → 강인·튜브 MPC"
+        }
+      ],
+      "source_file": "notes/books/mpc_rawlings_mayne_diehl/ch03_robust_stochastic_mpc.md",
+      "cited_by_local": [
+        {
+          "id": "book-mpc-ch05",
+          "title": "Ch. 5 출력 피드백 MPC (Output MPC: State Estimator 결합 · Constraint Tightening · Offset-Free MPC)",
+          "year": 2017,
+          "type": "builds_on",
+          "label": "튜브 MPC 결합"
+        }
+      ]
+    },
+    {
+      "id": "book-mpc-ch04",
+      "type": "book_chapter",
+      "book_title": "Model Predictive Control: Theory, Computation, and Design (2nd Edition)",
+      "chapter": "Ch. 4",
+      "title": "Ch. 4 상태추정과 이동 지평선 추정 (State Estimation: Full Information Estimation · MHE · EKF/UKF)",
+      "authors": [
+        "James B. Rawlings",
+        "David Q. Mayne",
+        "Moritz M. Diehl"
+      ],
+      "year": 2017,
+      "venue": "Nob Hill Publishing",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/rawlings_mayne_diehl_2017_mpc_2ed.pdf",
+      "method": [
+        "estimation",
+        "control-optimal"
+      ],
+      "platform": [
+        "general"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation"
+      ],
+      "keywords": [
+        "FIE",
+        "MHE",
+        "i-IOSS",
+        "Arrival Cost",
+        "Filtering Update",
+        "Smoothing Update",
+        "EKF",
+        "UKF",
+        "ISS Lyapunov",
+        "RGAS"
+      ],
+      "summary": "비선형·제약 시스템의 전체 정보 추정(FIE)과 이동 지평선 추정(MHE)의 강인 전역 점근 안정성(RGAS)을 i-IOSS 기반으로 증명하고, 도착 비용 근사(Filtering/Smoothing Update), 유계 외란 분석, EKF/UKF 비교 및 MHE-MPC 결합 안정성까지 체계화한 챕터.",
+      "relations": [
+        {
+          "target": "book-mpc-ch01",
+          "type": "extends",
+          "label": "KF → 제약 비선형 MHE"
+        },
+        {
+          "target": "book-state-estimation-ch04",
+          "type": "compares_with",
+          "label": "배치 MAP/EKF vs MHE"
+        }
+      ],
+      "source_file": "notes/books/mpc_rawlings_mayne_diehl/ch04_state_estimation_mhe.md",
+      "cited_by_local": [
+        {
+          "id": "book-mpc-ch05",
+          "title": "Ch. 5 출력 피드백 MPC (Output MPC: State Estimator 결합 · Constraint Tightening · Offset-Free MPC)",
+          "year": 2017,
+          "type": "builds_on",
+          "label": "상태추정기 결합"
+        }
+      ]
+    },
+    {
+      "id": "book-mpc-ch05",
+      "type": "book_chapter",
+      "book_title": "Model Predictive Control: Theory, Computation, and Design (2nd Edition)",
+      "chapter": "Ch. 5",
+      "title": "Ch. 5 출력 피드백 MPC (Output MPC: State Estimator 결합 · Constraint Tightening · Offset-Free MPC)",
+      "authors": [
+        "James B. Rawlings",
+        "David Q. Mayne",
+        "Moritz M. Diehl"
+      ],
+      "year": 2017,
+      "venue": "Nob Hill Publishing",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/rawlings_mayne_diehl_2017_mpc_2ed.pdf",
+      "method": [
+        "control-optimal",
+        "estimation",
+        "control-safety"
+      ],
+      "platform": [
+        "general"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation",
+        "safety"
+      ],
+      "keywords": [
+        "Output MPC",
+        "Tube MPC",
+        "Luenberger Observer",
+        "Constraint Tightening",
+        "RPI Set",
+        "Offset-Free MPC",
+        "Disturbance Model",
+        "Minkowski Sum",
+        "Pontryagin Difference"
+      ],
+      "summary": "상태를 직접 측정할 수 없는 제약 선형·비선형 시스템에서 상태추정기와 튜브 MPC를 이중 튜브(Inner/Outer Tube)로 결합하여 강인 제약 만족과 지수 안정성, 그리고 적분 외란 모델 기반의 무정상편차(Offset-Free) 추종을 달성하는 출력 피드백 MPC 이론을 정리한다.",
+      "relations": [
+        {
+          "target": "book-mpc-ch03",
+          "type": "builds_on",
+          "label": "튜브 MPC 결합"
+        },
+        {
+          "target": "book-mpc-ch04",
+          "type": "builds_on",
+          "label": "상태추정기 결합"
+        }
+      ],
+      "source_file": "notes/books/mpc_rawlings_mayne_diehl/ch05_output_mpc.md",
+      "cited_by_local": []
+    },
+    {
+      "id": "book-mpc-ch06",
+      "type": "book_chapter",
+      "book_title": "Model Predictive Control: Theory, Computation, and Design (2nd Edition)",
+      "chapter": "Ch. 6",
+      "title": "Ch. 6 분산 모델 예측 제어 (Distributed MPC: Noncooperative vs Cooperative Game · Nonlinear DMPC)",
+      "authors": [
+        "James B. Rawlings",
+        "David Q. Mayne",
+        "Moritz M. Diehl"
+      ],
+      "year": 2017,
+      "venue": "Nob Hill Publishing",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/rawlings_mayne_diehl_2017_mpc_2ed.pdf",
+      "method": [
+        "control-optimal",
+        "multi-agent-theory"
+      ],
+      "platform": [
+        "general"
+      ],
+      "system_scale": [
+        "multi-homogeneous",
+        "multi-heterogeneous"
+      ],
+      "task": [
+        "coordination",
+        "foundation"
+      ],
+      "keywords": [
+        "DMPC",
+        "Cooperative MPC",
+        "Noncooperative Game",
+        "Nash Equilibrium",
+        "Suboptimal MPC",
+        "Banded Least Squares",
+        "Schur Decomposition",
+        "Coupled Constraints",
+        "Distributed Gradient Projection"
+      ],
+      "summary": "대규모 결합 시스템을 중앙집중(Centralized), 탈중앙(Decentralized), 비협력(Noncooperative), 협력(Cooperative) 게임 관점에서 비교하고, 유한 반복(Suboptimal) 협력 분산 MPC의 지수 안정성·추정 오차 강인성·무정상편차 추종 및 비볼록 비선형 분산 MPC 알고리즘을 수식으로 정립한다.",
+      "relations": [
+        {
+          "target": "book-mpc-ch02",
+          "type": "extends",
+          "label": "단일 MPC → 다중 에이전트 분산 MPC"
+        }
+      ],
+      "source_file": "notes/books/mpc_rawlings_mayne_diehl/ch06_distributed_mpc.md",
+      "cited_by_local": []
+    },
+    {
+      "id": "book-mpc-ch07",
+      "type": "book_chapter",
+      "book_title": "Model Predictive Control: Theory, Computation, and Design (2nd Edition)",
+      "chapter": "Ch. 7",
+      "title": "Ch. 7 명시적 MPC와 파라메트릭 프로그래밍 (Explicit Control Laws: mpQP · mpLP · Critical Regions)",
+      "authors": [
+        "James B. Rawlings",
+        "David Q. Mayne",
+        "Moritz M. Diehl"
+      ],
+      "year": 2017,
+      "venue": "Nob Hill Publishing",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/rawlings_mayne_diehl_2017_mpc_2ed.pdf",
+      "method": [
+        "control-optimal"
+      ],
+      "platform": [
+        "general"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation"
+      ],
+      "keywords": [
+        "Explicit MPC",
+        "mpQP",
+        "mpLP",
+        "mpPWQP",
+        "Critical Region",
+        "Polar Cone",
+        "Farkas Lemma",
+        "Piecewise Affine",
+        "Dynamic Programming",
+        "Point Location"
+      ],
+      "summary": "다면체 제약을 갖는 선형 이차/선형 MPC를 다중 파라메트릭 프로그래밍(mpQP, mpLP) 및 극원뿔(Polar Cone) 최적성 조건으로 해석하여, 오프라인으로 다면체 분할(Critical Regions) 위의 연속 조각별 아핀(PWA) 명시적 제어 법칙을 유도하고 DP 기반 mpPWQP 확장과 계산 복잡도 한계를 정리한다.",
+      "relations": [
+        {
+          "target": "book-mpc-ch02",
+          "type": "extends",
+          "label": "온라인 QP → 오프라인 다면체 제어법칙"
+        }
+      ],
+      "source_file": "notes/books/mpc_rawlings_mayne_diehl/ch07_explicit_mpc.md",
+      "cited_by_local": []
+    },
+    {
+      "id": "book-mpc-ch08",
+      "type": "book_chapter",
+      "book_title": "Model Predictive Control: Theory, Computation, and Design (2nd Edition)",
+      "chapter": "Ch. 8",
+      "title": "Ch. 8 수치 최적제어 (Numerical Optimal Control: Direct Multiple Shooting · Collocation · SQP · RTI · DDP)",
+      "authors": [
+        "James B. Rawlings",
+        "David Q. Mayne",
+        "Moritz M. Diehl"
+      ],
+      "year": 2017,
+      "venue": "Nob Hill Publishing",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/rawlings_mayne_diehl_2017_mpc_2ed.pdf",
+      "method": [
+        "control-optimal",
+        "planning"
+      ],
+      "platform": [
+        "general"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation"
+      ],
+      "keywords": [
+        "Numerical Optimal Control",
+        "Direct Multiple Shooting",
+        "Direct Collocation",
+        "Algorithmic Differentiation",
+        "SQP",
+        "Gauss-Newton",
+        "Interior Point Method",
+        "Riccati Recursion",
+        "Condensing",
+        "DDP",
+        "iLQR",
+        "RTI"
+      ],
+      "summary": "연속시간 비선형 MPC 문제를 실시간(밀리초 단위)으로 풀기 위한 수치 적분(RK4·Collocation), 자동미분(Forward/Reverse AD), 직접 이산화(Single/Multiple Shooting·Collocation), 비선형 최적화(SQP·Gauss-Newton·IPM), 블록-희소 선형대수(Riccati·Condensing·DDP/iLQR) 및 실시간 반복(RTI) 알고리즘을 체계적으로 정리한다.",
+      "relations": [
+        {
+          "target": "book-mpc-ch02",
+          "type": "builds_on",
+          "label": "비선형 MPC의 고속 수치 해법"
+        }
+      ],
+      "source_file": "notes/books/mpc_rawlings_mayne_diehl/ch08_numerical_optimal_control.md",
+      "cited_by_local": []
+    },
+    {
+      "id": "book-rl-sutton-ch01",
+      "type": "book_chapter",
+      "book_title": "Reinforcement Learning: An Introduction (2nd Edition)",
+      "chapter": "Ch. 1",
+      "title": "Ch. 1 강화학습 문제 정의 (The Reinforcement Learning Problem: Policy · Reward · Value · Model)",
+      "authors": [
+        "Richard S. Sutton",
+        "Andrew G. Barto"
+      ],
+      "year": 2018,
+      "venue": "The MIT Press",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/sutton_barto_2018_reinforcement_learning_2ed.pdf",
+      "method": [
+        "rl"
+      ],
+      "platform": [
+        "general"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation"
+      ],
+      "keywords": [
+        "RL",
+        "Policy",
+        "Reward",
+        "Value Function",
+        "Model",
+        "Exploration-Exploitation",
+        "TD",
+        "Credit Assignment"
+      ],
+      "summary": "환경과의 폐루프(Closed-Loop) 상호작용을 통해 누적 보상을 최대화하는 강화학습(RL)의 문제 구조, 4대 구성요소(Policy, Reward, Value Function, Model), 틱택토(Tic-Tac-Toe) TD 백업 예제, 그리고 3대 역사적 계보를 정립한다.",
+      "relations": [],
+      "source_file": "notes/books/reinforcement_learning_sutton_barto/ch01_rl_problem.md",
+      "cited_by_local": [
+        {
+          "id": "book-rl-sutton-ch02",
+          "title": "Ch. 2 다중 팔 밴딧 (Multi-arm Bandits: Exploration-Exploitation · UCB · Gradient Bandits)",
+          "year": 2018,
+          "type": "builds_on",
+          "label": "탐험-활용 트레이드오프 정식화"
+        }
+      ]
+    },
+    {
+      "id": "book-rl-sutton-ch02",
+      "type": "book_chapter",
+      "book_title": "Reinforcement Learning: An Introduction (2nd Edition)",
+      "chapter": "Ch. 2",
+      "title": "Ch. 2 다중 팔 밴딧 (Multi-arm Bandits: Exploration-Exploitation · UCB · Gradient Bandits)",
+      "authors": [
+        "Richard S. Sutton",
+        "Andrew G. Barto"
+      ],
+      "year": 2018,
+      "venue": "The MIT Press",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/sutton_barto_2018_reinforcement_learning_2ed.pdf",
+      "method": [
+        "rl"
+      ],
+      "platform": [
+        "general"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation"
+      ],
+      "keywords": [
+        "Multi-arm Bandit",
+        "Exploration-Exploitation",
+        "Epsilon-Greedy",
+        "UCB",
+        "Gradient Bandit",
+        "Stochastic Approximation",
+        "Contextual Bandit"
+      ],
+      "summary": "상태 전이가 없는 비연관(Nonassociative) 환경인 n-팔 밴딧 문제를 통해 평가적 피드백과 탐험-활용 트레이드오프를 정식화하고, 점진적 표본 평균, 비정상 추적(지수 가중 평균), 낙관적 초기값, UCB, 그리고 확률적 경사 상승법 기반 Gradient Bandit을 수식으로 완전 유도한다.",
+      "relations": [
+        {
+          "target": "book-rl-sutton-ch01",
+          "type": "builds_on",
+          "label": "탐험-활용 트레이드오프 정식화"
+        }
+      ],
+      "source_file": "notes/books/reinforcement_learning_sutton_barto/ch02_multi_arm_bandits.md",
+      "cited_by_local": [
+        {
+          "id": "book-rl-sutton-ch03",
+          "title": "Ch. 3 유한 마르코프 결정 과정 (Finite MDPs: Return · Bellman Expectation & Optimality Equations)",
+          "year": 2018,
+          "type": "extends",
+          "label": "비연관 밴딧 → 상태 전이 MDP"
+        }
+      ]
+    },
+    {
+      "id": "book-rl-sutton-ch03",
+      "type": "book_chapter",
+      "book_title": "Reinforcement Learning: An Introduction (2nd Edition)",
+      "chapter": "Ch. 3",
+      "title": "Ch. 3 유한 마르코프 결정 과정 (Finite MDPs: Return · Bellman Expectation & Optimality Equations)",
+      "authors": [
+        "Richard S. Sutton",
+        "Andrew G. Barto"
+      ],
+      "year": 2018,
+      "venue": "The MIT Press",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/sutton_barto_2018_reinforcement_learning_2ed.pdf",
+      "method": [
+        "rl",
+        "control-optimal"
+      ],
+      "platform": [
+        "general"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation"
+      ],
+      "keywords": [
+        "MDP",
+        "Markov Property",
+        "Return",
+        "Discount Factor",
+        "Value Function",
+        "Bellman Equation",
+        "Bellman Optimality Equation"
+      ],
+      "summary": "강화학습의 표준 수학 모델인 유한 마르코프 결정 과정(Finite MDP)을 정의하고, 에피소딕/연속 태스크의 통합 반환값(Return), 마르코프 성질, 상태·행동 가치 함수(v_π, q_π), 그리고 벨만 기댓값 방정식과 벨만 최적 방정식을 단계별로 완전 유도한다.",
+      "relations": [
+        {
+          "target": "book-rl-sutton-ch02",
+          "type": "extends",
+          "label": "비연관 밴딧 → 상태 전이 MDP"
+        }
+      ],
+      "source_file": "notes/books/reinforcement_learning_sutton_barto/ch03_finite_mdp.md",
+      "cited_by_local": [
+        {
+          "id": "book-rl-sutton-ch04",
+          "title": "Ch. 4 동적 계획법 (Dynamic Programming: Policy Iteration · Value Iteration · GPI)",
+          "year": 2018,
+          "type": "builds_on",
+          "label": "벨만 방정식 → 반복 해법"
+        },
+        {
+          "id": "paper-2024-radosavovic-humanoid-rl",
+          "title": "Real-World Humanoid Locomotion with Reinforcement Learning",
+          "year": 2024,
+          "type": "textbook_foundation",
+          "label": "유한 MDP·보상 가설 및 정책 최적화 기초"
+        }
+      ]
+    },
+    {
+      "id": "book-rl-sutton-ch04",
+      "type": "book_chapter",
+      "book_title": "Reinforcement Learning: An Introduction (2nd Edition)",
+      "chapter": "Ch. 4",
+      "title": "Ch. 4 동적 계획법 (Dynamic Programming: Policy Iteration · Value Iteration · GPI)",
+      "authors": [
+        "Richard S. Sutton",
+        "Andrew G. Barto"
+      ],
+      "year": 2018,
+      "venue": "The MIT Press",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/sutton_barto_2018_reinforcement_learning_2ed.pdf",
+      "method": [
+        "rl",
+        "control-optimal"
+      ],
+      "platform": [
+        "general"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation"
+      ],
+      "keywords": [
+        "Dynamic Programming",
+        "Policy Evaluation",
+        "Policy Improvement",
+        "Policy Iteration",
+        "Value Iteration",
+        "GPI",
+        "Bootstrapping"
+      ],
+      "summary": "완벽한 MDP 모델 p(s', r | s, a)이 주어졌을 때 벨만 방정식을 반복 대입 규칙으로 전환하여 최적 정책을 계산하는 동적 계획법(DP)—반복적 정책 평가, 정책 개선 정리 증명, 정책 반복, 가치 반복, 비동기 DP, 그리고 강화학습 전체를 관통하는 일반화 정책 반복(GPI)을 정립한다.",
+      "relations": [
+        {
+          "target": "book-rl-sutton-ch03",
+          "type": "builds_on",
+          "label": "벨만 방정식 → 반복 해법"
+        }
+      ],
+      "source_file": "notes/books/reinforcement_learning_sutton_barto/ch04_dynamic_programming.md",
+      "cited_by_local": [
+        {
+          "id": "book-rl-sutton-ch05",
+          "title": "Ch. 5 몬테카를로 방법 (Monte Carlo Methods: Model-Free Prediction/Control · Importance Sampling)",
+          "year": 2018,
+          "type": "extends",
+          "label": "모델 기반 DP → 모델 프리 MC"
+        },
+        {
+          "id": "paper-2018-haarnoja-sac",
+          "title": "Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor",
+          "year": 2018,
+          "type": "textbook_foundation",
+          "label": "동적 계획법 기반 정책 반복(Policy Iteration)의 최대 엔트로피 확장"
+        }
+      ]
+    },
+    {
+      "id": "book-rl-sutton-ch05",
+      "type": "book_chapter",
+      "book_title": "Reinforcement Learning: An Introduction (2nd Edition)",
+      "chapter": "Ch. 5",
+      "title": "Ch. 5 몬테카를로 방법 (Monte Carlo Methods: Model-Free Prediction/Control · Importance Sampling)",
+      "authors": [
+        "Richard S. Sutton",
+        "Andrew G. Barto"
+      ],
+      "year": 2018,
+      "venue": "The MIT Press",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/sutton_barto_2018_reinforcement_learning_2ed.pdf",
+      "method": [
+        "rl"
+      ],
+      "platform": [
+        "general"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation"
+      ],
+      "keywords": [
+        "Monte Carlo",
+        "Model-Free RL",
+        "Exploring Starts",
+        "On-Policy",
+        "Off-Policy",
+        "Importance Sampling",
+        "Weighted Importance Sampling"
+      ],
+      "summary": "환경 동역학 모델 없이 에피소드의 완전한 표본 반환값(Sample Return) 평균만으로 가치 함수와 최적 정책을 학습하는 몬테카를로(MC) 방법—First/Every-Visit 예측, ε-소프트 온폴리시 제어 정리 증명, 오프폴리시 중요도 샘플링(Ordinary vs Weighted IS)의 분산 분석과 점진적 구현을 단계별로 유도한다.",
+      "relations": [
+        {
+          "target": "book-rl-sutton-ch04",
+          "type": "extends",
+          "label": "모델 기반 DP → 모델 프리 MC"
+        }
+      ],
+      "source_file": "notes/books/reinforcement_learning_sutton_barto/ch05_monte_carlo_methods.md",
+      "cited_by_local": [
+        {
+          "id": "book-rl-sutton-ch06",
+          "title": "Ch. 6 시간차 학습 (Temporal-Difference Learning: TD(0) · SARSA · Q-Learning)",
+          "year": 2018,
+          "type": "extends",
+          "label": "MC + DP 부트스트래핑 → TD"
+        }
+      ]
+    },
+    {
+      "id": "book-rl-sutton-ch06",
+      "type": "book_chapter",
+      "book_title": "Reinforcement Learning: An Introduction (2nd Edition)",
+      "chapter": "Ch. 6",
+      "title": "Ch. 6 시간차 학습 (Temporal-Difference Learning: TD(0) · SARSA · Q-Learning)",
+      "authors": [
+        "Richard S. Sutton",
+        "Andrew G. Barto"
+      ],
+      "year": 2018,
+      "venue": "The MIT Press",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/sutton_barto_2018_reinforcement_learning_2ed.pdf",
+      "method": [
+        "rl"
+      ],
+      "platform": [
+        "general"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation"
+      ],
+      "keywords": [
+        "Temporal-Difference",
+        "TD(0)",
+        "SARSA",
+        "Q-Learning",
+        "Expected SARSA",
+        "Bootstrapping",
+        "Certainty-Equivalence",
+        "Afterstates"
+      ],
+      "summary": "강화학습의 가장 독창적 핵심 아이디어인 시간차 학습(TD)을 정립한다. 모델 프리 표본 백업(MC)과 부트스트래핑(DP)을 결합한 TD(0) 예측, 배치 학습에서의 확실성 등가(Certainty-Equivalence) 최적성, 온폴리시 SARSA와 오프폴리시 Q-Learning(및 Expected SARSA), 그리고 사후 상태(Afterstate) 가치 함수를 수식으로 완전 정리한다.",
+      "relations": [
+        {
+          "target": "book-rl-sutton-ch05",
+          "type": "extends",
+          "label": "MC + DP 부트스트래핑 → TD"
+        }
+      ],
+      "source_file": "notes/books/reinforcement_learning_sutton_barto/ch06_temporal_difference_learning.md",
+      "cited_by_local": [
+        {
+          "id": "book-rl-sutton-ch07",
+          "title": "Ch. 7 자격 흔적 (Eligibility Traces: n-Step TD · Forward/Backward TD(λ) · SARSA(λ) · Watkins's Q(λ))",
+          "year": 2018,
+          "type": "extends",
+          "label": "TD(0) ↔ MC 연속 통합"
+        },
+        {
+          "id": "book-rl-sutton-ch08",
+          "title": "Ch. 8 계획과 학습의 통합 (Planning & Learning: Dyna-Q · Prioritized Sweeping · Heuristic Search · MCTS)",
+          "year": 2018,
+          "type": "extends",
+          "label": "모델 프리 학습 + 모델 기반 계획"
+        },
+        {
+          "id": "paper-2018-haarnoja-sac",
+          "title": "Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor",
+          "year": 2018,
+          "type": "textbook_foundation",
+          "label": "TD 학습 및 Off-Policy 부트스트래핑 기반 가치 함수 갱신"
+        }
+      ]
+    },
+    {
+      "id": "book-rl-sutton-ch07",
+      "type": "book_chapter",
+      "book_title": "Reinforcement Learning: An Introduction (2nd Edition)",
+      "chapter": "Ch. 7",
+      "title": "Ch. 7 자격 흔적 (Eligibility Traces: n-Step TD · Forward/Backward TD(λ) · SARSA(λ) · Watkins's Q(λ))",
+      "authors": [
+        "Richard S. Sutton",
+        "Andrew G. Barto"
+      ],
+      "year": 2018,
+      "venue": "The MIT Press",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/sutton_barto_2018_reinforcement_learning_2ed.pdf",
+      "method": [
+        "rl"
+      ],
+      "platform": [
+        "general"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation"
+      ],
+      "keywords": [
+        "Eligibility Traces",
+        "n-Step TD",
+        "TD(λ)",
+        "Forward View",
+        "Backward View",
+        "Dutch Traces",
+        "True Online TD(λ)",
+        "SARSA(λ)",
+        "Watkins's Q(λ)"
+      ],
+      "summary": "1-step TD와 Monte Carlo를 연속적으로 통합하는 n-step 리턴, λ-리턴(Forward View) 및 자격 흔적 기반 TD(λ)(Backward View)의 등가성, 그리고 제어 알고리즘 SARSA(λ)와 Watkins's Q(λ)를 수식으로 유도하고 검증한다.",
+      "relations": [
+        {
+          "target": "book-rl-sutton-ch06",
+          "type": "extends",
+          "label": "TD(0) ↔ MC 연속 통합"
+        }
+      ],
+      "source_file": "notes/books/reinforcement_learning_sutton_barto/ch07_eligibility_traces.md",
+      "cited_by_local": [
+        {
+          "id": "book-rl-sutton-ch09",
+          "title": "Ch. 9 온폴리시 함수 근사 (On-Policy Function Approximation: Gradient TD(λ) · Linear Features · Tile Coding · Control)",
+          "year": 2018,
+          "type": "extends",
+          "label": "테이블 기반 → 연속 상태 함수 근사"
+        }
+      ]
+    },
+    {
+      "id": "book-rl-sutton-ch08",
+      "type": "book_chapter",
+      "book_title": "Reinforcement Learning: An Introduction (2nd Edition)",
+      "chapter": "Ch. 8",
+      "title": "Ch. 8 계획과 학습의 통합 (Planning & Learning: Dyna-Q · Prioritized Sweeping · Heuristic Search · MCTS)",
+      "authors": [
+        "Richard S. Sutton",
+        "Andrew G. Barto"
+      ],
+      "year": 2018,
+      "venue": "The MIT Press",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/sutton_barto_2018_reinforcement_learning_2ed.pdf",
+      "method": [
+        "rl",
+        "planning"
+      ],
+      "platform": [
+        "general"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation"
+      ],
+      "keywords": [
+        "Model-Based RL",
+        "Dyna-Q",
+        "Dyna-Q+",
+        "Prioritized Sweeping",
+        "Full vs Sample Backups",
+        "Trajectory Sampling",
+        "Heuristic Search",
+        "MCTS",
+        "UCT"
+      ],
+      "summary": "환경 모델을 이용한 계획(Planning)과 실제 경험 기반 학습(Direct RL)을 동일한 가치 백업 구조로 통합하는 Dyna 아키텍처, 변화하는 환경에 대응하는 Dyna-Q+, 우선순위 기반 역전파(Prioritized Sweeping), 전체 vs 표본 백업의 계산 효율 분석, 궤적 샘플링 및 의사결정 시점 탐색(Heuristic Search·MCTS)을 수식으로 분석한다.",
+      "relations": [
+        {
+          "target": "book-rl-sutton-ch06",
+          "type": "extends",
+          "label": "모델 프리 학습 + 모델 기반 계획"
+        }
+      ],
+      "source_file": "notes/books/reinforcement_learning_sutton_barto/ch08_planning_and_learning.md",
+      "cited_by_local": [
+        {
+          "id": "book-rl-sutton-ch15",
+          "title": "Ch. 15 강화학습 통합 관점과 전망 (Prospects: Unified View of RL · State Estimation · Temporal Abstraction)",
+          "year": 2018,
+          "type": "builds_on",
+          "label": "백업 깊이·너비 통합 축"
+        }
+      ]
+    },
+    {
+      "id": "book-rl-sutton-ch09",
+      "type": "book_chapter",
+      "book_title": "Reinforcement Learning: An Introduction (2nd Edition)",
+      "chapter": "Ch. 9",
+      "title": "Ch. 9 온폴리시 함수 근사 (On-Policy Function Approximation: Gradient TD(λ) · Linear Features · Tile Coding · Control)",
+      "authors": [
+        "Richard S. Sutton",
+        "Andrew G. Barto"
+      ],
+      "year": 2018,
+      "venue": "The MIT Press",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/sutton_barto_2018_reinforcement_learning_2ed.pdf",
+      "method": [
+        "rl"
+      ],
+      "platform": [
+        "general"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation"
+      ],
+      "keywords": [
+        "Function Approximation",
+        "On-Policy Distribution",
+        "Semi-Gradient TD(λ)",
+        "Linear Function Approximation",
+        "Coarse Coding",
+        "Tile Coding",
+        "RBF",
+        "Kanerva Coding",
+        "Mountain Car",
+        "Bootstrapping"
+      ],
+      "summary": "테이블 기반 한계를 넘어 연속·고차원 상태 공간으로 일반화하는 온폴리시 함수 근사 프레임워크, 경사 하강 TD(λ)와 선형 근사의 점근 오차 상한(Tsitsiklis & Van Roy), Coarse/Tile/RBF/Kanerva 특징 표현, 그리고 Mountain Car 제어와 부트스트래핑 실증 분석을 수식으로 전개한다.",
+      "relations": [
+        {
+          "target": "book-rl-sutton-ch07",
+          "type": "extends",
+          "label": "테이블 기반 → 연속 상태 함수 근사"
+        }
+      ],
+      "source_file": "notes/books/reinforcement_learning_sutton_barto/ch09_on_policy_approximation.md",
+      "cited_by_local": [
+        {
+          "id": "book-rl-sutton-ch11",
+          "title": "Ch. 11 정책 근사와 액터-크리틱 (Policy Approximation: Actor-Critic · Eligibility Traces · R-Learning & Average Reward)",
+          "year": 2018,
+          "type": "extends",
+          "label": "가치 근사 → 직접 정책 근사"
+        },
+        {
+          "id": "book-rl-sutton-ch14",
+          "title": "Ch. 14 강화학습 응용 사례 (Applications & Case Studies: TD-Gammon · Acrobot · Elevator · Job-Shop)",
+          "year": 2018,
+          "type": "applies",
+          "label": "함수 근사 실전 적용"
+        }
+      ]
+    },
+    {
+      "id": "book-rl-sutton-ch11",
+      "type": "book_chapter",
+      "book_title": "Reinforcement Learning: An Introduction (2nd Edition)",
+      "chapter": "Ch. 11",
+      "title": "Ch. 11 정책 근사와 액터-크리틱 (Policy Approximation: Actor-Critic · Eligibility Traces · R-Learning & Average Reward)",
+      "authors": [
+        "Richard S. Sutton",
+        "Andrew G. Barto"
+      ],
+      "year": 2018,
+      "venue": "The MIT Press",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/sutton_barto_2018_reinforcement_learning_2ed.pdf",
+      "method": [
+        "rl"
+      ],
+      "platform": [
+        "general"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation"
+      ],
+      "keywords": [
+        "Policy Approximation",
+        "Actor-Critic",
+        "Gibbs Softmax",
+        "Eligibility Traces",
+        "Average Reward",
+        "Differential Value",
+        "R-Learning",
+        "Ergodicity",
+        "Access-Control Queuing"
+      ],
+      "summary": "행동 가치 함수에서 벗어나 정책 자체를 독립 파라미터로 근사하는 액터-크리틱(Actor-Critic) 아키텍처, 액터·크리틱 이중 자격 흔적 확장, 그리고 정책 근사 및 연속 태스크에서 할인 보상을 대체하는 평균 보상(Average-Reward) 정식화와 R-Learning을 수식으로 전개한다.",
+      "relations": [
+        {
+          "target": "book-rl-sutton-ch09",
+          "type": "extends",
+          "label": "가치 근사 → 직접 정책 근사"
+        }
+      ],
+      "source_file": "notes/books/reinforcement_learning_sutton_barto/ch11_policy_approximation.md",
+      "cited_by_local": [
+        {
+          "id": "book-rl-sutton-ch15",
+          "title": "Ch. 15 강화학습 통합 관점과 전망 (Prospects: Unified View of RL · State Estimation · Temporal Abstraction)",
+          "year": 2018,
+          "type": "builds_on",
+          "label": "정책/가치/모델 통합 전망"
+        },
+        {
+          "id": "paper-2018-haarnoja-sac",
+          "title": "Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor",
+          "year": 2018,
+          "type": "textbook_foundation",
+          "label": "Off-Policy + 함수 근사 + 부트스트래핑(Deadly Triad) 안정화 기법"
+        },
+        {
+          "id": "paper-2024-radosavovic-humanoid-rl",
+          "title": "Real-World Humanoid Locomotion with Reinforcement Learning",
+          "year": 2024,
+          "type": "textbook_foundation",
+          "label": "함수 근사·부분 관측(POMDP) 정책 학습 기반"
+        }
+      ]
+    },
+    {
+      "id": "book-rl-sutton-ch14",
+      "type": "book_chapter",
+      "book_title": "Reinforcement Learning: An Introduction (2nd Edition)",
+      "chapter": "Ch. 14",
+      "title": "Ch. 14 강화학습 응용 사례 (Applications & Case Studies: TD-Gammon · Acrobot · Elevator · Job-Shop)",
+      "authors": [
+        "Richard S. Sutton",
+        "Andrew G. Barto"
+      ],
+      "year": 2018,
+      "venue": "The MIT Press",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/sutton_barto_2018_reinforcement_learning_2ed.pdf",
+      "method": [
+        "rl"
+      ],
+      "platform": [
+        "general",
+        "manipulator"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation",
+        "locomotion"
+      ],
+      "keywords": [
+        "TD-Gammon",
+        "Samuel's Checkers",
+        "Acrobot",
+        "Underactuated Control",
+        "Elevator Dispatching",
+        "SMDP",
+        "Dynamic Channel Allocation",
+        "Job-Shop Scheduling",
+        "Afterstates",
+        "Tile Coding"
+      ],
+      "summary": "TD-Gammon, Samuel의 체커, 저구동 로봇 Acrobot, 엘리베이터 배차, 동적 채널 할당, NASA Job-Shop 스케줄링 등 6대 고전 응용 사례를 통해 상태 표현, Afterstate, SMDP, 함수 근사, 탐색 결합의 실전 설계 원리를 수식과 함께 분석한다.",
+      "relations": [
+        {
+          "target": "book-rl-sutton-ch09",
+          "type": "applies",
+          "label": "함수 근사 실전 적용"
+        }
+      ],
+      "source_file": "notes/books/reinforcement_learning_sutton_barto/ch14_applications_case_studies.md",
+      "cited_by_local": []
+    },
+    {
+      "id": "book-rl-sutton-ch15",
+      "type": "book_chapter",
+      "book_title": "Reinforcement Learning: An Introduction (2nd Edition)",
+      "chapter": "Ch. 15",
+      "title": "Ch. 15 강화학습 통합 관점과 전망 (Prospects: Unified View of RL · State Estimation · Temporal Abstraction)",
+      "authors": [
+        "Richard S. Sutton",
+        "Andrew G. Barto"
+      ],
+      "year": 2018,
+      "venue": "The MIT Press",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/sutton_barto_2018_reinforcement_learning_2ed.pdf",
+      "method": [
+        "rl",
+        "planning"
+      ],
+      "platform": [
+        "general"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation"
+      ],
+      "keywords": [
+        "Unified View of RL",
+        "GPI",
+        "Backup Width and Depth",
+        "POMDP",
+        "Belief State",
+        "Temporal Abstraction",
+        "Options Framework",
+        "Predictive State Representations",
+        "Factored MDP",
+        "Reward Shaping"
+      ],
+      "summary": "가치 함수·백업·GPI라는 3대 공통 원리 아래 백업 너비(표본↔전체)와 깊이(부트스트래핑↔완전 리턴), 함수 근사, On/Off-Policy 축으로 강화학습 전체를 통합 조망하고, 부분 관측(POMDP 상태 추정), 시간적 추상화(Options), 예측 표현(PSR), 구조화/멀티에이전트 및 티칭 프론티어를 정리한다.",
+      "relations": [
+        {
+          "target": "book-rl-sutton-ch08",
+          "type": "builds_on",
+          "label": "백업 깊이·너비 통합 축"
+        },
+        {
+          "target": "book-rl-sutton-ch11",
+          "type": "builds_on",
+          "label": "정책/가치/모델 통합 전망"
+        }
+      ],
+      "source_file": "notes/books/reinforcement_learning_sutton_barto/ch15_prospects.md",
+      "cited_by_local": []
     },
     {
       "id": "book-state-estimation-ch01",
@@ -948,6 +2213,13 @@
           "year": 2024,
           "type": "builds_on",
           "label": "가우시안 추론 적용"
+        },
+        {
+          "id": "book-state-estimation-ch06",
+          "title": "Ch. 6 변분 추론 (Variational Inference: GVI · KL 발산 · 자연 경사 하강 · 정확 희소 ESGVI · EM 파라미터 학습)",
+          "year": 2024,
+          "type": "builds_on",
+          "label": "KL 발산 · Stein 보조정리"
         }
       ]
     },
@@ -1069,11 +2341,25 @@
       "source_file": "notes/books/state_estimation_for_robotics/ch04_nonlinear_non_gaussian_estimation.md",
       "cited_by_local": [
         {
+          "id": "book-mpc-ch04",
+          "title": "Ch. 4 상태추정과 이동 지평선 추정 (State Estimation: Full Information Estimation · MHE · EKF/UKF)",
+          "year": 2017,
+          "type": "compares_with",
+          "label": "배치 MAP/EKF vs MHE"
+        },
+        {
           "id": "book-state-estimation-ch05",
           "title": "Ch. 5 비이상성 처리 (Handling Nonidealities: NEES/NIS 일관성 · 바이어스 추정 · 데이터 연관 · RANSAC · M-Estimation · 공분산 추정)",
           "year": 2024,
           "type": "builds_on",
           "label": "실전 비이상성 강인화"
+        },
+        {
+          "id": "book-state-estimation-ch06",
+          "title": "Ch. 6 변분 추론 (Variational Inference: GVI · KL 발산 · 자연 경사 하강 · 정확 희소 ESGVI · EM 파라미터 학습)",
+          "year": 2024,
+          "type": "extends",
+          "label": "MAP을 넘어선 변분 가우시안 근사"
         },
         {
           "id": "paper-2022-xu-fast-lio2",
@@ -1137,6 +2423,59 @@
         }
       ],
       "source_file": "notes/books/state_estimation_for_robotics/ch05_handling_nonidealities.md",
+      "cited_by_local": []
+    },
+    {
+      "id": "book-state-estimation-ch06",
+      "type": "book_chapter",
+      "book_title": "State Estimation for Robotics (2nd Edition)",
+      "chapter": "Ch. 6",
+      "title": "Ch. 6 변분 추론 (Variational Inference: GVI · KL 발산 · 자연 경사 하강 · 정확 희소 ESGVI · EM 파라미터 학습)",
+      "authors": [
+        "Timothy D. Barfoot"
+      ],
+      "year": 2024,
+      "venue": "Cambridge University Press",
+      "venue_tier": "Book",
+      "pdf_path": "library/books/barfoot_2024_state_estimation_for_robotics_2ed.pdf",
+      "method": [
+        "estimation"
+      ],
+      "platform": [
+        "general",
+        "mobile",
+        "uav"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation",
+        "navigation"
+      ],
+      "keywords": [
+        "GVI",
+        "ESGVI",
+        "KL",
+        "ELBO",
+        "NGD",
+        "EM",
+        "Stein's Lemma"
+      ],
+      "summary": "Barfoot 2판의 핵심 신설 챕터로, 역 KL 발산 최소화와 ELBO에 기반한 가우시안 변분 추론(GVI)을 자연 경사 하강(NGD)과 Stein 보조정리로 유도하고, 팩터 그래프의 정확한 희소성을 유지하는 ESGVI·Takahashi 재귀·미분 불필요 구적법·일반화 EM 파라미터 학습 및 비선형 스테레오 카메라 벤치마크까지 통합 정식화한다.",
+      "relations": [
+        {
+          "target": "book-state-estimation-ch02",
+          "type": "builds_on",
+          "label": "KL 발산 · Stein 보조정리"
+        },
+        {
+          "target": "book-state-estimation-ch04",
+          "type": "extends",
+          "label": "MAP을 넘어선 변분 가우시안 근사"
+        }
+      ],
+      "source_file": "notes/books/state_estimation_for_robotics/ch06_variational_inference.md",
       "cited_by_local": []
     },
     {
@@ -1274,6 +2613,13 @@
           "label": "리 군 응용: 자세 추정"
         },
         {
+          "id": "paper-2021-campos-orb-slam3",
+          "title": "ORB-SLAM3: An Accurate Open-Source Library for Visual, Visual-Inertial, and Multimap SLAM",
+          "year": 2021,
+          "type": "textbook_foundation",
+          "label": "SO(3)/SE(3) 리 군·리 대수 및 매니폴드 최적화 이론 기반"
+        },
+        {
           "id": "paper-2022-xu-fast-lio2",
           "title": "FAST-LIO2: Fast Direct LiDAR-Inertial Odometry",
           "year": 2022,
@@ -1409,6 +2755,13 @@
           "year": 2024,
           "type": "extends",
           "label": "이산 SLAM → 연속시간 STEAM"
+        },
+        {
+          "id": "paper-2021-campos-orb-slam3",
+          "title": "ORB-SLAM3: An Accurate Open-Source Library for Visual, Visual-Inertial, and Multimap SLAM",
+          "year": 2021,
+          "type": "textbook_foundation",
+          "label": "번들 조정(BA) 및 희소 비선형 배치 MAP 추정 이론 기반"
         }
       ]
     },
@@ -1467,6 +2820,128 @@
         }
       ],
       "source_file": "notes/books/state_estimation_for_robotics/ch11_continuous_time_estimation.md",
+      "cited_by_local": []
+    },
+    {
+      "id": "paper-2004-olfati-saber-consensus",
+      "type": "paper",
+      "title": "Consensus Problems in Networks of Agents With Switching Topology and Time-Delays",
+      "authors": [
+        "Reza Olfati-Saber",
+        "Richard M. Murray"
+      ],
+      "year": 2004,
+      "venue": "IEEE T-AC",
+      "venue_tier": "SCIE-Top",
+      "doi": "10.1109/TAC.2004.834113",
+      "url": "https://doi.org/10.1109/TAC.2004.834113",
+      "pdf_path": "library/papers/2004_olfati_saber_consensus_switching_topology.pdf",
+      "method": [
+        "multi-agent-theory",
+        "control-nonlinear"
+      ],
+      "platform": [
+        "general",
+        "mobile",
+        "uav"
+      ],
+      "system_scale": [
+        "multi-homogeneous"
+      ],
+      "task": [
+        "coordination",
+        "foundation"
+      ],
+      "keywords": [
+        "Consensus",
+        "Graph Laplacian",
+        "Balanced Digraph",
+        "Switching Topology",
+        "Time-Delay",
+        "Fiedler Eigenvalue",
+        "Common Lyapunov Function"
+      ],
+      "summary": "방향 그래프(Digraph), 스위칭 토폴로지, 통신 지연이 있는 멀티에이전트 네트워크에서 선형 평균 합의(Average-Consensus)의 필요충분조건(Balanced Digraph), 거울 그래프 Fiedler 고유값 기반 수렴 속도, 공통 리아푸노프 함수 및 최대 허용 지연 한계 τ* = π/(2λ_n)를 확립한 분산 합의 이론의 기념비적 논문.",
+      "relations": [
+        {
+          "target": "paper-2025-dai-hetero-mrta",
+          "type": "compares_with",
+          "label": "동종 분산 합의 제어 vs. 이종 다중로봇 작업 할당"
+        },
+        {
+          "target": "paper-2019-ames-cbf-theory",
+          "type": "compares_with",
+          "label": "분산 합의 제어와 제어 배리어 함수(CBF) 기반 안전성 결합"
+        }
+      ],
+      "source_file": "notes/papers/2004_olfati_saber_consensus_switching_topology.md",
+      "cited_by_local": []
+    },
+    {
+      "id": "paper-2018-haarnoja-sac",
+      "type": "paper",
+      "title": "Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor",
+      "authors": [
+        "Tuomas Haarnoja",
+        "Aurick Zhou",
+        "Pieter Abbeel",
+        "Sergey Levine"
+      ],
+      "year": 2018,
+      "venue": "ICML",
+      "venue_tier": "Top-Conf",
+      "doi": "",
+      "url": "https://arxiv.org/abs/1801.01290",
+      "pdf_path": "library/papers/2018_haarnoja_soft_actor_critic.pdf",
+      "method": [
+        "rl"
+      ],
+      "platform": [
+        "general",
+        "manipulator",
+        "quadruped"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "foundation",
+        "locomotion",
+        "manipulation"
+      ],
+      "keywords": [
+        "SAC",
+        "Maximum Entropy RL",
+        "Soft Policy Iteration",
+        "Off-Policy",
+        "Reparameterization Trick",
+        "Clipped Double Q",
+        "Continuous Control"
+      ],
+      "summary": "보상과 정책 엔트로피를 동시 최대화하는 최대 엔트로피 RL 프레임워크에서 Soft Policy Iteration의 수렴성을 증명하고, 재매개변수화 트릭(Reparameterization Trick), Double Q-Network, 별도 Soft Value Network를 결합해 고차원 연속 제어에서 샘플 효율성과 학습 안정성을 동시에 달성한 대표 Off-Policy RL 논문.",
+      "relations": [
+        {
+          "target": "book-rl-sutton-ch04",
+          "type": "textbook_foundation",
+          "label": "동적 계획법 기반 정책 반복(Policy Iteration)의 최대 엔트로피 확장"
+        },
+        {
+          "target": "book-rl-sutton-ch06",
+          "type": "textbook_foundation",
+          "label": "TD 학습 및 Off-Policy 부트스트래핑 기반 가치 함수 갱신"
+        },
+        {
+          "target": "book-rl-sutton-ch11",
+          "type": "textbook_foundation",
+          "label": "Off-Policy + 함수 근사 + 부트스트래핑(Deadly Triad) 안정화 기법"
+        },
+        {
+          "target": "paper-2019-hwangbo-legged-rl",
+          "type": "compares_with",
+          "label": "실제 로봇 제어에서의 Off-Policy SAC vs. On-Policy 시뮬레이션 보행 RL 비교"
+        }
+      ],
+      "source_file": "notes/papers/2018_haarnoja_soft_actor_critic.md",
       "cited_by_local": []
     },
     {
@@ -1537,6 +3012,13 @@
       ],
       "source_file": "notes/papers/2019_ames_cbf_theory_and_applications.md",
       "cited_by_local": [
+        {
+          "id": "paper-2004-olfati-saber-consensus",
+          "title": "Consensus Problems in Networks of Agents With Switching Topology and Time-Delays",
+          "year": 2004,
+          "type": "compares_with",
+          "label": "분산 합의 제어와 제어 배리어 함수(CBF) 기반 안전성 결합"
+        },
         {
           "id": "paper-2021-berberich-data-driven-mpc",
           "title": "Data-Driven Model Predictive Control With Stability and Robustness Guarantees",
@@ -1616,6 +3098,13 @@
       "source_file": "notes/papers/2019_hwangbo_legged_motor_skills_rl.md",
       "cited_by_local": [
         {
+          "id": "paper-2018-haarnoja-sac",
+          "title": "Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor",
+          "year": 2018,
+          "type": "compares_with",
+          "label": "실제 로봇 제어에서의 Off-Policy SAC vs. On-Policy 시뮬레이션 보행 RL 비교"
+        },
+        {
           "id": "paper-2021-berberich-data-driven-mpc",
           "title": "Data-Driven Model Predictive Control With Stability and Robustness Guarantees",
           "year": 2021,
@@ -1628,6 +3117,13 @@
           "year": 2024,
           "type": "compares_with",
           "label": "강화학습 vs 확산 모방학습"
+        },
+        {
+          "id": "paper-2024-radosavovic-humanoid-rl",
+          "title": "Real-World Humanoid Locomotion with Reinforcement Learning",
+          "year": 2024,
+          "type": "builds_on",
+          "label": "4족 보행 Sim-to-Real RL을 전신 휴머노이드·인과 트랜스포머로 확장"
         }
       ]
     },
@@ -1690,6 +3186,130 @@
         }
       ],
       "source_file": "notes/papers/2021_berberich_data_driven_mpc.md",
+      "cited_by_local": []
+    },
+    {
+      "id": "paper-2021-campos-orb-slam3",
+      "type": "paper",
+      "title": "ORB-SLAM3: An Accurate Open-Source Library for Visual, Visual-Inertial, and Multimap SLAM",
+      "authors": [
+        "Carlos Campos",
+        "Richard Elvira",
+        "Juan J. Gómez Rodríguez",
+        "José M. M. Montiel",
+        "Juan D. Tardós"
+      ],
+      "year": 2021,
+      "venue": "IEEE T-RO",
+      "venue_tier": "SCIE-Top",
+      "doi": "10.1109/TRO.2021.3075644",
+      "url": "https://arxiv.org/abs/2007.11898",
+      "pdf_path": "library/papers/2021_campos_orb_slam3.pdf",
+      "method": [
+        "estimation",
+        "slam-perception"
+      ],
+      "platform": [
+        "uav",
+        "mobile"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "navigation"
+      ],
+      "keywords": [
+        "ORB-SLAM3",
+        "Visual-Inertial SLAM",
+        "MAP Estimation",
+        "IMU Preintegration",
+        "Atlas Multimap",
+        "Place Recognition",
+        "Bundle Adjustment",
+        "Fisheye"
+      ],
+      "summary": "단안·스테레오·RGB-D 및 핀홀·어안 카메라를 모두 지원하며, IMU 초기화까지 완전한 MAP 추정으로 정식화하고 다중 지도(Atlas)와 고정밀·고재현율 장소 인식을 결합해 단기·중기·장기·멀티맵 데이터 연관을 통합한 시각-관성 SLAM의 표준 라이브러리 논문.",
+      "relations": [
+        {
+          "target": "book-state-estimation-ch08",
+          "type": "textbook_foundation",
+          "label": "SO(3)/SE(3) 리 군·리 대수 및 매니폴드 최적화 이론 기반"
+        },
+        {
+          "target": "book-state-estimation-ch10",
+          "type": "textbook_foundation",
+          "label": "번들 조정(BA) 및 희소 비선형 배치 MAP 추정 이론 기반"
+        },
+        {
+          "target": "paper-2022-xu-fast-lio2",
+          "type": "compares_with",
+          "label": "특징점 기반 Visual-Inertial MAP SLAM vs. 직접 LiDAR-Inertial IESKF Odometry"
+        }
+      ],
+      "source_file": "notes/papers/2021_campos_orb_slam3.md",
+      "cited_by_local": []
+    },
+    {
+      "id": "paper-2022-wang-gcopter",
+      "type": "paper",
+      "title": "Geometrically Constrained Trajectory Optimization for Multicopters",
+      "authors": [
+        "Zhepei Wang",
+        "Xin Zhou",
+        "Chao Xu",
+        "Fei Gao"
+      ],
+      "year": 2022,
+      "venue": "IEEE T-RO",
+      "venue_tier": "SCIE-Top",
+      "doi": "10.1109/TRO.2022.3160022",
+      "url": "https://arxiv.org/abs/2103.00190",
+      "pdf_path": "library/papers/2022_wang_gcopter_minco_multicopter_trajectory.pdf",
+      "method": [
+        "planning",
+        "control-optimal"
+      ],
+      "platform": [
+        "uav"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "locomotion",
+        "navigation"
+      ],
+      "keywords": [
+        "MINCO",
+        "GCOPTER",
+        "SFC",
+        "Differential Flatness",
+        "PMP",
+        "L-BFGS",
+        "Diffeomorphism",
+        "SE(3) Planning",
+        "Banded PLU"
+      ],
+      "summary": "멀티콥터의 미분 평탄성과 다단계 폰트랴긴 최대 원리(PMP)를 결합해 최소 제어 노력 다항식 궤적 클래스 MINCO를 도출하고, O(M) 밴드 PLU 분해·공간-시간 변형·기하학적 제약 소거(미분동형사상 및 매끄러운 전사)·시간 적분 페널티를 통해 복잡한 3D/SE(3) 궤적 최적화를 희소 무제약 NLP로 환원하여 실시간 고속 비행(343.57m 궤적 0.29s 생성, 12.0 m/s, 90도 틸트)을 달성한 기념비적 궤적 최적화 논문입니다.",
+      "relations": [
+        {
+          "target": "book-modern-robotics-ch09",
+          "type": "textbook_foundation",
+          "label": "다항식 궤적 생성 및 시간 스케일링 기반"
+        },
+        {
+          "target": "book-modern-robotics-ch10",
+          "type": "textbook_foundation",
+          "label": "모션 플래닝·충돌 회피 공간 표현 기반"
+        },
+        {
+          "target": "paper-2022-xu-fast-lio2",
+          "type": "applies",
+          "label": "실물 고속 비행(12 m/s) 온보드 LiDAR 로컬라이제이션으로 통합"
+        }
+      ],
+      "source_file": "notes/papers/2022_wang_gcopter_minco_multicopter_trajectory.md",
       "cited_by_local": []
     },
     {
@@ -1758,7 +3378,22 @@
         }
       ],
       "source_file": "notes/papers/2022_xu_fast_lio2.md",
-      "cited_by_local": []
+      "cited_by_local": [
+        {
+          "id": "paper-2021-campos-orb-slam3",
+          "title": "ORB-SLAM3: An Accurate Open-Source Library for Visual, Visual-Inertial, and Multimap SLAM",
+          "year": 2021,
+          "type": "compares_with",
+          "label": "특징점 기반 Visual-Inertial MAP SLAM vs. 직접 LiDAR-Inertial IESKF Odometry"
+        },
+        {
+          "id": "paper-2022-wang-gcopter",
+          "title": "Geometrically Constrained Trajectory Optimization for Multicopters",
+          "year": 2022,
+          "type": "applies",
+          "label": "실물 고속 비행(12 m/s) 온보드 LiDAR 로컬라이제이션으로 통합"
+        }
+      ]
     },
     {
       "id": "paper-2024-chi-diffusion-policy",
@@ -1823,6 +3458,149 @@
         }
       ],
       "source_file": "notes/papers/2024_chi_diffusion_policy.md",
+      "cited_by_local": [
+        {
+          "id": "paper-2024-kim-openvla",
+          "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+          "year": 2024,
+          "type": "compares_with",
+          "label": "확산 모방학습(단일 태스크 정밀 조작) vs 자기회귀 VLA(다중 태스크·언어 일반화)"
+        }
+      ]
+    },
+    {
+      "id": "paper-2024-kim-openvla",
+      "type": "paper",
+      "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+      "authors": [
+        "Moo Jin Kim",
+        "Karl Pertsch",
+        "Siddharth Karamcheti",
+        "Ted Xiao",
+        "Ashwin Balakrishna",
+        "Suraj Nair",
+        "Rafael Rafailov",
+        "Ethan Foster",
+        "Grace Lam",
+        "Pannag Sanketi",
+        "Quan Vuong",
+        "Thomas Kollar",
+        "Benjamin Burchfiel",
+        "Russ Tedrake",
+        "Dorsa Sadigh",
+        "Sergey Levine",
+        "Percy Liang",
+        "Chelsea Finn"
+      ],
+      "year": 2024,
+      "venue": "CoRL",
+      "venue_tier": "Top-Conf",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2406.09246",
+      "pdf_path": "library/papers/2024_kim_openvla.pdf",
+      "method": [
+        "imitation-vla"
+      ],
+      "platform": [
+        "manipulator",
+        "general"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "manipulation"
+      ],
+      "keywords": [
+        "VLA",
+        "VLM",
+        "OpenVLA",
+        "LoRA",
+        "Quantization",
+        "Action Tokenization",
+        "Prismatic",
+        "DINOv2",
+        "SigLIP",
+        "Open X-Embodiment",
+        "Llama 2"
+      ],
+      "summary": "970k Open X-Embodiment 실물 로봇 조작 궤적으로 사전학습된 7B 오픈소스 Vision-Language-Action(VLA) 모델로, DINOv2+SigLIP 이중 시각 인코더·1~99 분위수 기반 256-빈 액션 토큰화·Llama 2 어휘 치환을 통해 7배 큰 폐쇄형 RT-2-X(55B)를 +16.5%p 능가하고, LoRA(파라미터 1.4%) 단일 GPU 미세조정과 4-bit 양자화(7.0 GB VRAM)로 실무 접근성을 혁신한 논문입니다.",
+      "relations": [
+        {
+          "target": "paper-2024-chi-diffusion-policy",
+          "type": "compares_with",
+          "label": "확산 모방학습(단일 태스크 정밀 조작) vs 자기회귀 VLA(다중 태스크·언어 일반화)"
+        },
+        {
+          "target": "book-modern-robotics-ch12",
+          "type": "textbook_foundation",
+          "label": "로봇 조작·그리핑 및 말단 장치 델타 포즈 물리 기반"
+        }
+      ],
+      "source_file": "notes/papers/2024_kim_openvla.md",
+      "cited_by_local": []
+    },
+    {
+      "id": "paper-2024-radosavovic-humanoid-rl",
+      "type": "paper",
+      "title": "Real-World Humanoid Locomotion with Reinforcement Learning",
+      "authors": [
+        "Ilija Radosavovic",
+        "Tete Xiao",
+        "Bike Zhang",
+        "Trevor Darrell",
+        "Jitendra Malik",
+        "Koushil Sreenath"
+      ],
+      "year": 2024,
+      "venue": "Science Robotics",
+      "venue_tier": "SCIE-Top",
+      "doi": "10.1126/scirobotics.adi9579",
+      "url": "https://arxiv.org/abs/2303.03381",
+      "pdf_path": "library/papers/2024_radosavovic_humanoid_locomotion_rl.pdf",
+      "method": [
+        "rl",
+        "control-wbc"
+      ],
+      "platform": [
+        "humanoid"
+      ],
+      "system_scale": [
+        "single-agent"
+      ],
+      "task": [
+        "locomotion"
+      ],
+      "keywords": [
+        "RL",
+        "PPO",
+        "POMDP",
+        "Causal Transformer",
+        "Sim-to-Real",
+        "Teacher-Student",
+        "In-Context Adaptation",
+        "Domain Randomization",
+        "Digit"
+      ],
+      "summary": "전신 휴머노이드 보행을 부분 관측 마르코프 결정 과정(POMDP)의 자기회귀 궤적 예측 문제로 정식화하고, 1.4M 파라미터 인과 트랜스포머(Causal Transformer)와 교사-학생 KL 증류 + PPO 결합 목적함수(어닐링 λ), 폐쇄 운동학 사슬 가상 스프링 시뮬레이션을 통해 실물 Digit 로봇의 제로샷(Zero-Shot) 야외 보행·1 m/s 고속 보행·창발적 팔 흔들기 및 발 걸림(Foot-Trapping) 문맥 내 적응을 입증한 Science Robotics 대표 논문입니다.",
+      "relations": [
+        {
+          "target": "paper-2019-hwangbo-legged-rl",
+          "type": "builds_on",
+          "label": "4족 보행 Sim-to-Real RL을 전신 휴머노이드·인과 트랜스포머로 확장"
+        },
+        {
+          "target": "book-rl-sutton-ch03",
+          "type": "textbook_foundation",
+          "label": "유한 MDP·보상 가설 및 정책 최적화 기초"
+        },
+        {
+          "target": "book-rl-sutton-ch11",
+          "type": "textbook_foundation",
+          "label": "함수 근사·부분 관측(POMDP) 정책 학습 기반"
+        }
+      ],
+      "source_file": "notes/papers/2024_radosavovic_humanoid_locomotion_rl.md",
       "cited_by_local": []
     },
     {
@@ -1884,7 +3662,15 @@
         }
       ],
       "source_file": "notes/papers/2025_dai_hetero_mrta_rl.md",
-      "cited_by_local": []
+      "cited_by_local": [
+        {
+          "id": "paper-2004-olfati-saber-consensus",
+          "title": "Consensus Problems in Networks of Agents With Switching Topology and Time-Delays",
+          "year": 2004,
+          "type": "compares_with",
+          "label": "동종 분산 합의 제어 vs. 이종 다중로봇 작업 할당"
+        }
+      ]
     }
   ],
   "topics": [
@@ -1984,6 +3770,12 @@
       "label": "순기구학 미분"
     },
     {
+      "source": "book-modern-robotics-ch05",
+      "target": "book-modern-robotics-ch06",
+      "type": "builds_on",
+      "label": "자코비안 역변환"
+    },
+    {
       "source": "book-modern-robotics-ch06",
       "target": "book-modern-robotics-ch07",
       "type": "builds_on",
@@ -2050,6 +3842,132 @@
       "label": "모바일 피드백 제어"
     },
     {
+      "source": "book-mpc-ch01",
+      "target": "book-mpc-ch02",
+      "type": "builds_on",
+      "label": "LQR → 비선형 제약 MPC"
+    },
+    {
+      "source": "book-mpc-ch02",
+      "target": "book-mpc-ch03",
+      "type": "extends",
+      "label": "명목 안정성 → 강인·튜브 MPC"
+    },
+    {
+      "source": "book-mpc-ch01",
+      "target": "book-mpc-ch04",
+      "type": "extends",
+      "label": "KF → 제약 비선형 MHE"
+    },
+    {
+      "source": "book-state-estimation-ch04",
+      "target": "book-mpc-ch04",
+      "type": "compares_with",
+      "label": "배치 MAP/EKF vs MHE"
+    },
+    {
+      "source": "book-mpc-ch03",
+      "target": "book-mpc-ch05",
+      "type": "builds_on",
+      "label": "튜브 MPC 결합"
+    },
+    {
+      "source": "book-mpc-ch04",
+      "target": "book-mpc-ch05",
+      "type": "builds_on",
+      "label": "상태추정기 결합"
+    },
+    {
+      "source": "book-mpc-ch02",
+      "target": "book-mpc-ch06",
+      "type": "extends",
+      "label": "단일 MPC → 다중 에이전트 분산 MPC"
+    },
+    {
+      "source": "book-mpc-ch02",
+      "target": "book-mpc-ch07",
+      "type": "extends",
+      "label": "온라인 QP → 오프라인 다면체 제어법칙"
+    },
+    {
+      "source": "book-mpc-ch02",
+      "target": "book-mpc-ch08",
+      "type": "builds_on",
+      "label": "비선형 MPC의 고속 수치 해법"
+    },
+    {
+      "source": "book-rl-sutton-ch01",
+      "target": "book-rl-sutton-ch02",
+      "type": "builds_on",
+      "label": "탐험-활용 트레이드오프 정식화"
+    },
+    {
+      "source": "book-rl-sutton-ch02",
+      "target": "book-rl-sutton-ch03",
+      "type": "extends",
+      "label": "비연관 밴딧 → 상태 전이 MDP"
+    },
+    {
+      "source": "book-rl-sutton-ch03",
+      "target": "book-rl-sutton-ch04",
+      "type": "builds_on",
+      "label": "벨만 방정식 → 반복 해법"
+    },
+    {
+      "source": "book-rl-sutton-ch04",
+      "target": "book-rl-sutton-ch05",
+      "type": "extends",
+      "label": "모델 기반 DP → 모델 프리 MC"
+    },
+    {
+      "source": "book-rl-sutton-ch05",
+      "target": "book-rl-sutton-ch06",
+      "type": "extends",
+      "label": "MC + DP 부트스트래핑 → TD"
+    },
+    {
+      "source": "book-rl-sutton-ch06",
+      "target": "book-rl-sutton-ch07",
+      "type": "extends",
+      "label": "TD(0) ↔ MC 연속 통합"
+    },
+    {
+      "source": "book-rl-sutton-ch06",
+      "target": "book-rl-sutton-ch08",
+      "type": "extends",
+      "label": "모델 프리 학습 + 모델 기반 계획"
+    },
+    {
+      "source": "book-rl-sutton-ch07",
+      "target": "book-rl-sutton-ch09",
+      "type": "extends",
+      "label": "테이블 기반 → 연속 상태 함수 근사"
+    },
+    {
+      "source": "book-rl-sutton-ch09",
+      "target": "book-rl-sutton-ch11",
+      "type": "extends",
+      "label": "가치 근사 → 직접 정책 근사"
+    },
+    {
+      "source": "book-rl-sutton-ch09",
+      "target": "book-rl-sutton-ch14",
+      "type": "applies",
+      "label": "함수 근사 실전 적용"
+    },
+    {
+      "source": "book-rl-sutton-ch08",
+      "target": "book-rl-sutton-ch15",
+      "type": "builds_on",
+      "label": "백업 깊이·너비 통합 축"
+    },
+    {
+      "source": "book-rl-sutton-ch11",
+      "target": "book-rl-sutton-ch15",
+      "type": "builds_on",
+      "label": "정책/가치/모델 통합 전망"
+    },
+    {
       "source": "book-state-estimation-ch01",
       "target": "book-state-estimation-ch02",
       "type": "builds_on",
@@ -2072,6 +3990,18 @@
       "target": "book-state-estimation-ch05",
       "type": "builds_on",
       "label": "실전 비이상성 강인화"
+    },
+    {
+      "source": "book-state-estimation-ch02",
+      "target": "book-state-estimation-ch06",
+      "type": "builds_on",
+      "label": "KL 발산 · Stein 보조정리"
+    },
+    {
+      "source": "book-state-estimation-ch04",
+      "target": "book-state-estimation-ch06",
+      "type": "extends",
+      "label": "MAP을 넘어선 변분 가우시안 근사"
     },
     {
       "source": "book-modern-robotics-ch03",
@@ -2114,6 +4044,42 @@
       "target": "book-state-estimation-ch11",
       "type": "extends",
       "label": "이산 SLAM → 연속시간 STEAM"
+    },
+    {
+      "source": "paper-2025-dai-hetero-mrta",
+      "target": "paper-2004-olfati-saber-consensus",
+      "type": "compares_with",
+      "label": "동종 분산 합의 제어 vs. 이종 다중로봇 작업 할당"
+    },
+    {
+      "source": "paper-2019-ames-cbf-theory",
+      "target": "paper-2004-olfati-saber-consensus",
+      "type": "compares_with",
+      "label": "분산 합의 제어와 제어 배리어 함수(CBF) 기반 안전성 결합"
+    },
+    {
+      "source": "book-rl-sutton-ch04",
+      "target": "paper-2018-haarnoja-sac",
+      "type": "textbook_foundation",
+      "label": "동적 계획법 기반 정책 반복(Policy Iteration)의 최대 엔트로피 확장"
+    },
+    {
+      "source": "book-rl-sutton-ch06",
+      "target": "paper-2018-haarnoja-sac",
+      "type": "textbook_foundation",
+      "label": "TD 학습 및 Off-Policy 부트스트래핑 기반 가치 함수 갱신"
+    },
+    {
+      "source": "book-rl-sutton-ch11",
+      "target": "paper-2018-haarnoja-sac",
+      "type": "textbook_foundation",
+      "label": "Off-Policy + 함수 근사 + 부트스트래핑(Deadly Triad) 안정화 기법"
+    },
+    {
+      "source": "paper-2019-hwangbo-legged-rl",
+      "target": "paper-2018-haarnoja-sac",
+      "type": "compares_with",
+      "label": "실제 로봇 제어에서의 Off-Policy SAC vs. On-Policy 시뮬레이션 보행 RL 비교"
     },
     {
       "source": "book-modern-robotics-ch11",
@@ -2164,6 +4130,42 @@
       "label": "이론보장 데이터제어 vs RL"
     },
     {
+      "source": "book-state-estimation-ch08",
+      "target": "paper-2021-campos-orb-slam3",
+      "type": "textbook_foundation",
+      "label": "SO(3)/SE(3) 리 군·리 대수 및 매니폴드 최적화 이론 기반"
+    },
+    {
+      "source": "book-state-estimation-ch10",
+      "target": "paper-2021-campos-orb-slam3",
+      "type": "textbook_foundation",
+      "label": "번들 조정(BA) 및 희소 비선형 배치 MAP 추정 이론 기반"
+    },
+    {
+      "source": "paper-2022-xu-fast-lio2",
+      "target": "paper-2021-campos-orb-slam3",
+      "type": "compares_with",
+      "label": "특징점 기반 Visual-Inertial MAP SLAM vs. 직접 LiDAR-Inertial IESKF Odometry"
+    },
+    {
+      "source": "book-modern-robotics-ch09",
+      "target": "paper-2022-wang-gcopter",
+      "type": "textbook_foundation",
+      "label": "다항식 궤적 생성 및 시간 스케일링 기반"
+    },
+    {
+      "source": "book-modern-robotics-ch10",
+      "target": "paper-2022-wang-gcopter",
+      "type": "textbook_foundation",
+      "label": "모션 플래닝·충돌 회피 공간 표현 기반"
+    },
+    {
+      "source": "paper-2022-xu-fast-lio2",
+      "target": "paper-2022-wang-gcopter",
+      "type": "applies",
+      "label": "실물 고속 비행(12 m/s) 온보드 LiDAR 로컬라이제이션으로 통합"
+    },
+    {
       "source": "book-state-estimation-ch04",
       "target": "paper-2022-xu-fast-lio2",
       "type": "textbook_foundation",
@@ -2204,6 +4206,36 @@
       "target": "paper-2024-chi-diffusion-policy",
       "type": "compares_with",
       "label": "강화학습 vs 확산 모방학습"
+    },
+    {
+      "source": "paper-2024-chi-diffusion-policy",
+      "target": "paper-2024-kim-openvla",
+      "type": "compares_with",
+      "label": "확산 모방학습(단일 태스크 정밀 조작) vs 자기회귀 VLA(다중 태스크·언어 일반화)"
+    },
+    {
+      "source": "book-modern-robotics-ch12",
+      "target": "paper-2024-kim-openvla",
+      "type": "textbook_foundation",
+      "label": "로봇 조작·그리핑 및 말단 장치 델타 포즈 물리 기반"
+    },
+    {
+      "source": "paper-2019-hwangbo-legged-rl",
+      "target": "paper-2024-radosavovic-humanoid-rl",
+      "type": "builds_on",
+      "label": "4족 보행 Sim-to-Real RL을 전신 휴머노이드·인과 트랜스포머로 확장"
+    },
+    {
+      "source": "book-rl-sutton-ch03",
+      "target": "paper-2024-radosavovic-humanoid-rl",
+      "type": "textbook_foundation",
+      "label": "유한 MDP·보상 가설 및 정책 최적화 기초"
+    },
+    {
+      "source": "book-rl-sutton-ch11",
+      "target": "paper-2024-radosavovic-humanoid-rl",
+      "type": "textbook_foundation",
+      "label": "함수 근사·부분 관측(POMDP) 정책 학습 기반"
     },
     {
       "source": "book-modern-robotics-ch10",

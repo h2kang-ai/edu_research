@@ -634,3 +634,418 @@ terms:
     ko: "일반화 이점 추정"
     desc: "TD 오차의 지수 가중 합으로 정책 경사 학습(PPO/TRPO)의 편향과 분산을 균형 있게 조절하는 이점 추정기."
     category: "learning"
+  EM:
+    full: "Expectation-Maximization Algorithm"
+    ko: "기댓값-최대화 알고리즘"
+    desc: "잠재 변수(상태)의 사후 분포 추정(E-step)과 미지 모델 파라미터 최적화(M-step)를 교대 반복하는 학습 기법."
+    category: "estimation"
+  PD:
+    full: "Proportional-Derivative Control"
+    ko: "비례-미분 제어"
+    desc: "위치 오차(P)와 속도 오차(D)로 제어 입력을 생성하는 피드백 제어기. RL 보행 정책의 하위 관절 추종에 널리 쓰임."
+    category: "control"
+  SPD:
+    full: "Symmetric Positive Definite Matrix"
+    ko: "대칭 양정치 행렬"
+    desc: "모든 고유값이 양수인 대칭 행렬(A = Aᵀ ≻ 0). 질량 행렬 M(θ)과 공분산 행렬 Σ의 핵심 수학적 성질."
+    category: "estimation"
+  PSD:
+    full: "Positive Semidefinite Matrix"
+    ko: "양반정치 행렬"
+    desc: "모든 고유값이 0 이상인 대칭 행렬(A ⪰ 0). Gauss-Newton 헤시안과 SDP 제약의 기본 조건."
+    category: "control"
+  ODE:
+    full: "Ordinary Differential Equation"
+    ko: "상미분방정식"
+    desc: "하나의 독립변수(시간)에 대한 상태 변수와 그 도함수들의 관계식. 연속시간 동역학·기구학 모델의 기본 형식."
+    category: "control"
+  UT:
+    full: "Unscented Transformation"
+    ko: "언센티드 변환"
+    desc: "시그마포인트를 비선형 함수에 통과시켜 야코비안 없이도 출력 평균과 공분산을 2차 이상 정확도로 근사하는 기법."
+    category: "estimation"
+  MHE:
+    full: "Moving Horizon Estimation"
+    ko: "이동 지평선 추정"
+    desc: "고정 길이 과거 윈도우 내 측정치와 사전 도착 비용(Arrival Cost)을 제약 최적화로 풀어 상태를 추정하는 MPC의 쌍대 기법."
+    category: "estimation"
+  DARE:
+    full: "Discrete-Time Algebraic Riccati Equation"
+    ko: "이산 대수 리카티 방정식"
+    desc: "무한 지평선 이산시간 LQR 및 정상상태 칼만 필터의 최적 가치행렬 P를 결정하는 대수 방정식."
+    category: "control"
+  FIE:
+    full: "Full Information Estimation"
+    ko: "전정보 상태추정"
+    desc: "초기 시점부터 현재까지 누적된 모든 관측·입력 이력을 일괄 최적화하는 이론적 이상 상태추정기(MHE의 기준점)."
+    category: "estimation"
+  i-IOSS:
+    full: "Incremental Input/Output-to-State Stability"
+    ko: "증분 입출력-상태 안정성"
+    desc: "비선형 시스템에서 두 궤적 간 상태 차이가 초기 오차와 입출력 차이로 상계되는 비선형 검출가능성(Detectability) 성질."
+    category: "estimation"
+  i-UIOSS:
+    full: "Incremental Uniform Input/Output-to-State Stability"
+    ko: "증분 균일 입출력-상태 안정성"
+    desc: "유계 외란 하에서도 MHE와 MPC 결합 폐루프의 강인 점근 안정성을 보장하는 균일 비선형 검출가능성 조건."
+    category: "estimation"
+  FSO:
+    full: "Final-State Observability"
+    ko: "최종 상태 가관측성"
+    desc: "유한 윈도우 측정치만으로 윈도우 끝점의 현재 상태를 유일하게 복원할 수 있는 비선형 가관측성 조건."
+    category: "estimation"
+  RGAS:
+    full: "Robustly Globally Asymptotically Stable"
+    ko: "강인 전역 점근 안정"
+    desc: "유계 외란이나 모델 불확실성이 존재해도 전역적으로 원점(또는 불변 집합) 근방으로 안정 수렴하는 성질."
+    category: "control"
+  RAS:
+    full: "Robustly Asymptotically Stable"
+    ko: "강인 점근 안정"
+    desc: "외란과 추정 오차가 존재하는 폐루프 시스템이 허용 영역 내에서 점근 안정성을 유지하는 성질."
+    category: "control"
+  RPI:
+    full: "Robust Positively Invariant Set"
+    ko: "강인 양불변 집합"
+    desc: "모든 허용 외란 실현에 대해 한 번 진입한 상태가 이후 모든 시각에도 집합 내부에 머무는 불변 집합."
+    category: "control"
+  mRPI:
+    full: "Minimal Robust Positively Invariant Set"
+    ko: "최소 강인 양불변 집합"
+    desc: "모든 RPI 집합에 포함되는 가장 작은 강인 양불변 집합으로, Tube MPC 오차 튜브 크기의 이론적 하한."
+    category: "control"
+  ISS:
+    full: "Input-to-State Stability"
+    ko: "입력-상태 안정성"
+    desc: "외란 입력이 유계이면 상태도 유계이며 외란이 0으로 수렴할 때 상태도 0으로 수렴하는 비선형 강인 안정성 개념."
+    category: "control"
+  RGA:
+    full: "Relative Gain Array"
+    ko: "상대 이득 행렬"
+    desc: "다변수(MIMO) 제어에서 입출력 채널 간 상호작용 강도를 정량화해 분산 제어 페어링을 평가하는 행렬."
+    category: "control"
+  mpQP:
+    full: "Multi-Parametric Quadratic Programming"
+    ko: "다중 파라메트릭 이차 계획법"
+    desc: "초기 상태 x를 파라미터로 두어 제약 선형 MPC의 최적 해를 다면체 임계 영역별 조각별 아핀(PWA) 함수로 미리 구하는 기법."
+    category: "control"
+  mpLP:
+    full: "Multi-Parametric Linear Programming"
+    ko: "다중 파라메트릭 선형 계획법"
+    desc: "ℓ1/ℓ∞ 노름 비용을 사용하는 선형 MPC의 명시적 제어법칙을 파라미터 공간 분할로 오프라인 계산하는 기법."
+    category: "control"
+  mpPWQP:
+    full: "Multi-Parametric Piecewise Quadratic Programming"
+    ko: "다중 파라메트릭 조각별 이차 계획법"
+    desc: "동적 계획법 역방향 전개 과정에서 조각별 이차 가치함수를 파라미터별로 해석적으로 푸는 최적화 문제."
+    category: "control"
+  PWA:
+    full: "Piecewise Affine"
+    ko: "조각별 아핀 함수"
+    desc: "상태 공간을 다면체 영역으로 분할하고 각 영역에서 선형+상수(Kx + c) 형태를 갖는 Explicit MPC의 제어 법칙."
+    category: "control"
+  PWQ:
+    full: "Piecewise Quadratic"
+    ko: "조각별 이차 함수"
+    desc: "다면체 임계 영역별로 이차 다항식 형태를 갖는 제약 선형 이차 MPC의 최적 가치함수."
+    category: "control"
+  LICQ:
+    full: "Linear Independence Constraint Qualification"
+    ko: "선형 독립 제약 조건"
+    desc: "활성 제약조건의 기울기 벡터들이 선형 독립일 때 KKT 라그랑주 승수의 유일성을 보장하는 정규성 조건."
+    category: "control"
+  OCP:
+    full: "Optimal Control Problem"
+    ko: "최적제어 문제"
+    desc: "동역학 방정식과 상태·입력 제약조건을 만족하면서 비용 적분(또는 합)을 최소화하는 제어 입력 궤적을 찾는 문제."
+    category: "control"
+  NLP:
+    full: "Nonlinear Programming"
+    ko: "비선형 계획법"
+    desc: "비선형 목적함수 또는 비선형 등식·부등식 제약조건을 포함하는 연속 변수 최적화 문제."
+    category: "control"
+  DAE:
+    full: "Differential Algebraic Equation"
+    ko: "미분 대수 방정식"
+    desc: "시간 미분 방정식(ODE)과 대수적 구속 방정식이 결합된 동적 시스템 모델(폐쇄 체인·접촉 구속 등)."
+    category: "control"
+  RK4:
+    full: "Classical Fourth-Order Runge-Kutta Method"
+    ko: "고전 4차 룽게-쿠타 적분법"
+    desc: "구간당 4회의 기울기 평가로 국소 오차 O(h⁵), 전역 오차 O(h⁴) 정확도를 달성하는 대표적인 명시적 ODE 수치 적분기."
+    category: "control"
+  BFGS:
+    full: "Broyden-Fletcher-Goldfarb-Shanno Update"
+    ko: "BFGS 준뉴턴 업데이트"
+    desc: "1차 기울기 변화량만으로 양정치 헤시안(또는 역헤시안)을 반복 근사하는 대표적 준뉴턴 최적화 기법."
+    category: "control"
+  L-BFGS:
+    full: "Limited-Memory BFGS"
+    ko: "제한 메모리 준뉴턴 최적화"
+    desc: "최근 소수 스텝의 기울기 벡터만 저장해 역헤시안-벡터 곱을 O(n) 메모리로 계산하는 대규모 무제약 최적화 알고리즘."
+    category: "planning"
+  IPM:
+    full: "Interior Point Method"
+    ko: "내부점법"
+    desc: "로그 배리어 함수로 부등식 제약을 매끄럽게 근사해 실행가능 영역 내부를 따라 KKT 최적해로 수렴하는 최적화 기법."
+    category: "control"
+  DDP:
+    full: "Differential Dynamic Programming"
+    ko: "미분 동적 계획법"
+    desc: "비선형 동역학과 비용의 2차 테일러 전개를 이용해 순방향 롤아웃과 역방향 리카티 패스를 반복하는 고속 궤적 최적화 기법."
+    category: "control"
+  iLQR:
+    full: "Iterative Linear Quadratic Regulator"
+    ko: "반복 선형 이차 조절기"
+    desc: "DDP에서 동역학의 2차 텐서 항을 생략하고 1차 선형화·2차 비용 근사만으로 고속 수렴하는 실용적 궤적 최적화 알고리즘."
+    category: "control"
+  RTI:
+    full: "Real-Time Iteration"
+    ko: "실시간 반복법"
+    desc: "비선형 MPC에서 매 샘플링 주기마다 준비(Preparation)·피드백(Feedback) 2단계로 1회의 SQP 스텝만 수행해 밀리초급 주기를 달성하는 기법."
+    category: "control"
+  SOSC:
+    full: "Second-Order Sufficient Conditions"
+    ko: "2차 최적성 충분조건"
+    desc: "라그랑지안 헤시안이 임계 방향에서 양정치일 때 KKT 점이 엄격한 국소 최솟값임을 보장하는 조건."
+    category: "control"
+  HJB:
+    full: "Hamilton-Jacobi-Bellman Equation"
+    ko: "해밀턴-야코비-벨만 방정식"
+    desc: "연속시간 최적제어에서 최적 가치함수가 만족해야 하는 비선형 편미분방정식(이산 벨만 방정식의 연속 극한)."
+    category: "control"
+  BVP:
+    full: "Boundary-Value Problem"
+    ko: "경계값 문제"
+    desc: "시작 시점과 종료 시점에 각각 경계 조건이 주어진 미분방정식 문제(폰트랴긴 최대 원리의 수반 방정식 등)."
+    category: "control"
+  MINCO:
+    full: "Minimum Control Effort Trajectory Class"
+    ko: "최소 제어 노력 궤적 클래스"
+    desc: "경유점과 구간 시간만으로 다항식 궤적을 유일 매개변수화해 O(M) 밴드 선형 시스템으로 해와 기울기를 구하는 고속 드론 궤적 표현."
+    category: "planning"
+  GCOPTER:
+    full: "Geometrically Constrained Trajectory Optimization for Multicopters"
+    ko: "기하학적 제약 멀티콥터 궤적 최적화"
+    desc: "MINCO, 볼록 비행 회랑 제약 소거 사상, 시간 적분 페널티를 결합한 실시간 무제약 NLP 기반 3D/SE(3) UAV 궤적 최적화 프레임워크."
+    category: "planning"
+  SFC:
+    full: "Safe Flight Corridor"
+    ko: "안전 비행 회랑"
+    desc: "장애물이 없는 자유 공간을 겹치는 볼록 다포체나 구의 열로 표현한 안전 비행 영역."
+    category: "planning"
+  PMP:
+    full: "Pontryagin's Maximum Principle"
+    ko: "폰트랴긴 최대 원리"
+    desc: "제약 최적제어에서 해밀토니안 최적화와 수반(Costate) 방정식으로 최적 궤적의 1차 필요조건을 주는 변분 원리."
+    category: "control"
+  PLU:
+    full: "Pivoted Lower-Upper Factorization"
+    ko: "피벗 LU 분해"
+    desc: "행 치환(P)과 하삼각(L)·상삼각(U) 행렬 곱으로 선형 시스템을 수치 안정적으로 푸는 분해법(밴드 행렬 시 O(M))."
+    category: "planning"
+  MIQP:
+    full: "Mixed-Integer Quadratic Programming"
+    ko: "혼합 정수 이차 계획법"
+    desc: "연속 변수와 정수 변수가 함께 포함된 이차 목적함수·선형 제약 최적화 문제."
+    category: "planning"
+  MISOCP:
+    full: "Mixed-Integer Second-Order Cone Programming"
+    ko: "혼합 정수 2차 원뿔 계획법"
+    desc: "정수 변수와 유클리드 노름 등 2차 원뿔 제약을 포함하는 볼록 완화 기반 최적화 문제."
+    category: "planning"
+  TCN:
+    full: "Temporal Convolutional Network"
+    ko: "시간 합성곱 신경망"
+    desc: "인과적 팽창 1D 합성곱을 사용해 시계열 관측 이력으로부터 현재 행동이나 상태를 예측하는 신경망 구조."
+    category: "learning"
+  HZD:
+    full: "Hybrid Zero Dynamics"
+    ko: "하이브리드 영동역학"
+    desc: "발 접촉 충격이 있는 이족 보행 로봇에서 가상 구속을 통해 저차원 불변 다양체 상의 주기 보행 안정성을 설계하는 제어 이론."
+    category: "control"
+  LIPM:
+    full: "Linear Inverted Pendulum Model"
+    ko: "선형 역진자 모델"
+    desc: "이족 로봇의 무게중심 높이를 일정하게 가정해 보행 동역학을 단순 2차 선형 미분방정식으로 근사하는 모델."
+    category: "control"
+  VLM:
+    full: "Vision-Language Model"
+    ko: "시각-언어 모델"
+    desc: "이미지와 자연어를 통합 표현 공간에서 처리해 시각 질의응답·추론을 수행하는 멀티모달 파운데이션 모델(VLA의 백본)."
+    category: "learning"
+  LoRA:
+    full: "Low-Rank Adaptation"
+    ko: "저랭크 적응"
+    desc: "사전학습 가중치를 동결하고 저랭크 행렬 곱(BA)만 학습해 1~2% 파라미터로 대규모 모델을 효율 미세조정하는 기법."
+    category: "learning"
+  OXE:
+    full: "Open X-Embodiment Dataset"
+    ko: "오픈 X-임바디먼트 데이터셋"
+    desc: "20종 이상의 로봇 플랫폼과 약 97만 건의 실물 조작 시연을 통합한 대규모 오픈소스 교차 로봇 형태 데이터셋."
+    category: "learning"
+  FSDP:
+    full: "Fully Sharded Data Parallel"
+    ko: "완전 샤딩 데이터 병렬화"
+    desc: "모델 파라미터·기울기·옵티마이저 상태를 다중 GPU에 분산 저장해 대규모 모델 학습 메모리를 절감하는 병렬 학습 기법."
+    category: "learning"
+  NF4:
+    full: "4-bit NormalFloat"
+    ko: "4비트 정규 부동소수점"
+    desc: "정규분포 가중치에 정보이론적으로 최적인 비균일 양자화 구간을 할당하는 4-bit 양자화 데이터 타입."
+    category: "learning"
+  MIMO:
+    full: "Multiple-Input Multiple-Output"
+    ko: "다중 입력 다중 출력"
+    desc: "복수의 제어 입력과 복수의 출력·센서를 동시에 갖는 다변수 동적 시스템."
+    category: "control"
+  LHP:
+    full: "Left Half-Plane"
+    ko: "복소평면 좌반평면"
+    desc: "실수부가 음수(Re(s) < 0)인 복소평면 영역으로, 연속시간 선형 시스템의 점근 안정 극점이 위치하는 영역."
+    category: "control"
+  ORB:
+    full: "Oriented FAST and Rotated BRIEF"
+    ko: "방향성 FAST·회전 BRIEF 특징점"
+    desc: "회전 불변성과 고속 이진 디스크립터 매칭을 제공하는 실시간 시각 SLAM 핵심 특징점 검출·기술 알고리즘."
+    category: "estimation"
+  DBoW2:
+    full: "Distributed Bag of Words 2"
+    ko: "이진 특징 단어 가방 라이브러리"
+    desc: "계층적 시각 단어 트리로 키프레임 간 장소 인식과 루프 검출을 고속 수행하는 SLAM 장소 인식 라이브러리."
+    category: "estimation"
+  PnP:
+    full: "Perspective-n-Point"
+    ko: "원근 n-점 자세 추정"
+    desc: "알려진 3D 맵 포인트와 2D 영상 투영 대응점 n개로부터 카메라의 6-DoF 자세를 추정하는 기하 문제."
+    category: "estimation"
+  ATE:
+    full: "Absolute Trajectory Error"
+    ko: "절대 궤적 오차"
+    desc: "추정 궤적을 참값 궤적에 SE(3)/Sim(3) 정렬한 뒤 전역 위치 오차의 RMSE로 평가하는 SLAM 대표 정확도 지표."
+    category: "estimation"
+  FOV:
+    full: "Field of View"
+    ko: "시야각"
+    desc: "카메라 렌즈나 센서가 한 번에 관측할 수 있는 수평·수직 각도 범위."
+    category: "estimation"
+  RGB-D:
+    full: "Red-Green-Blue Depth Camera"
+    ko: "컬러-깊이 카메라"
+    desc: "컬러 영상(RGB)과 픽셀별 깊이(Depth) 정보를 동시에 획득하는 3D 시각 센서."
+    category: "estimation"
+  DDPG:
+    full: "Deep Deterministic Policy Gradient"
+    ko: "심층 결정론적 정책 경사"
+    desc: "리플레이 버퍼와 타깃 네트워크를 결합해 연속 행동 공간에서 결정론적 정책을 학습하는 대표 Off-Policy 액터-크리틱 알고리즘."
+    category: "learning"
+  TD3:
+    full: "Twin Delayed Deep Deterministic Policy Gradient"
+    ko: "이중 지연 심층 결정론적 정책 경사"
+    desc: "Twin Q 최솟값, 지연 정책 업데이트, 타깃 정책 평활화로 DDPG의 과대추정 편향과 불안정성을 개선한 알고리즘."
+    category: "learning"
+  SQL:
+    full: "Soft Q-Learning"
+    ko: "소프트 Q-러닝"
+    desc: "최대 엔트로피 강화학습에서 볼츠만 에너지 분포 exp(Q)로부터 근사 샘플러를 학습하는 초기 Off-Policy 알고리즘."
+    category: "learning"
+  SGD:
+    full: "Stochastic Gradient Descent"
+    ko: "확률적 경사 하강법"
+    desc: "전체 데이터 대신 미니배치 샘플의 추정 기울기로 파라미터를 반복 갱신하는 최적화 기법."
+    category: "learning"
+  TD:
+    full: "Temporal-Difference Learning"
+    ko: "시간차 학습"
+    desc: "에피소드 종료를 기다리지 않고 다음 상태의 추정 가치로 현재 가치를 부트스트래핑 갱신하는 강화학습 핵심 패러다임."
+    category: "learning"
+  UCB:
+    full: "Upper-Confidence-Bound"
+    ko: "신뢰 상한 행동 선택"
+    desc: "추정 가치에 불확실성 보너스(c√(ln t / N_t))를 더해 탐험과 활용을 이론적으로 균형 맞추는 행동 선택 규칙."
+    category: "learning"
+  GPI:
+    full: "Generalized Policy Iteration"
+    ko: "일반화 정책 반복"
+    desc: "정책 평가(Evaluation)와 정책 개선(Improvement)이 임의의 입도로 상호작용하며 최적 정책으로 수렴하는 RL 통합 원리."
+    category: "learning"
+  SARSA:
+    full: "State-Action-Reward-State-Action"
+    ko: "온폴리시 시간차 제어"
+    desc: "실제 행동 정책으로 선택한 다음 행동 A'의 Q값을 이용해 부트스트래핑 업데이트하는 온폴리시 TD 제어 알고리즘."
+    category: "learning"
+  GLIE:
+    full: "Greedy in the Limit with Infinite Exploration"
+    ko: "무한 탐험·극한 탐욕 조건"
+    desc: "모든 상태-행동 쌍을 무한히 방문하면서도 극한에서는 탐욕 정책으로 수렴해 최적 가치 수렴을 보장하는 조건."
+    category: "learning"
+  MCTS:
+    full: "Monte Carlo Tree Search"
+    ko: "몬테카를로 트리 탐색"
+    desc: "현재 상태에서 시뮬레이션 롤아웃을 반복해 유망한 행동 가지를 선택적으로 확장하는 온라인 결정 시점 계획 알고리즘."
+    category: "planning"
+  UCT:
+    full: "Upper Confidence Bounds Applied to Trees"
+    ko: "트리 신뢰 상한 탐색"
+    desc: "MCTS의 각 트리 노드 선택에 UCB 규칙을 적용해 탐험과 활용의 균형을 맞춘 대표적 트리 탐색 알고리즘."
+    category: "planning"
+  SMDP:
+    full: "Semi-Markov Decision Process"
+    ko: "준마르코프 결정 과정"
+    desc: "행동(또는 옵션)의 지속 시간이 확률적·연속적으로 가변인 확장 마르코프 결정 과정."
+    category: "learning"
+  HRL:
+    full: "Hierarchical Reinforcement Learning"
+    ko: "계층적 강화학습"
+    desc: "시간적 추상화(Options·하위 목표)를 도입해 장기 의사결정 문제를 상위·하위 정책 계층으로 분해해 학습하는 패러다임."
+    category: "learning"
+  PER:
+    full: "Prioritized Experience Replay"
+    ko: "우선순위 경험 리플레이"
+    desc: "TD 오차 크기에 비례한 확률로 리플레이 버퍼에서 중요한 전이를 우선 샘플링해 학습 효율을 높이는 기법."
+    category: "learning"
+  RBF:
+    full: "Radial Basis Function"
+    ko: "방사 기저 함수"
+    desc: "중심점으로부터의 거리에 따라 가우시안 형태로 감쇠하는 연속 특징 표현으로, 선형 가치 함수 근사에 널리 쓰임."
+    category: "learning"
+  CMAC:
+    full: "Cerebellar Model Articulation Controller"
+    ko: "타일 코딩(소뇌 모델 제어기)"
+    desc: "상태 공간을 중첩된 격자(Tiling)로 분할해 희소 이진 특징 벡터를 만드는 고속 국소 함수 근사 기법."
+    category: "learning"
+  DQN:
+    full: "Deep Q-Network"
+    ko: "심층 Q-네트워크"
+    desc: "심층 신경망으로 Q-함수를 근사하고 경험 리플레이와 타깃 네트워크로 학습을 안정화한 심층 강화학습의 시초."
+    category: "learning"
+  TDNN:
+    full: "Time-Delay Neural Network"
+    ko: "시간 지연 신경망"
+    desc: "시계열 입력에 시간축 이동 불변 합성곱을 적용하는 초기 시퀀스 처리 신경망 구조."
+    category: "learning"
+  RNN:
+    full: "Recurrent Neural Network"
+    ko: "순환 신경망"
+    desc: "은닉 상태를 다음 시점으로 순환 전달해 과거 시계열 이력을 요약하는 신경망 구조."
+    category: "learning"
+  LSTM:
+    full: "Long Short-Term Memory"
+    ko: "장단기 메모리 신경망"
+    desc: "입력·망각·출력 게이트를 통해 장기 의존성 소실 문제를 완화한 순환 신경망(RNN) 아키텍처."
+    category: "learning"
+  PSR:
+    full: "Predictive State Representation"
+    ko: "예측 상태 표현"
+    desc: "숨겨진 잠재 상태 대신 미래 관측·행동 테스트의 성공 확률 벡터만으로 부분 관측 환경의 상태를 표현하는 기법."
+    category: "learning"
+  GVF:
+    full: "General Value Function"
+    ko: "일반화 가치 함수"
+    desc: "보상뿐 아니라 임의의 누적 신호(Cumulant)와 상태 의존 할인율을 예측하도록 가치 함수를 일반화한 표현."
+    category: "learning"
+  OPE:
+    full: "Off-Policy Evaluation"
+    ko: "오프폴리시 평가"
+    desc: "과거 행동 정책으로 수집한 오프라인 데이터만으로 새로운 목표 정책의 기대 성능을 추정하는 문제."
+    category: "learning"
